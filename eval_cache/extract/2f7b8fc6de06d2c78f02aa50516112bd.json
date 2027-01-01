@@ -1,0 +1,137 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Nguyễn Minh Khang",
+    "email": "khang.nguyen@example.com",
+    "phone": "0900 000 020",
+    "location": "TP. Hồ Chí Minh",
+    "links": [
+      "example.com/minhkhang"
+    ],
+    "summary": "Tìm vị trí thực tập AI từ 6 tháng để đưa mô hình thị giác máy tính và NLP vào sản phẩm thực tế, đồng thời học cách triển khai và giám sát mô hình.",
+    "education": [
+      {
+        "institution": "Đại học Công nghệ Phương Nam",
+        "degree": "Cử nhân",
+        "field_of_study": "Trí tuệ nhân tạo",
+        "gpa": "8.4/10",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty TNHH Dữ liệu Sao Mai",
+        "title": "Thực tập sinh AI",
+        "location": null,
+        "start_date": "2026-06",
+        "end_date": "2026-08",
+        "is_current": false,
+        "description": [
+          "Gán nhãn, làm sạch hơn 5.000 ảnh sản phẩm.",
+          "Huấn luyện lại mô hình TensorFlow, tăng độ chính xác từ 86% lên 91%.",
+          "Đóng gói API dự đoán bằng FastAPI và Docker."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "C++",
+      "SQL",
+      "TensorFlow",
+      "Keras",
+      "scikit-learn",
+      "NumPy",
+      "pandas",
+      "OpenCV",
+      "Hugging Face",
+      "FastAPI",
+      "Docker",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Nhận diện bệnh trên lá lúa",
+        "description": [
+          "Xây dựng mô hình phân loại 4 loại bệnh lá lúa bằng transfer learning với EfficientNet.",
+          "Tôi phụ trách tiền xử lý, tăng cường dữ liệu và huấn luyện trên khoảng 3.200 ảnh.",
+          "Mô hình đạt F1 0.89 trên tập kiểm thử và chạy được trên web demo."
+        ],
+        "url": null,
+        "technologies": [
+          "TensorFlow",
+          "Keras",
+          "OpenCV"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2026-01",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Chatbot hỏi đáp quy chế học vụ",
+        "description": [
+          "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt.",
+          "Tôi thiết kế pipeline chia đoạn, lập chỉ mục và đánh giá trên 120 câu hỏi mẫu.",
+          "Hệ thống trả đúng đoạn tài liệu cho 84% câu hỏi."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "Hugging Face",
+          "FastAPI"
+        ],
+        "start_date": "2026-02",
+        "end_date": "2026-05",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "TensorFlow for Deep Learning",
+        "issuer": null,
+        "date": "2025-03",
+        "page": 1
+      },
+      {
+        "name": "Machine Learning cơ bản",
+        "issuer": null,
+        "date": "2024-08",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Giải Ba cuộc thi AI sinh viên cấp trường",
+        "issuer": null,
+        "date": "2025-12",
+        "page": 1
+      },
+      {
+        "title": "Học bổng khuyến khích học tập",
+        "issuer": null,
+        "date": "2025",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Tiếng Anh: TOEIC 820"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 2114,
+      "cached_tokens": 1460,
+      "output_tokens": 1166,
+      "seconds": 7.46
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Tran Thu Ha",
+    "email": "ha.tran@example.org",
+    "phone": "+84 900 000 102",
+    "location": "Da Nang, Vietnam",
+    "links": [
+      "linkedin.example.com/in/thuha"
+    ],
+    "summary": "Data Science student who enjoys turning messy audio and text into useful models. Looking for a six-month internship in speech or language technology.",
+    "education": [
+      {
+        "institution": "Han River University",
+        "degree": "B.Sc.",
+        "field_of_study": "Data Science",
+        "gpa": "8.7/10",
+        "start_date": "2023-09",
+        "end_date": "2027-07",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Han River University Speech Lab",
+        "title": "Research Assistant",
+        "location": "Da Nang",
+        "start_date": "2025-10",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Collect and clean 40 hours of Central Vietnamese speech.",
+          "Train keyword spotting models in TensorFlow and report weekly results.",
+          "Maintain the data documentation used by four other students."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Coral Books",
+        "title": "Data Entry Assistant (part-time)",
+        "location": "Da Nang",
+        "start_date": "2024-06",
+        "end_date": "2025-05",
+        "is_current": false,
+        "description": [
+          "Checked 3,000 product records and wrote Excel macros for duplicates.",
+          "Answered supplier emails about missing product details."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Librosa",
+      "Pandas",
+      "R",
+      "Excel"
+    ],
+    "projects": [
+      {
+        "name": "Dialect Keyword Spotter",
+        "description": [
+          "On-device keyword detection for two Vietnamese dialects.",
+          "Recorded 30 volunteers from Quang Nam and Hue saying 12 command words.",
+          "Compressed the model to 480 KB with quantization so it runs on a low-cost phone.",
+          "Reduced false activations by 22% by adding street noise to the training data."
+        ],
+        "url": null,
+        "technologies": [
+          "TensorFlow Lite",
+          "Librosa"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [
+      {
+        "title": "Low-Resource Keyword Spotting for Central Vietnamese Speech",
+        "venue": "Student Workshop on Speech Technology",
+        "date": "2026-08",
+        "url": null,
+        "page": 1
+      }
+    ],
+    "activities": [
+      {
+        "organization": "Women in Data Da Nang",
+        "role": "Event Volunteer",
+        "start_date": "2025-03",
+        "end_date": null,
+        "is_current": true,
+        "description": "Help run monthly Python study groups.",
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Vietnamese",
+      "English (B2)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1842,
+      "cached_tokens": 1460,
+      "output_tokens": 764,
+      "seconds": 4.81
+    }
+  ]
+}

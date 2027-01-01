@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Mei-Ling Zhou’s master’s GPA was 4.6 (the resume does not specify the scale).",
+    "citations": [
+      {
+        "resume_id": "cv08",
+        "page": 2,
+        "quote": "GPA: 4.6"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1411,
+      "cached_tokens": 0,
+      "output_tokens": 63,
+      "seconds": 1.14
+    }
+  ]
+}

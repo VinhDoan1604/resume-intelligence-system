@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Hannah Weiss\n\nContact\nh.weiss@example.org\n+49 30 0000113\nBerlin, Germany\norcid.example.org/hweiss\n\nSkills\n• Python\n• spaCy\n• PyTorch\n• R\n• LaTeX\n• Statistics\n\nLanguages\n• German\n• English\n• French\n\nProfile\nComputational linguist researching multilingual question answering. I build datasets and study when systems should refuse to answer.\n\nExperience\n2024 - Present\nPostdoctoral Researcher - Spreeufer University\nBerlin\n• Study how language models answer questions with missing evidence.\n• Supervise three master's theses.\n\n2021 - 2023\nNLP Engineer (part-time) - Wortwerk GmbH\nBerlin\n• Built a German compound splitter used in search.\n• Wrote regression tests for 6,000 difficult German words.\n\nProjects\n2022 - 2023\nNoAnswerQA - Python, spaCy\n• Dataset of 8,000 unanswerable questions in five languages.\n• Designed question templates with native speakers of each language.\n• Measured annotator agreement and removed 9% of the items as unclear.\n• The dataset has been used in two shared tasks.\n\nEducation\n2020 - 2024\nSpreeufer University - PhD, Computational Linguistics\n\n2018 - 2020\nSpreeufer University - Master of Science, Linguistics\n\nPublications\n2024\nWhen Models Should Say Nothing: Refusal in Multilingual QA - Journal of Language Technology\n\n2023\nNoAnswerQA: Unanswerable Questions in Five Languages - European Workshop on Question Answering",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 361,
+      "seconds": 3.38
+    }
+  ]
+}

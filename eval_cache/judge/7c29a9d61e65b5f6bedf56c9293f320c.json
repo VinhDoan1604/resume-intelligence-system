@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đúng cả năm ứng viên trong đáp án.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 445,
+      "cached_tokens": 0,
+      "output_tokens": 30,
+      "seconds": 1.44
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Pham Gia Bao",
+    "email": "giabao.pham@example.com",
+    "phone": "0900 000 110",
+    "location": "Can Tho, Vietnam",
+    "links": [
+      "github.example.com/giabao"
+    ],
+    "summary": "Recent IT graduate interested in backend development and databases. I learn best by building tools that people really use.",
+    "education": [
+      {
+        "institution": "Mekong Delta Polytechnic",
+        "degree": "Engineer",
+        "field_of_study": "Information Technology",
+        "gpa": "3.5/4.0",
+        "start_date": "2021-09",
+        "end_date": "2026-01",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Song Hau Logistics",
+        "title": "Backend Developer Intern",
+        "location": "Can Tho",
+        "start_date": "2025-08",
+        "end_date": "2025-12",
+        "is_current": false,
+        "description": [
+          "Wrote Node.js endpoints for delivery status and tested them with Postman.",
+          "Optimized three slow MySQL reports.",
+          "Joined daily stand-ups and documented the delivery API."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "MySQL",
+      "Linux",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "RiceTrack",
+        "description": [
+          "Inventory system for a rice mill with role-based access.",
+          "Modeled stock, suppliers and orders in a normalized MySQL database.",
+          "Added three user roles so that only managers can edit prices.",
+          "Replaced paper records at a family mill that handles 20 tons per week."
+        ],
+        "url": null,
+        "technologies": [
+          "Node.js",
+          "Express",
+          "MySQL"
+        ],
+        "start_date": "2025-01",
+        "end_date": "2025-05",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Database Fundamentals",
+        "issuer": "OpenCourse Hub",
+        "date": "2024-12",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Green Mekong",
+        "role": "Volunteer",
+        "start_date": "2023-06",
+        "end_date": "2023-08",
+        "is_current": false,
+        "description": "Taught basic computer skills to secondary school students.",
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Vietnamese",
+      "English (TOEIC 680)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1799,
+      "cached_tokens": 1460,
+      "output_tokens": 702,
+      "seconds": 4.76
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "4 candidates list Docker among their skills: Nguyen Minh Khoa, Aisha Rahman, Nguyễn Minh Khang, and Trần Quốc Bảo.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Python, PyTorch, scikit-learn, SQL, Docker, Git, FastAPI, Hugging Face"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Python, PyTorch, OpenCV,\nLangChain, PostgreSQL, Docker"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "FastAPI, Docker, Git"
+      },
+      {
+        "resume_id": "cv21",
+        "page": 1,
+        "quote": "Tools: Git, Docker, Postman, Figma"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 6699,
+      "cached_tokens": 0,
+      "output_tokens": 156,
+      "seconds": 1.56
+    }
+  ]
+}

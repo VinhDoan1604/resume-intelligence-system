@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đầy đủ cả 9 ứng viên cùng chứng chỉ và điểm số tương ứng, không có mục sai hoặc thừa.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 641,
+      "cached_tokens": 0,
+      "output_tokens": 66,
+      "seconds": 1.99
+    }
+  ]
+}

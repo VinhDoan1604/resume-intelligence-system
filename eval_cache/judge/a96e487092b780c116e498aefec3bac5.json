@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đúng 7 ứng viên nhưng bỏ sót Priya Raman, Pham Gia Bao, Nguyen Minh Khoa cv15 và Emily Carter; tổng số đúng là 11.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 710,
+      "cached_tokens": 0,
+      "output_tokens": 56,
+      "seconds": 1.68
+    }
+  ]
+}

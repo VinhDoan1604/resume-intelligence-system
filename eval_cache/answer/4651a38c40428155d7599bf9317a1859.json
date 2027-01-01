@@ -1,0 +1,34 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Phạm Gia Huy kết hợp dữ liệu thuê xe theo giờ với thông tin thời tiết, xây dựng đặc trưng theo thời gian và thử mô hình Random Forest; nhờ đó MAPE giảm từ 31% xuống 18%.",
+    "citations": [
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "Sai số MAPE giảm từ 31% của mô hình cơ sở xuống còn 18%."
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "Sử dụng dữ liệu thuê xe theo giờ kết hợp thông tin thời tiết để dự báo nhu cầu."
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "Mình xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1524,
+      "cached_tokens": 0,
+      "output_tokens": 224,
+      "seconds": 2.34
+    }
+  ]
+}

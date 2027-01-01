@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.cache/
+.state/
+out/
+.pytest_cache/
+AI_LOG.md
+
+# Files written by the commands in the README
+/metrics*.json
+/questions.jsonl
+/answers.jsonl
+*.tmp

@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv01",
+      "cv15"
+    ],
+    "search_query": "Nguyen Minh Khoa university attended"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13592,
+      "cached_tokens": 0,
+      "output_tokens": 68,
+      "seconds": 1.58
+    }
+  ]
+}

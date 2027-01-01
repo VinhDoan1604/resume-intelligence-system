@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng mức giảm MAPE từ 31% xuống 18%, cùng phương pháp Random Forest và đặc trưng theo thời gian.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 445,
+      "cached_tokens": 0,
+      "output_tokens": 46,
+      "seconds": 1.49
+    }
+  ]
+}

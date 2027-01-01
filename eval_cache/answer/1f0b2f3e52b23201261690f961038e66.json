@@ -1,0 +1,74 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Các ứng viên có GPA đạt ngưỡng trong mô tả công việc (ít nhất 3.2/4.0 hoặc 8.0/10): Nguyen Minh Khoa (cv01, 3.62/4.0); Tran Thu Ha (cv02, 8.7/10); Priya Raman (cv06, 8.1/10); Pham Gia Bao (cv10, 3.5/4.0); Aisha Rahman (cv11, 3.81/4.00); Nguyen Minh Khoa (cv15, 3.2/4.0); Grace Mwangi (cv16, 3.3/4.0); Emily Carter (cv18, 3.5/4.0); Nguyễn Minh Khang (cv20, 8.4/10); Trần Quốc Bảo (cv21, 3.6/4.0); Phạm Gia Huy (cv23, 3.4/4.0). Có hai ứng viên tên Nguyen Minh Khoa; cả hai đều đạt ngưỡng.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv06",
+        "page": 1,
+        "quote": "GPA: 8.1/10"
+      },
+      {
+        "resume_id": "cv10",
+        "page": 1,
+        "quote": "GPA: 3.5/4.0"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "GPA: 3.2/4.0"
+      },
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "GPA: 3.3/4.0"
+      },
+      {
+        "resume_id": "cv18",
+        "page": 1,
+        "quote": "GPA: 3.5/4.0"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv21",
+        "page": 1,
+        "quote": "GPA 3.6/4.0"
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "GPA 3.4/4.0"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 12208,
+      "cached_tokens": 0,
+      "output_tokens": 1075,
+      "seconds": 7.76
+    }
+  ]
+}

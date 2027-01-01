@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng GPA 7.9/10 và kết luận không đạt mức tối thiểu 8.0/10.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 448,
+      "cached_tokens": 0,
+      "output_tokens": 44,
+      "seconds": 1.7
+    }
+  ]
+}

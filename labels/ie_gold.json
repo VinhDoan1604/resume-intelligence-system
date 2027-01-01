@@ -1,0 +1,1636 @@
+{
+  "cv01": {
+    "name": "Nguyen Minh Khoa",
+    "email": "khoa.nguyen@example.com",
+    "phone": "0900 000 101",
+    "location": "Ho Chi Minh City",
+    "links": [
+      "github.example.com/minhkhoa"
+    ],
+    "summary": "Final-year Computer Science student focused on natural language processing. Looking for a full-time AI internship from January 2027. I like small, well-measured experiments and clear documentation.",
+    "education": [
+      {
+        "institution": "Southern City University of Technology",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "gpa": "3.62/4.0",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Bluefin Analytics",
+        "title": "Machine Learning Intern",
+        "location": "Ho Chi Minh City",
+        "start_date": "2026-06",
+        "end_date": "2026-09",
+        "description": [
+          "Fine-tuned a PyTorch text classifier for support tickets, raising macro F1 from 0.71 to 0.79.",
+          "Built a labeling guide and measured agreement between two annotators.",
+          "Wrote a daily report that shows which ticket types the model gets wrong."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "SQL",
+      "Docker",
+      "Git",
+      "FastAPI",
+      "Hugging Face"
+    ],
+    "projects": [
+      {
+        "name": "LectureSearch",
+        "description": [
+          "Question answering over lecture notes with retrieval and cited answers.",
+          "Split 120 lecture PDFs into passages and indexed them with sentence embeddings.",
+          "Measured Recall@5 on 80 hand-written questions, improving it from 0.68 to 0.86 with hybrid search.",
+          "Deployed the service for 45 classmates during the exam period."
+        ],
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "FAISS"
+        ],
+        "start_date": "2026-02",
+        "end_date": "2026-05",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "VietSpell",
+        "description": [
+          "Spelling correction for Vietnamese text using a small transformer.",
+          "Generated 200,000 noisy sentences by simulating typing and tone mark errors.",
+          "Reached 92% word accuracy on a manually checked test set of 500 sentences.",
+          "Published the training code and an error analysis on GitHub."
+        ],
+        "technologies": [
+          "PyTorch",
+          "Hugging Face"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2025-12",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Deep Learning Foundations",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-08",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Second Prize, Campus AI Hackathon",
+        "issuer": "Southern City University of Technology",
+        "date": "2026-04",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese (native)",
+      "English (IELTS 7.0)"
+    ]
+  },
+  "cv02": {
+    "name": "Tran Thu Ha",
+    "email": "ha.tran@example.org",
+    "phone": "+84 900 000 102",
+    "location": "Da Nang, Vietnam",
+    "links": [
+      "linkedin.example.com/in/thuha"
+    ],
+    "summary": "Data Science student who enjoys turning messy audio and text into useful models. Looking for a six-month internship in speech or language technology.",
+    "education": [
+      {
+        "institution": "Han River University",
+        "degree": "B.Sc.",
+        "field_of_study": "Data Science",
+        "start_date": "2023-09",
+        "end_date": "2027-07",
+        "gpa": "8.7/10",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Han River University Speech Lab",
+        "title": "Research Assistant",
+        "location": "Da Nang",
+        "start_date": "2025-10",
+        "end_date": null,
+        "description": [
+          "Collect and clean 40 hours of Central Vietnamese speech.",
+          "Train keyword spotting models in TensorFlow and report weekly results.",
+          "Maintain the data documentation used by four other students."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Coral Books",
+        "title": "Data Entry Assistant (part-time)",
+        "location": "Da Nang",
+        "start_date": "2024-06",
+        "end_date": "2025-05",
+        "description": [
+          "Checked 3,000 product records and wrote Excel macros for duplicates.",
+          "Answered supplier emails about missing product details."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "Librosa",
+      "Pandas",
+      "R",
+      "Excel"
+    ],
+    "projects": [
+      {
+        "name": "Dialect Keyword Spotter",
+        "description": [
+          "On-device keyword detection for two Vietnamese dialects.",
+          "Recorded 30 volunteers from Quang Nam and Hue saying 12 command words.",
+          "Compressed the model to 480 KB with quantization so it runs on a low-cost phone.",
+          "Reduced false activations by 22% by adding street noise to the training data."
+        ],
+        "technologies": [
+          "TensorFlow Lite",
+          "Librosa"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-06",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [
+      {
+        "title": "Low-Resource Keyword Spotting for Central Vietnamese Speech",
+        "venue": "Student Workshop on Speech Technology",
+        "date": "2026-08",
+        "url": null,
+        "page": 1
+      }
+    ],
+    "activities": [
+      {
+        "organization": "Women in Data Da Nang",
+        "role": "Event Volunteer",
+        "start_date": "2025-03",
+        "end_date": null,
+        "description": "Help run monthly Python study groups.",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Vietnamese",
+      "English (B2)"
+    ]
+  },
+  "cv03": {
+    "name": "Daniel Okoro",
+    "email": "daniel.okoro@example.net",
+    "phone": "(415) 555-0103",
+    "location": "San Francisco, CA",
+    "links": [
+      "dokoro.example.net",
+      "github.example.com/dokoro"
+    ],
+    "summary": "Backend engineer with nine years of experience designing payment and logistics platforms. I enjoy making slow systems fast and helping other engineers grow.",
+    "education": [
+      {
+        "institution": "Bayview State University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Software Engineering",
+        "start_date": "2013-08",
+        "end_date": "2017-05",
+        "gpa": null,
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Parcelwise",
+        "title": "Staff Backend Engineer",
+        "location": "San Francisco, CA",
+        "start_date": "2022-03",
+        "end_date": null,
+        "description": [
+          "Lead a team of six building a shipment tracking platform in Go and Kafka.",
+          "Cut p95 API latency from 480 ms to 120 ms by redesigning the PostgreSQL schema.",
+          "Introduced on-call reviews that halved repeat incidents.",
+          "Mentor three engineers and lead the backend hiring interviews."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Mintbridge Payments",
+        "title": "Senior Software Engineer",
+        "location": "Oakland, CA",
+        "start_date": "2019-07",
+        "end_date": "2022-02",
+        "description": [
+          "Owned the refunds service handling 2 million transactions per month.",
+          "Migrated 14 Java services to Kubernetes without downtime.",
+          "Added contract tests between eight teams that shared the same APIs."
+        ],
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "company": "Tallgrass Software",
+        "title": "Software Engineer",
+        "location": "Denver, CO",
+        "start_date": "2017-06",
+        "end_date": "2019-06",
+        "description": [
+          "Built REST APIs in Java and Spring Boot for warehouse customers.",
+          "Fixed inventory sync errors that affected 30 customers.",
+          "Wrote the onboarding guide for new developers."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Go",
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "PostgreSQL",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "gRPC",
+      "Redis"
+    ],
+    "projects": [
+      {
+        "name": "pgtrace",
+        "description": [
+          "Open-source command line tool that explains slow PostgreSQL queries.",
+          "Reads query plans and points to missing indexes, bad row estimates and slow joins.",
+          "Tested against 150 real plans donated by users.",
+          "Reviewed and merged contributions from 18 developers."
+        ],
+        "technologies": [
+          "Go",
+          "PostgreSQL"
+        ],
+        "start_date": "2021-04",
+        "end_date": null,
+        "url": "github.example.com/dokoro/pgtrace",
+        "is_current": true,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Cloud Solutions Architect, Professional",
+        "issuer": "CloudCert Institute",
+        "date": "2023-11",
+        "page": 2
+      },
+      {
+        "name": "Certified Kubernetes Operator",
+        "issuer": "CloudCert Institute",
+        "date": "2021-02",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Engineering Excellence Award",
+        "issuer": "Parcelwise",
+        "date": "2024-12",
+        "page": 2
+      }
+    ],
+    "publications": [
+      {
+        "title": "Designing Idempotent Refund APIs",
+        "venue": "Backend Weekly",
+        "date": "2021-09",
+        "url": null,
+        "page": 2
+      }
+    ],
+    "activities": [],
+    "languages": [
+      "English"
+    ]
+  },
+  "cv04": {
+    "name": "Lê Hoàng Phúc",
+    "email": "phuc.le@example.com",
+    "phone": "0900 000 104",
+    "location": "Thủ Đức, TP. Hồ Chí Minh",
+    "links": [
+      "github.example.com/hoangphuc"
+    ],
+    "summary": "Sinh viên năm 4 ngành Công nghệ thông tin, định hướng thị giác máy tính. Có thể làm việc toàn thời gian. Mong muốn được tham gia dự án AI thực tế và học hỏi từ mentor.",
+    "education": [
+      {
+        "institution": "Đại học Công nghệ Phương Nam",
+        "degree": "Cử nhân",
+        "field_of_study": "Công nghệ thông tin",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "gpa": null,
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty Hạt Mầm Số",
+        "title": "Thực tập sinh Python",
+        "location": "TP. Hồ Chí Minh",
+        "start_date": "2026-07",
+        "end_date": "2026-10",
+        "description": [
+          "Viết API bằng Flask để nhận diện biển số xe từ ảnh.",
+          "Viết 45 unit test, tăng độ phủ từ 30% lên 72%.",
+          "Viết tài liệu API và hỗ trợ nhóm frontend tích hợp."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "Flask",
+      "Django",
+      "MySQL",
+      "Git",
+      "Linux"
+    ],
+    "projects": [
+      {
+        "name": "Phân loại bệnh lá lúa",
+        "description": [
+          "Mô hình CNN phân loại 5 loại bệnh trên ảnh lá lúa, độ chính xác 91%.",
+          "Thu thập và gán nhãn 3.200 ảnh từ ruộng lúa ở Long An và Tiền Giang.",
+          "Dùng transfer learning với ResNet-18 và tăng cường dữ liệu để giảm overfitting.",
+          "Xây dựng trang web demo để nông dân tải ảnh lên và nhận kết quả."
+        ],
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "OpenCV"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-05",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Quản lý phòng trọ",
+        "description": [
+          "Website quản lý hợp đồng và hóa đơn.",
+          "Thiết kế cơ sở dữ liệu 11 bảng cho phòng, khách thuê và hóa đơn.",
+          "Tự động tính tiền điện nước và gửi email nhắc thanh toán hằng tháng.",
+          "Hai chủ trọ đã dùng thử với tổng cộng 36 phòng."
+        ],
+        "technologies": [
+          "Django",
+          "MySQL"
+        ],
+        "start_date": "2025-03",
+        "end_date": "2025-06",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Nhập môn Học máy",
+        "issuer": "Học viện Mở Trực tuyến",
+        "date": "2025-11",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Câu lạc bộ Tin học",
+        "role": "Phó chủ nhiệm",
+        "start_date": "2024-10",
+        "end_date": "2025-10",
+        "description": "Tổ chức 6 buổi hướng dẫn lập trình cho sinh viên năm nhất.",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (TOEIC 750)"
+    ]
+  },
+  "cv07": {
+    "name": "Trevor Banks",
+    "email": "trevor.banks@example.com",
+    "phone": "(303) 555-0107",
+    "location": "Denver, CO",
+    "links": [],
+    "summary": "Marketing coordinator with experience in email campaigns and local events. Known for clear writing and calm planning.",
+    "education": [
+      {
+        "institution": "Front Range Community College",
+        "degree": "Associate Degree",
+        "field_of_study": "Business Administration",
+        "start_date": "2017-08",
+        "end_date": "2019-05",
+        "gpa": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Pinecrest Outdoor",
+        "title": "Marketing Coordinator",
+        "location": "Denver, CO",
+        "start_date": "2021-02",
+        "end_date": null,
+        "description": [
+          "Plan monthly newsletters for 25,000 subscribers.",
+          "Manage a yearly event budget of $80,000.",
+          "Work with a local photographer to prepare seasonal campaigns."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Summit Coffee",
+        "title": "Shift Supervisor",
+        "location": "Boulder, CO",
+        "start_date": "2019-06",
+        "end_date": "2021-01",
+        "description": [
+          "Trained eight new baristas and handled weekly schedules.",
+          "Kept stock records and placed weekly supplier orders."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Mailchimp",
+      "Canva",
+      "Copywriting",
+      "Event planning",
+      "Google Analytics"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Email Marketing Certificate",
+        "issuer": "Marketer's Guild",
+        "date": "2022-05",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "English",
+      "Spanish (conversational)"
+    ]
+  },
+  "cv08": {
+    "name": "Mei-Ling Zhou",
+    "email": "meiling.zhou@example.org",
+    "phone": "+65 6000 0108",
+    "location": "Singapore",
+    "links": [
+      "github.example.com/mlzhou"
+    ],
+    "summary": "Machine learning engineer working on document understanding and OCR. I care about honest evaluation and models that are easy to maintain.",
+    "education": [
+      {
+        "institution": "Straits Technological University",
+        "degree": "Master of Science",
+        "field_of_study": "Artificial Intelligence",
+        "start_date": "2020-08",
+        "end_date": "2022-06",
+        "gpa": "4.6",
+        "is_current": false,
+        "page": 2
+      },
+      {
+        "institution": "Straits Technological University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Computer Engineering",
+        "start_date": "2016-08",
+        "end_date": "2020-05",
+        "gpa": null,
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Papertrail AI",
+        "title": "Machine Learning Engineer",
+        "location": "Singapore",
+        "start_date": "2022-07",
+        "end_date": null,
+        "description": [
+          "Deploy invoice extraction models processing 90,000 pages per day.",
+          "Built an evaluation suite covering 14 document types.",
+          "Review model errors with customers every two weeks."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Harbourfront Bank",
+        "title": "Data Science Intern",
+        "location": "Singapore",
+        "start_date": "2021-05",
+        "end_date": "2021-08",
+        "description": [
+          "Prototyped a gradient boosting model for loan default risk.",
+          "Explained the model's main risk factors to the credit team."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ONNX",
+      "Docker",
+      "AWS",
+      "Airflow",
+      "SQL"
+    ],
+    "projects": [
+      {
+        "name": "ReceiptBench",
+        "description": [
+          "Public benchmark of 1,200 photographed receipts with field labels.",
+          "Collected receipts in six languages with folds, shadows and faded ink.",
+          "Wrote the labeling guide and trained four annotators.",
+          "Compared five extraction models and released the evaluation scripts."
+        ],
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "Label Studio"
+        ],
+        "start_date": "2023-02",
+        "end_date": "2023-10",
+        "url": "receiptbench.example.org",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Machine Learning Engineer, Professional",
+        "issuer": "CloudCert Institute",
+        "date": "2024-01",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Dean's List",
+        "issuer": "Straits Technological University",
+        "date": "2021-12",
+        "page": 2
+      }
+    ],
+    "publications": [
+      {
+        "title": "ReceiptBench: Measuring Extraction on Crumpled Receipts",
+        "venue": "Workshop on Document Intelligence",
+        "date": "2023-11",
+        "url": null,
+        "page": 2
+      }
+    ],
+    "activities": [],
+    "languages": [
+      "English",
+      "Mandarin"
+    ]
+  },
+  "cv09": {
+    "name": "Carlos Mendoza",
+    "email": "c.mendoza@example.com",
+    "phone": "+52 55 0000 0109",
+    "location": "Guadalajara, Mexico",
+    "links": [],
+    "summary": "Mobile developer building Android and Flutter apps for small businesses. Comfortable talking to customers and releasing every month.",
+    "education": [
+      {
+        "institution": "Universidad Tecnica del Lago",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Systems",
+        "start_date": "2015-08",
+        "end_date": "2019-12",
+        "gpa": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Nube Verde",
+        "title": "Mobile Developer",
+        "location": "Guadalajara",
+        "start_date": "2021-04",
+        "end_date": null,
+        "description": [
+          "Released four Flutter apps with a combined 200,000 installs.",
+          "Added offline sync using SQLite.",
+          "Collect feedback from shop owners and plan the monthly releases."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "AppTaller",
+        "title": "Junior Android Developer",
+        "location": "Zapopan",
+        "start_date": "2020-01",
+        "end_date": "2021-03",
+        "description": [
+          "Maintained a Kotlin delivery app and fixed crash reports.",
+          "Translated the app into English and Portuguese."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Flutter",
+      "Dart",
+      "Kotlin",
+      "Firebase",
+      "SQLite",
+      "Git",
+      "REST APIs"
+    ],
+    "projects": [
+      {
+        "name": "RutaBus",
+        "description": [
+          "Bus arrival app for Guadalajara commuters.",
+          "Combined open transit schedules with live positions shared by riders.",
+          "Added an offline map so the app works without mobile data.",
+          "Reached 9,000 monthly users within half a year, mostly through word of mouth."
+        ],
+        "technologies": [
+          "Flutter",
+          "Firebase"
+        ],
+        "start_date": "2022-05",
+        "end_date": "2022-11",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Associate Android Developer",
+        "issuer": "Mobile Dev Council",
+        "date": "2020-10",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Spanish",
+      "English (C1)"
+    ]
+  },
+  "cv11": {
+    "name": "Aisha Rahman",
+    "email": "aisha.rahman@example.net",
+    "phone": "+60 3 0000 0111",
+    "location": "Kuala Lumpur, Malaysia",
+    "links": [
+      "linkedin.example.com/in/aisharahman"
+    ],
+    "summary": "Fourth-year AI student with internship experience in computer vision. Available for a full-time placement from February 2027.",
+    "education": [
+      {
+        "institution": "Klang Valley University",
+        "degree": "Bachelor of Computer Science",
+        "field_of_study": "Artificial Intelligence",
+        "start_date": "2023-09",
+        "end_date": "2027-08",
+        "gpa": "3.81/4.00",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "VisionPalm",
+        "title": "Computer Vision Intern",
+        "location": "Kuala Lumpur",
+        "start_date": "2026-03",
+        "end_date": "2026-08",
+        "description": [
+          "Trained a YOLO model to count palm fruit bunches from drone images.",
+          "Reduced labeling time by 35% with model-assisted annotation.",
+          "Compared model counts with manual counts on 25 plantation blocks."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "LangChain",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "name": "SignBridge",
+        "description": [
+          "Real-time Malaysian sign language recognition from webcam video.",
+          "Extracted hand and pose landmarks and classified them with an LSTM network.",
+          "Collected 2,400 clips of 40 signs from 16 volunteers.",
+          "Achieved 89% accuracy on signers the model had not seen before."
+        ],
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "MediaPipe"
+        ],
+        "start_date": "2025-10",
+        "end_date": "2026-02",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "HaloChat",
+        "description": [
+          "Campus FAQ chatbot using retrieval-augmented generation.",
+          "Indexed 350 pages of student handbook and faculty web pages.",
+          "Answers include a link to the source page, and the bot declines when nothing relevant is found.",
+          "Tested with 60 student questions, of which 51 were answered correctly."
+        ],
+        "technologies": [
+          "Python",
+          "LangChain",
+          "PostgreSQL"
+        ],
+        "start_date": "2026-09",
+        "end_date": "2026-11",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Computer Vision Specialization",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-06",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "National AI Challenge Finalist",
+        "issuer": "Malaysian Student Tech Council",
+        "date": "2026-05",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Malay",
+      "English"
+    ]
+  },
+  "cv12": {
+    "name": "Võ Thị Mai Anh",
+    "email": "maianh.vo@example.com",
+    "phone": "0900 000 112",
+    "location": "Quận 7, TP. Hồ Chí Minh",
+    "links": [],
+    "summary": "Kế toán viên cẩn thận, 6 năm kinh nghiệm trong ngành bán lẻ và sản xuất. Mong muốn phát triển lên vị trí kế toán trưởng.",
+    "education": [
+      {
+        "institution": "Đại học Kinh tế Sông Tiền",
+        "degree": "Cử nhân",
+        "field_of_study": "Kế toán",
+        "start_date": "2016-09",
+        "end_date": "2020-07",
+        "gpa": "7.9",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty Thực phẩm An Lành",
+        "title": "Kế toán tổng hợp",
+        "location": "TP. Hồ Chí Minh",
+        "start_date": "2023-04",
+        "end_date": null,
+        "description": [
+          "Lập báo cáo tài chính quý cho 3 chi nhánh.",
+          "Rút ngắn thời gian khóa sổ từ 10 ngày xuống 6 ngày.",
+          "Hướng dẫn 2 nhân viên mới về quy trình hóa đơn điện tử."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Siêu thị Minh Phát",
+        "title": "Kế toán kho",
+        "location": "Tiền Giang",
+        "start_date": "2020-08",
+        "end_date": "2023-03",
+        "description": [
+          "Theo dõi 4.500 mã hàng và đối chiếu tồn kho hằng tháng.",
+          "Lập báo cáo chênh lệch kho và đề xuất cách xử lý.",
+          "Phối hợp với nhà cung cấp để xử lý hàng đổi trả."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "MISA",
+      "Excel",
+      "SAP",
+      "Báo cáo thuế",
+      "Đối chiếu công nợ"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Chứng chỉ Kế toán trưởng",
+        "issuer": "Viện Đào tạo Tài chính Việt",
+        "date": "2022-10",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Nhân viên xuất sắc",
+        "issuer": "Công ty Thực phẩm An Lành",
+        "date": "2025-01",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (cơ bản)"
+    ]
+  },
+  "cv14": {
+    "name": "Lucas Ferreira",
+    "email": "lucas.ferreira@example.com",
+    "phone": "+351 21 000 0114",
+    "location": "Lisbon, Portugal",
+    "links": [
+      "lucasferreira.example.com",
+      "github.example.com/lferreira"
+    ],
+    "summary": "Frontend developer who cares about speed and accessibility. I work closely with designers and measure results in the browser.",
+    "education": [
+      {
+        "institution": "Tagus Institute",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Web Technologies",
+        "start_date": "2017-09",
+        "end_date": "2020-07",
+        "gpa": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Azulejo Digital",
+        "title": "Frontend Developer",
+        "location": "Lisbon",
+        "start_date": "2022-01",
+        "end_date": null,
+        "description": [
+          "Rebuilt a news site in Next.js and cut load time from 5.1 s to 1.4 s.",
+          "Set up visual regression tests for 120 components.",
+          "Review accessibility before each release."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Porto Pixel",
+        "title": "Junior Web Developer",
+        "location": "Porto",
+        "start_date": "2020-09",
+        "end_date": "2021-12",
+        "description": [
+          "Built Shopify themes for 15 local stores.",
+          "Trained shop owners to update their own product pages."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "CSS",
+      "Playwright",
+      "Figma"
+    ],
+    "projects": [
+      {
+        "name": "Contrast Buddy",
+        "description": [
+          "Browser extension that suggests accessible color pairs.",
+          "Checks text and background colors on any page against accessibility guidelines.",
+          "Suggests the closest color that passes, so the design changes as little as possible.",
+          "Used weekly by about 1,300 designers and developers."
+        ],
+        "technologies": [
+          "TypeScript",
+          "React"
+        ],
+        "start_date": "2023-03",
+        "end_date": "2023-06",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Web Accessibility Professional",
+        "issuer": "Inclusive Web Association",
+        "date": "2023-09",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Portuguese",
+      "English",
+      "Spanish"
+    ]
+  },
+  "cv15": {
+    "name": "Nguyen Minh Khoa",
+    "email": "mkhoa.devops@example.net",
+    "phone": "0900 000 115",
+    "location": "Hanoi, Vietnam",
+    "links": [],
+    "summary": "DevOps engineer with six years of experience running cloud platforms. Focused on reliability, cost and quiet on-call shifts.",
+    "education": [
+      {
+        "institution": "Red River University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Computer Networks",
+        "start_date": "2016-09",
+        "end_date": "2020-06",
+        "gpa": "3.2/4.0",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Skylark Cloud",
+        "title": "Senior DevOps Engineer",
+        "location": "Hanoi",
+        "start_date": "2023-05",
+        "end_date": null,
+        "description": [
+          "Run 40 Kubernetes clusters for banking customers.",
+          "Cut monthly cloud cost by 27% with autoscaling and spot instances.",
+          "Lead incident reviews and write follow-up actions."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Thang Long Telecom",
+        "title": "System Administrator",
+        "location": "Hanoi",
+        "start_date": "2020-07",
+        "end_date": "2023-04",
+        "description": [
+          "Automated server setup with Ansible for 300 machines.",
+          "Monitored network equipment in four data centers."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Prometheus",
+      "Linux",
+      "Bash",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Quiet Pager",
+        "description": [
+          "Alert grouping service that reduced night alerts by 60%.",
+          "Groups related alerts by service and time window before paging anyone.",
+          "Stores alert history so teams can find rules that never lead to action.",
+          "Rolled out to five teams after a four-week trial."
+        ],
+        "technologies": [
+          "Python",
+          "Prometheus"
+        ],
+        "start_date": "2024-02",
+        "end_date": "2024-08",
+        "url": null,
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Kubernetes Operator",
+        "issuer": "CloudCert Institute",
+        "date": "2022-11",
+        "page": 2
+      },
+      {
+        "name": "Linux System Engineer",
+        "issuer": "Open Systems Board",
+        "date": "2021-06",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Innovation Award",
+        "issuer": "Skylark Cloud",
+        "date": "2025-03",
+        "page": 2
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese",
+      "English (IELTS 6.5)"
+    ]
+  },
+  "cv16": {
+    "name": "Grace Mwangi",
+    "email": "grace.mwangi@example.com",
+    "phone": "+254 20 0000116",
+    "location": "Nairobi, Kenya",
+    "links": [
+      "github.example.com/gmwangi"
+    ],
+    "summary": "Third-year Statistics student moving into machine learning. I enjoy forecasting problems and explaining results simply.",
+    "education": [
+      {
+        "institution": "Rift Valley University",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Statistics",
+        "start_date": "2024-09",
+        "end_date": "2028-06",
+        "gpa": "3.3/4.0",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Savanna Health",
+        "title": "Data Intern",
+        "location": "Nairobi",
+        "start_date": "2026-05",
+        "end_date": "2026-08",
+        "description": [
+          "Cleaned clinic visit records in Python and SQL.",
+          "Built a logistic regression model to predict missed appointments (AUC 0.78).",
+          "Presented the results to clinic managers in plain language."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "R",
+      "Tableau",
+      "Excel",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Maize Price Forecast",
+        "description": [
+          "Weekly maize price prediction for four markets.",
+          "Collected six years of market prices and rainfall data from public reports.",
+          "Compared random forest and ridge regression with last week's price as the baseline.",
+          "The best model reduced the average error by 14% against the baseline."
+        ],
+        "technologies": [
+          "Python",
+          "scikit-learn"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-04",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Intro to Machine Learning",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-12",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Rift Valley Debate Society",
+        "role": "Treasurer",
+        "start_date": "2025-01",
+        "end_date": null,
+        "description": "Manage the yearly budget and sponsor contacts.",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ]
+  },
+  "cv18": {
+    "name": "Emily Carter",
+    "email": "emily.carter@example.com",
+    "phone": "(206) 555-0118",
+    "location": "Seattle, WA",
+    "links": [
+      "emilycarter.example.com"
+    ],
+    "summary": "QA engineer who automates the boring parts. I help teams release often without fear.",
+    "education": [
+      {
+        "institution": "Rainier College",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Information Systems",
+        "start_date": "2016-09",
+        "end_date": "2020-06",
+        "gpa": "3.5/4.0",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Evergreen Apps",
+        "title": "QA Automation Engineer",
+        "location": "Seattle, WA",
+        "start_date": "2022-10",
+        "end_date": null,
+        "description": [
+          "Wrote 600 Playwright tests that run on every pull request.",
+          "Reduced release testing from two days to three hours.",
+          "Teach developers how to write stable tests."
+        ],
+        "is_current": true,
+        "page": 1
+      },
+      {
+        "company": "Puget Games",
+        "title": "QA Tester",
+        "location": "Bellevue, WA",
+        "start_date": "2020-07",
+        "end_date": "2022-09",
+        "description": [
+          "Reported and verified over 900 defects across three titles.",
+          "Wrote test plans for two multiplayer modes."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Playwright",
+      "Selenium",
+      "Python",
+      "JavaScript",
+      "Jenkins",
+      "SQL"
+    ],
+    "projects": [
+      {
+        "name": "Flaky Finder",
+        "description": [
+          "Tool that ranks unstable tests from CI logs.",
+          "Parses three months of test history and scores each test by how often its result changes.",
+          "Shows the ten worst tests in a weekly report to the team.",
+          "Helped remove 40 unstable tests from the main pipeline."
+        ],
+        "technologies": [
+          "Python",
+          "SQLite"
+        ],
+        "start_date": "2023-08",
+        "end_date": "2023-12",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Software Tester",
+        "issuer": "Testing Standards Board",
+        "date": "2021-04",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Seattle Code Mentors",
+        "role": "Mentor",
+        "start_date": "2023-01",
+        "end_date": "2024-06",
+        "description": "Mentored five career changers in test automation.",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "cv19": {
+    "name": "Đặng Quốc Huy",
+    "email": "huy.dang@example.com",
+    "phone": "0900 000 119",
+    "location": "Hà Nội",
+    "links": [
+      "github.example.com/quochuy"
+    ],
+    "summary": "Sinh viên năm 3 ngành Khoa học máy tính, yêu thích xử lý ngôn ngữ tự nhiên. Mong muốn thực tập toàn thời gian trong lĩnh vực AI.",
+    "education": [
+      {
+        "institution": "Đại học Khoa học Thăng Long Mới",
+        "degree": "Cử nhân",
+        "field_of_study": "Khoa học máy tính",
+        "start_date": "2024-09",
+        "end_date": "2028-06",
+        "gpa": "2.9/4.0",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [],
+    "skills": [
+      "Python",
+      "Transformers",
+      "scikit-learn",
+      "FastAPI",
+      "C++",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Tóm tắt tin tức",
+        "description": [
+          "Hệ thống tóm tắt tin tức tiếng Việt bằng mô hình ngôn ngữ.",
+          "Tinh chỉnh mô hình trên 12.000 cặp bài báo và tóm tắt.",
+          "Đánh giá bằng ROUGE và nhờ 5 người đọc chấm điểm 100 bản tóm tắt.",
+          "Đóng gói thành API để ứng dụng di động của nhóm sử dụng."
+        ],
+        "technologies": [
+          "Python",
+          "Transformers",
+          "FastAPI"
+        ],
+        "start_date": "2026-03",
+        "end_date": "2026-07",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Nhận diện cảm xúc bình luận",
+        "description": [
+          "Phân loại cảm xúc 10.000 bình luận mua sắm, F1 đạt 0,84.",
+          "Làm sạch dữ liệu, chuẩn hóa từ viết tắt và biểu tượng cảm xúc.",
+          "So sánh hồi quy logistic, SVM và Naive Bayes trên cùng tập kiểm tra.",
+          "Phân tích 50 lỗi sai để tìm nhóm câu mỉa mai mà mô hình hay nhầm."
+        ],
+        "technologies": [
+          "Python",
+          "scikit-learn"
+        ],
+        "start_date": "2025-10",
+        "end_date": "2025-12",
+        "url": null,
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Lập trình Python nâng cao",
+        "issuer": "Học viện Mở Trực tuyến",
+        "date": "2025-05",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Giải Ba Olympic Tin học Sinh viên",
+        "issuer": "Hội Tin học Trẻ",
+        "date": "2025-12",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (IELTS 6.0)"
+    ]
+  },
+  "cv20": {
+    "name": "Nguyễn Minh Khang",
+    "email": "khang.nguyen@example.com",
+    "phone": "0900 000 020",
+    "location": "TP. Hồ Chí Minh",
+    "links": [
+      "example.com/minhkhang"
+    ],
+    "summary": "Tìm vị trí thực tập AI từ 6 tháng để đưa mô hình thị giác máy tính và NLP vào sản phẩm thực tế, đồng thời học cách triển khai và giám sát mô hình.",
+    "education": [
+      {
+        "institution": "Đại học Công nghệ Phương Nam",
+        "degree": "Cử nhân",
+        "field_of_study": "Trí tuệ nhân tạo",
+        "gpa": "8.4/10",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty TNHH Dữ liệu Sao Mai",
+        "title": "Thực tập sinh AI",
+        "location": "Thành phố Hồ Chí Minh",
+        "start_date": "2026-06",
+        "end_date": "2026-08",
+        "description": [
+          "Gán nhãn, làm sạch hơn 5.000 ảnh sản phẩm.",
+          "Huấn luyện lại mô hình TensorFlow, tăng độ chính xác từ 86% lên 91%.",
+          "Đóng gói API dự đoán bằng FastAPI và Docker."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "C++",
+      "SQL",
+      "TensorFlow",
+      "Keras",
+      "scikit-learn",
+      "NumPy",
+      "pandas",
+      "OpenCV",
+      "Hugging Face",
+      "FastAPI",
+      "Docker",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Nhận diện bệnh trên lá lúa",
+        "url": null,
+        "technologies": [
+          "TensorFlow",
+          "Keras",
+          "OpenCV"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2026-01",
+        "description": [
+          "Xây dựng mô hình phân loại 4 loại bệnh lá lúa bằng transfer learning với EfficientNet.",
+          "Tôi phụ trách tiền xử lý, tăng cường dữ liệu và huấn luyện trên khoảng 3.200 ảnh.",
+          "Mô hình đạt F1 0.89 trên tập kiểm thử và chạy được trên web demo."
+        ],
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Chatbot hỏi đáp quy chế học vụ",
+        "url": null,
+        "technologies": [
+          "Python",
+          "Hugging Face",
+          "FastAPI"
+        ],
+        "start_date": "2026-02",
+        "end_date": "2026-05",
+        "description": [
+          "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt.",
+          "Tôi thiết kế pipeline chia đoạn, lập chỉ mục và đánh giá trên 120 câu hỏi mẫu.",
+          "Hệ thống trả đúng đoạn tài liệu cho 84% câu hỏi."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "TensorFlow for Deep Learning",
+        "issuer": null,
+        "date": "2025-03",
+        "page": 1
+      },
+      {
+        "name": "Machine Learning cơ bản",
+        "issuer": null,
+        "date": "2024-08",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Giải Ba cuộc thi AI sinh viên cấp trường",
+        "issuer": null,
+        "date": "2025-12",
+        "page": 1
+      },
+      {
+        "title": "Học bổng khuyến khích học tập",
+        "issuer": null,
+        "date": "2025",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Tiếng Anh (TOEIC 820)"
+    ]
+  },
+  "cv23": {
+    "name": "Phạm Gia Huy",
+    "email": "huy.pham.ds@example.com",
+    "phone": "0900 000 023",
+    "location": "Cần Thơ",
+    "links": [
+      "example.com/giahuy"
+    ],
+    "summary": "Mình thích tìm câu chuyện đằng sau số liệu và kể lại bằng biểu đồ dễ hiểu. Mong được thực tập vị trí Data Analyst để học cách làm việc với dữ liệu thật.",
+    "education": [
+      {
+        "institution": "Đại học Đồng Bằng Số",
+        "degree": "Cử nhân",
+        "field_of_study": "Khoa học dữ liệu",
+        "gpa": "3.4/4.0",
+        "start_date": "2024-09",
+        "end_date": "2028-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [],
+    "skills": [
+      "Python",
+      "SQL",
+      "pandas",
+      "NumPy",
+      "Tableau",
+      "Thống kê",
+      "Excel"
+    ],
+    "projects": [
+      {
+        "name": "Dự báo nhu cầu thuê xe đạp công cộng",
+        "url": null,
+        "technologies": [
+          "Python",
+          "pandas",
+          "scikit-learn"
+        ],
+        "start_date": "2026-03",
+        "end_date": "2026-06",
+        "description": [
+          "Sử dụng dữ liệu thuê xe theo giờ kết hợp thông tin thời tiết để dự báo nhu cầu.",
+          "Mình xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn.",
+          "Sai số MAPE giảm từ 31% của mô hình cơ sở xuống còn 18%."
+        ],
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Bảng điều khiển doanh thu quán cà phê",
+        "url": null,
+        "technologies": [
+          "SQL",
+          "Tableau"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2025-12",
+        "description": [
+          "Thiết kế cơ sở dữ liệu nhỏ cho đơn hàng của một quán cà phê giả lập với hơn 10.000 giao dịch.",
+          "Mình viết truy vấn SQL tổng hợp doanh thu theo giờ, món và ngày trong tuần.",
+          "Bảng điều khiển Tableau giúp nhận ra khung giờ thấp điểm để đề xuất khuyến mãi."
+        ],
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "CLB Dữ liệu",
+        "role": "Thành viên",
+        "start_date": "2024-10",
+        "end_date": null,
+        "description": null,
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (TOEIC 785)"
+    ]
+  }
+}

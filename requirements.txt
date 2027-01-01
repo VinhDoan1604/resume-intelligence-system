@@ -1,0 +1,8 @@
+fastembed==0.10.0
+jsonschema==4.*
+numpy==2.*
+openai==3.77.*
+pillow==12.*
+pymupdf==2.3
+pytest==9.*
+python-dotenv==1.*

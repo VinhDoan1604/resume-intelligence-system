@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies Emily as having more experience, and the stated durations are within the allowed two-month tolerance.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 455,
+      "cached_tokens": 0,
+      "output_tokens": 36,
+      "seconds": 1.7
+    }
+  ]
+}

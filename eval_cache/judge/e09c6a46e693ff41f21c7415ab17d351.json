@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly states 89% accuracy on previously unseen signers.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 398,
+      "cached_tokens": 0,
+      "output_tokens": 28,
+      "seconds": 1.44
+    }
+  ]
+}

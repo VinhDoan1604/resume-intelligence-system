@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Nguyen Minh Khoa\nmkhoa.devops@example.net | 0900 000 115 | Hanoi, Vietnam\n\nProfile\nDevOps engineer with six years of experience running cloud platforms. Focused on reliability, cost and quiet on-call shifts.\n\nExperience\nSenior DevOps Engineer\nMay 2023 - Present\nSkylark Cloud | Hanoi\n• Run 40 Kubernetes clusters for banking customers.\n• Cut monthly cloud cost by 27% with autoscaling and spot instances.\n• Lead incident reviews and write follow-up actions.\n\nSystem Administrator\nJuly 2020 - April 2023\nThang Long Telecom | Hanoi\n• Automated server setup with Ansible for 300 machines.\n• Monitored network equipment in four data centers.",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 153,
+      "seconds": 2.25
+    }
+  ]
+}

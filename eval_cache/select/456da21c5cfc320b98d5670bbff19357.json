@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv16"
+    ],
+    "search_query": "Grace Mwangi date of birth"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14390,
+      "cached_tokens": 0,
+      "output_tokens": 55,
+      "seconds": 1.39
+    }
+  ]
+}

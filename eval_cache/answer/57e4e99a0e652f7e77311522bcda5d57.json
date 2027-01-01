@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Aisha Rahman’s resume does not give information about programming courses she taught.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1486,
+      "cached_tokens": 0,
+      "output_tokens": 34,
+      "seconds": 1.29
+    }
+  ]
+}

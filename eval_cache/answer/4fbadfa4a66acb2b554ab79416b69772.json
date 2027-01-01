@@ -1,0 +1,94 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "1. **Nguyen Minh Khoa** — Strongest match for the document/search/chat work: he is a final-year Computer Science student in Ho Chi Minh City, has a 3.62/4.0 GPA, and built a retrieval-based question-answering project using Python and FastAPI. His resume says he is seeking a full-time AI internship, but does not confirm a six-month commitment or object-oriented Python experience. Citations: [cv01, p. 1: “Final-year Computer Science student focused on natural language processing.”] [cv01, p. 1: “GPA: 3.62/4.0”] [cv01, p. 1: “Question answering over lecture notes with retrieval and cited answers.”] [cv01, p. 1: “Python, FastAPI, FAISS”] [cv01, p. 1: “Looking for a full-time AI internship from January 2027.”]\n\n2. **Nguyễn Minh Khang** — Strong match with a relevant AI degree, 8.4/10 GPA, TensorFlow experience, and a chatbot project using Vietnamese embeddings; he is based in Ho Chi Minh City. He seeks an internship of at least six months, but full-time availability and object-oriented Python experience are not stated. Citations: [cv20, p. 1: “Sinh viên năm 4 ngành Trí tuệ nhân tạo”] [cv20, p. 1: “GPA 8.4/10”] [cv20, p. 1: “Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt.”] [cv20, p. 1: “Tìm vị trí thực tập AI từ 6 tháng”] [cv20, p. 1: “TP. Hồ Chí Minh”]\n\n3. **Aisha Rahman** — Meets the academic and project criteria, with computer-vision internship experience and a retrieval-augmented chatbot project. Her resume says she is available for a full-time placement from February 2027, but does not confirm six months or object-oriented Python experience; it lists her location as Kuala Lumpur. Citations: [cv11, p. 1: “Fourth-year AI student with internship experience in computer vision.”] [cv11, p. 1: “GPA: 3.81/4.00”] [cv11, p. 1: “Campus FAQ chatbot using retrieval-augmented generation.”] [cv11, p. 1: “Available for a full-time placement from February 2027.”] [cv11, p. 1: “Kuala Lumpur, Malaysia”]\n\n**Conclusion:** All three show relevant study, GPA, machine-learning projects, and hands-on framework experience. The resumes do not establish object-oriented Python experience or confirm that any candidate can commit to the required full six months; Khoa and Khang rank ahead for this Ho Chi Minh City role based on their stated location and role-relevant work.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Final-year Computer Science student focused on natural language processing."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Question answering over lecture notes with retrieval and cited answers."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Python, FastAPI, FAISS"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Looking for a full-time AI internship from January 2027."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Sinh viên năm 4 ngành Trí tuệ nhân tạo"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tìm vị trí thực tập AI từ 6 tháng"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "TP. Hồ Chí Minh"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Fourth-year AI student with internship experience in computer vision."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Campus FAQ chatbot using retrieval-augmented generation."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Available for a full-time placement from February 2027."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Kuala Lumpur, Malaysia"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 4363,
+      "cached_tokens": 0,
+      "output_tokens": 1807,
+      "seconds": 13.16
+    }
+  ]
+}

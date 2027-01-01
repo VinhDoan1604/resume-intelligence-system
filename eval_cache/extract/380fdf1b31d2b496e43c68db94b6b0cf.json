@@ -1,0 +1,119 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Nguyen Minh Khoa",
+    "email": "mkhoa.devops@example.net",
+    "phone": "0900 000 115",
+    "location": "Hanoi, Vietnam",
+    "links": [],
+    "summary": "DevOps engineer with six years of experience running cloud platforms. Focused on reliability, cost and quiet on-call shifts.",
+    "education": [
+      {
+        "institution": "Red River University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Computer Networks",
+        "gpa": "3.2/4.0",
+        "start_date": "2016-09",
+        "end_date": "2020-06",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Skylark Cloud",
+        "title": "Senior DevOps Engineer",
+        "location": "Hanoi",
+        "start_date": "2023-05",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Run 40 Kubernetes clusters for banking customers.",
+          "Cut monthly cloud cost by 27% with autoscaling and spot instances.",
+          "Lead incident reviews and write follow-up actions."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Thang Long Telecom",
+        "title": "System Administrator",
+        "location": "Hanoi",
+        "start_date": "2020-07",
+        "end_date": "2023-04",
+        "is_current": false,
+        "description": [
+          "Automated server setup with Ansible for 300 machines.",
+          "Monitored network equipment in four data centers."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Kubernetes",
+      "Terraform",
+      "Ansible",
+      "Prometheus",
+      "Linux",
+      "Bash",
+      "Python"
+    ],
+    "projects": [
+      {
+        "name": "Quiet Pager",
+        "description": [
+          "Alert grouping service that reduced night alerts by 60%.",
+          "Groups related alerts by service and time window before paging anyone.",
+          "Stores alert history so teams can find rules that never lead to action.",
+          "Rolled out to five teams after a four-week trial."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "Prometheus"
+        ],
+        "start_date": "2024-02",
+        "end_date": "2024-08",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Kubernetes Operator",
+        "issuer": "CloudCert Institute",
+        "date": "2022-11",
+        "page": 2
+      },
+      {
+        "name": "Linux System Engineer",
+        "issuer": "Open Systems Board",
+        "date": "2021-06",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Innovation Award",
+        "issuer": "Skylark Cloud",
+        "date": "2025-03",
+        "page": 2
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese",
+      "English (IELTS 6.5)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 7766,
+      "cached_tokens": 1460,
+      "output_tokens": 741,
+      "seconds": 5.01
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Priya Raman",
+    "email": null,
+    "phone": null,
+    "location": "Bengaluru, India",
+    "links": [
+      "linkedin.example.com/in/priyaraman"
+    ],
+    "summary": null,
+    "education": [
+      {
+        "institution": "Lakeshore Institute of Science",
+        "degree": "B.Tech",
+        "field_of_study": "Information Technology",
+        "gpa": "8.1/10",
+        "start_date": "2018-07",
+        "end_date": "2022-05",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Marigold Retail",
+        "title": "Data Analyst",
+        "location": "Bengaluru",
+        "start_date": "2022-08",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Own weekly sales dashboards in Power BI for 60 stores.",
+          "Forecast demand with Python and statsmodels, reducing overstock by 11%.",
+          "Train store managers to read and question the reports."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel",
+      "statsmodels",
+      "A/B testing"
+    ],
+    "projects": [
+      {
+        "name": "Monsoon Demand Study",
+        "description": [
+          "Measured the effect of rainfall on umbrella and snack sales.",
+          "Joined four years of store sales with public daily rainfall records.",
+          "Compared a regression model with a simple seasonal average as the baseline.",
+          "Presented the findings to the purchasing team, who changed two reorder rules."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "statsmodels"
+        ],
+        "start_date": "2024-06",
+        "end_date": "2024-09",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Data Analyst Associate",
+        "issuer": "BI Academy",
+        "date": "2023-03",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1714,
+      "cached_tokens": 1460,
+      "output_tokens": 587,
+      "seconds": 4.32
+    }
+  ]
+}

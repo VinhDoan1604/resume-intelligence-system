@@ -1,0 +1,122 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Nguyen Minh Khoa",
+    "email": "khoa.nguyen@example.com",
+    "phone": "0900 000 101",
+    "location": "Ho Chi Minh City",
+    "links": [
+      "github.example.com/minhkhoa"
+    ],
+    "summary": "Final-year Computer Science student focused on natural language processing. Looking for a full-time AI internship from January 2027. I like small, well-measured experiments and clear documentation.",
+    "education": [
+      {
+        "institution": "Southern City University of Technology",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Science",
+        "gpa": "3.62/4.0",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Bluefin Analytics",
+        "title": "Machine Learning Intern",
+        "location": "Ho Chi Minh City",
+        "start_date": "2026-06",
+        "end_date": "2026-09",
+        "is_current": false,
+        "description": [
+          "Fine-tuned a PyTorch text classifier for support tickets, raising macro F1 from 0.71 to 0.79.",
+          "Built a labeling guide and measured agreement between two annotators.",
+          "Wrote a daily report that shows which ticket types the model gets wrong."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "SQL",
+      "Docker",
+      "Git",
+      "FastAPI",
+      "Hugging Face"
+    ],
+    "projects": [
+      {
+        "name": "LectureSearch",
+        "description": [
+          "Question answering over lecture notes with retrieval and cited answers.",
+          "Split 120 lecture PDFs into passages and indexed them with sentence embeddings.",
+          "Measured Recall@5 on 80 hand-written questions, improving it from 0.68 to 0.86 with hybrid search.",
+          "Deployed the service for 45 classmates during the exam period."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "FastAPI",
+          "FAISS"
+        ],
+        "start_date": "2026-02",
+        "end_date": "2026-05",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "VietSpell",
+        "description": [
+          "Spelling correction for Vietnamese text using a small transformer.",
+          "Generated 200,000 noisy sentences by simulating typing and tone mark errors.",
+          "Reached 92% word accuracy on a manually checked test set of 500 sentences.",
+          "Published the training code and an error analysis on GitHub."
+        ],
+        "url": null,
+        "technologies": [
+          "PyTorch",
+          "Hugging Face"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2025-12",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Deep Learning Foundations",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-08",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Second Prize, Campus AI Hackathon",
+        "issuer": "Southern City University of Technology",
+        "date": "2026-04",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese (native)",
+      "English (IELTS 7.0)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4894,
+      "cached_tokens": 1460,
+      "output_tokens": 889,
+      "seconds": 7.88
+    }
+  ]
+}

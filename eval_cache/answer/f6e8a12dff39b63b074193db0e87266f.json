@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Both candidates hold a Certified Kubernetes Operator certification: Daniel Okoro (February 2021) and Nguyen Minh Khoa (November 2022).",
+    "citations": [
+      {
+        "resume_id": "cv03",
+        "page": 2,
+        "quote": "Certified Kubernetes Operator, CloudCert Institute (Feb 2021)"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "Certified Kubernetes Operator\nNovember 2022"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 3076,
+      "cached_tokens": 0,
+      "output_tokens": 96,
+      "seconds": 1.62
+    }
+  ]
+}

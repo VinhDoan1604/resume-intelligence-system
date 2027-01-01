@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Danh sách nêu đúng 10 ứng viên nhưng thiếu Emily Carter, người có GPA 3.5/4.0 và đáp ứng yêu cầu.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 691,
+      "cached_tokens": 0,
+      "output_tokens": 61,
+      "seconds": 2.12
+    }
+  ]
+}

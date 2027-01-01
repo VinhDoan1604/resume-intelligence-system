@@ -1,0 +1,144 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "The three strongest matches are **Aisha Rahman, Nguyễn Minh Khang, and Nguyen Minh Khoa**. All three meet the stated student/major, GPA, ML-project, and framework requirements; each lists Python, but Python OOP is not stated. The resumes do not establish that any can work **full-time for six months**: Khang seeks an internship of at least six months, and Khoa and Aisha state full-time availability, but not the full six-month duration.\n\n1. **Aisha Rahman** — Strongest direct match to the job’s search/chat work: she built a RAG FAQ chatbot with source links and tested its answers. She is a fourth-year AI student with a 3.81/4.00 GPA and PyTorch experience. Full-time placement is stated from February 2027; six-month availability is not stated.  \n2. **Nguyễn Minh Khang** — AI student with an 8.4/10 GPA, ML internship, and an evaluated Vietnamese-embedding chatbot for a student handbook. He seeks an AI internship of at least six months, but full-time availability is not stated.  \n3. **Nguyen Minh Khoa** — CS student with a 3.62/4.0 GPA and NLP experience; his retrieval QA project provides cited answers and reports measured improvements. He seeks a full-time internship from January 2027, but six-month availability is not stated.\n\n**Must-have check for the other candidates:** Tran Thu Ha meets the student/major, GPA, ML-project, and TensorFlow requirements and seeks a six-month internship, but full-time availability is not stated. Lê Hoàng Phúc meets the student/major and ML-project/framework requirements and states full-time availability; GPA and six-month availability are not stated. Grace Mwangi meets the student/major, GPA, and ML-project/framework requirements; full-time six-month availability is not stated. For all three, Python is listed but OOP is not stated. **Conclusion: Aisha, Khang, and Khoa are the most relevant based on their direct search/chat or NLP project evidence, but the six-month full-time requirement remains unconfirmed for each.**",
+    "citations": [
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Fourth-year AI student with internship experience in computer vision."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Campus FAQ chatbot using retrieval-augmented generation."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Tested with 60 student questions, of which 51 were answered correctly."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Available for a full-time placement from February 2027."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Cử nhân Trí tuệ nhân tạo · 09/2023 – 06/2027 (dự kiến)"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tìm vị trí thực tập AI từ 6 tháng để đưa mô hình thị giác máy tính và NLP vào sản phẩm thực tế, đồng thời học cách triển khai và giám sát mô hình."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Hệ thống trả đúng đoạn tài liệu cho 84% câu hỏi."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Final-year Computer Science student focused on natural language processing."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Looking for a full-time AI internship from January 2027."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Question answering over lecture notes with retrieval and cited answers."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Measured Recall@5 on 80 hand-written questions, improving it from 0.68 to 0.86 with hybrid search."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Data Science student who enjoys turning messy audio and text into useful models."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Looking for a six-month internship in speech or language technology."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Train keyword spotting models in TensorFlow and report weekly results."
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Sinh viên năm 4 ngành Công nghệ thông tin, định hướng thị giác máy tính."
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Có thể làm việc toàn thời gian."
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Mô hình CNN phân loại 5 loại bệnh trên ảnh lá lúa, độ chính xác 91%."
+      },
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "Third-year Statistics student moving into machine learning."
+      },
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "GPA: 3.3/4.0"
+      },
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "The best model reduced the average error by 14% against the baseline."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 7982,
+      "cached_tokens": 0,
+      "output_tokens": 3765,
+      "seconds": 25.45
+    }
+  ]
+}

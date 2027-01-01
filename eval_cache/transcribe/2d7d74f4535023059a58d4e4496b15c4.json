@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Emily Carter\nemily.carter@example.com | (206) 555-0118 | Seattle, WA | emilycarter.example.com\n\nProfile\nQA engineer who automates the boring parts. I help teams release often without fear.\n\nExperience\nQA Automation Engineer\nOct 2022 - Present\nEvergreen Apps | Seattle, WA\n• Wrote 600 Playwright tests that run on every pull request.\n• Reduced release testing from two days to three hours.\n• Teach developers how to write stable tests.\nQA Tester\nJul 2020 - Sep 2022\nPuget Games | Bellevue, WA\n• Reported and verified over 900 defects across three titles.\n• Wrote test plans for two multiplayer modes.\n\nEducation\nRainier College\nSep 2016 - Jun 2020\nBachelor of Science, Information Systems\nGPA: 3.5/4.0\n\nActivities\nMentor\nJan 2023 - Jun 2024\nSeattle Code Mentors\nMentored five career changers in test automation.\n\nProjects\nFlaky Finder\nAug 2023 - Dec 2023\nPython, SQLite\n• Tool that ranks unstable tests from CI logs.\n• Parses three months of test history and scores each test by how often its result changes.\n• Shows the ten worst tests in a weekly report to the team.\n• Helped remove 40 unstable tests from the main pipeline.\n\nSkills\nPlaywright, Selenium, Python, JavaScript, Jenkins, SQL\n\nCertifications\nCertified Software Tester\nApr 2021\nTesting Standards Board\n\nLanguages\nEnglish",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 2139,
+      "cached_tokens": 0,
+      "output_tokens": 604,
+      "seconds": 4.58
+    }
+  ]
+}

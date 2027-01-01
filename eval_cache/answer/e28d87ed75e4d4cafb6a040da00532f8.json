@@ -1,0 +1,39 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Emily Carter has more work experience: 78 months (6 years 6 months), compared with Le Thao Vy’s 10 months. Emily’s experience includes “Oct 2022 - Present” and “Jul 2020 - Sep 2022”; Le Thao Vy’s includes “2026.07 – 2026.12” and “2025.06 – 2025.09”.",
+    "citations": [
+      {
+        "resume_id": "cv18",
+        "page": 1,
+        "quote": "Oct 2022 - Present"
+      },
+      {
+        "resume_id": "cv18",
+        "page": 1,
+        "quote": "Jul 2020 - Sep 2022"
+      },
+      {
+        "resume_id": "cv22",
+        "page": 1,
+        "quote": "2026.07 – 2026.12"
+      },
+      {
+        "resume_id": "cv22",
+        "page": 1,
+        "quote": "2025.06 – 2025.09"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 3069,
+      "cached_tokens": 0,
+      "output_tokens": 473,
+      "seconds": 4.17
+    }
+  ]
+}

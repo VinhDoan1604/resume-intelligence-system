@@ -1,0 +1,110 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Trần Quốc Bảo",
+    "email": "bao.tran.dev@example.com",
+    "phone": "0900 000 021",
+    "location": "Ho Chi Minh City",
+    "links": [
+      "example.com/quocbao"
+    ],
+    "summary": "Software engineering student who enjoys building clean web applications with React on the front end and Java on the back end. Looking for a full-stack internship where I can ship real features and learn from code review.",
+    "education": [
+      {
+        "institution": "Southern Horizon University",
+        "degree": "B.Eng.",
+        "field_of_study": "Software Engineering",
+        "gpa": "3.6/4.0",
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Blue Lotus Software Co.",
+        "title": "Front-end Developer Intern",
+        "location": null,
+        "start_date": "2026-06",
+        "end_date": "2026-08",
+        "is_current": false,
+        "description": [
+          "Built 12 reusable React components for an internal order dashboard, connected them to REST APIs and wrote unit tests with Jest."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "React",
+      "Spring Boot",
+      "Node.js",
+      "Git",
+      "Docker",
+      "Postman",
+      "Figma"
+    ],
+    "projects": [
+      {
+        "name": "CourtBook: badminton court booking system",
+        "description": [
+          "A web app that lets students search, book and pay for badminton courts online.",
+          "I designed the database schema and built the booking APIs with Spring Boot, including overlap checks for time slots.",
+          "The team of four tested it with 40 users and cut double bookings to zero during the trial."
+        ],
+        "url": null,
+        "technologies": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "MySQL"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-05",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "StudyNotes: shared note platform",
+        "description": [
+          "A platform where classmates upload, tag and comment on lecture notes.",
+          "I implemented authentication, full-text search and a responsive editor.",
+          "More than 150 notes were shared by two classes in the first month."
+        ],
+        "url": null,
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Java",
+          "PostgreSQL"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2025-12",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese (native)",
+      "English (IELTS 6.5)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1881,
+      "cached_tokens": 1460,
+      "output_tokens": 886,
+      "seconds": 6.13
+    }
+  ]
+}

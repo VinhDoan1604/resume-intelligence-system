@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "The resumes do not state that Nguyen Minh Khoa, the DevOps engineer, received an award.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2028,
+      "cached_tokens": 0,
+      "output_tokens": 38,
+      "seconds": 1.05
+    }
+  ]
+}

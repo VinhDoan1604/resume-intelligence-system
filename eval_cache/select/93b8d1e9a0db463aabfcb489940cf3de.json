@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv14"
+    ],
+    "search_query": "Lucas Ferreira weekly users of the Contrast Buddy browser extension"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14392,
+      "cached_tokens": 0,
+      "output_tokens": 68,
+      "seconds": 1.8
+    }
+  ]
+}

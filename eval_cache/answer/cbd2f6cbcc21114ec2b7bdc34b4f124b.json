@@ -1,0 +1,64 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Tran Thu Ha fits better. Tran is studying Data Science through July 2027, has a GPA of 8.7/10, lists Python, and has a speech-ML project using TensorFlow Lite. The resume does not specify object-oriented Python or confirm full-time availability for six months. Carlos Mendoza’s resume shows a Computer Systems degree ending in 2019 and mobile-development experience, but does not document a relevant ML project or Python/ML framework experience. His GPA and six-month full-time availability are also not stated. Overall, Tran is the stronger match, though those two requirements remain unconfirmed for her.",
+    "citations": [
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "09/2023 - 07/2027"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Python"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Dialect Keyword Spotter"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "TensorFlow Lite, Librosa"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Looking for a six-month internship in speech or language technology."
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Aug 2015 - Dec 2019"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Mobile developer building Android and Flutter apps for small businesses."
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Flutter"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2886,
+      "cached_tokens": 0,
+      "output_tokens": 1242,
+      "seconds": 10.2
+    }
+  ]
+}

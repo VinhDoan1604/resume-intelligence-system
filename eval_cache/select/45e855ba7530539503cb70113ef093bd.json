@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Grace Mwangi date of birth",
+    "candidates": [
+      {
+        "resume_id": "cv16",
+        "finding": "Date of birth is not provided in her data.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13696,
+      "cached_tokens": 0,
+      "output_tokens": 95,
+      "seconds": 1.69
+    }
+  ]
+}

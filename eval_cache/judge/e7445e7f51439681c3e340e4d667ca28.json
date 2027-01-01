@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The conclusion that Emily has more experience is correct, but Vy’s stated duration is three months below the expected duration, exceeding the allowed tolerance.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 461,
+      "cached_tokens": 0,
+      "output_tokens": 207,
+      "seconds": 3.44
+    }
+  ]
+}

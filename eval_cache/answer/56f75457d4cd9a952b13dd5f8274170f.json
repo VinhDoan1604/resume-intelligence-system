@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Grace Mwangi’s date of birth is not provided in the resume.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1896,
+      "cached_tokens": 0,
+      "output_tokens": 32,
+      "seconds": 0.9
+    }
+  ]
+}

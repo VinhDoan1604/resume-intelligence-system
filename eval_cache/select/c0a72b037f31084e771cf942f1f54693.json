@@ -1,0 +1,25 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv20",
+      "cv01",
+      "cv11",
+      "cv04",
+      "cv02",
+      "cv19"
+    ],
+    "search_query": "Top AI/ML internship candidates: Python and ML projects, student status and GPA, six-month full-time availability, and relevant AI experience"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14392,
+      "cached_tokens": 0,
+      "output_tokens": 519,
+      "seconds": 4.64
+    }
+  ]
+}

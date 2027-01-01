@@ -1,0 +1,149 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Daniel Okoro",
+    "email": "daniel.okoro@example.net",
+    "phone": "(415) 555-0103",
+    "location": "San Francisco, CA",
+    "links": [
+      "dokoro.example.net",
+      "github.example.com/dokoro",
+      "github.example.com/dokoro/pgtrace"
+    ],
+    "summary": "Backend engineer with nine years of experience designing payment and logistics platforms. I enjoy making slow systems fast and helping other engineers grow.",
+    "education": [
+      {
+        "institution": "Bayview State University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Software Engineering",
+        "gpa": null,
+        "start_date": "2013-08",
+        "end_date": "2017-05",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Parcelwise",
+        "title": "Staff Backend Engineer",
+        "location": "San Francisco, CA",
+        "start_date": "2022-03",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Lead a team of six building a shipment tracking platform in Go and Kafka.",
+          "Cut p95 API latency from 480 ms to 120 ms by redesigning the PostgreSQL schema.",
+          "Introduced on-call reviews that halved repeat incidents.",
+          "Mentor three engineers and lead the backend hiring interviews."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Mintbridge Payments",
+        "title": "Senior Software Engineer",
+        "location": "Oakland, CA",
+        "start_date": "2019-07",
+        "end_date": "2022-02",
+        "is_current": false,
+        "description": [
+          "Owned the refunds service handling 2 million transactions per month.",
+          "Migrated 14 Java services to Kubernetes without downtime.",
+          "Added contract tests between eight teams that shared the same APIs."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Tallgrass Software",
+        "title": "Software Engineer",
+        "location": "Denver, CO",
+        "start_date": "2017-06",
+        "end_date": "2019-06",
+        "is_current": false,
+        "description": [
+          "Built REST APIs in Java and Spring Boot for warehouse customers.",
+          "Fixed inventory sync errors that affected 30 customers.",
+          "Wrote the onboarding guide for new developers."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Go",
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "PostgreSQL",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "gRPC",
+      "Redis"
+    ],
+    "projects": [
+      {
+        "name": "pgtrace",
+        "description": [
+          "Open-source command line tool that explains slow PostgreSQL queries.",
+          "Reads query plans and points to missing indexes, bad row estimates and slow joins.",
+          "Tested against 150 real plans donated by users.",
+          "Reviewed and merged contributions from 18 developers."
+        ],
+        "url": "github.example.com/dokoro/pgtrace",
+        "technologies": [
+          "Go",
+          "PostgreSQL"
+        ],
+        "start_date": "2021-04",
+        "end_date": null,
+        "is_current": true,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Cloud Solutions Architect",
+        "issuer": "CloudCert Institute",
+        "date": "2023-11",
+        "page": 2
+      },
+      {
+        "name": "Certified Kubernetes Operator",
+        "issuer": "CloudCert Institute",
+        "date": "2021-02",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Engineering Excellence Award",
+        "issuer": "Parcelwise",
+        "date": "2024-12",
+        "page": 2
+      }
+    ],
+    "publications": [
+      {
+        "title": "Designing Idempotent Refund APIs",
+        "venue": "Backend Weekly",
+        "date": "2021-09",
+        "url": null,
+        "page": 2
+      }
+    ],
+    "activities": [],
+    "languages": [
+      "English"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1930,
+      "cached_tokens": 1460,
+      "output_tokens": 973,
+      "seconds": 5.94
+    }
+  ]
+}

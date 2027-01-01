@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Ứng viên có địa điểm sinh sống tại Thành phố Hồ Chí Minh",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "Địa điểm: Ho Chi Minh City.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "Địa điểm: Đà Nẵng.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Địa điểm: San Francisco, California.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "Địa điểm: Thủ Đức, Thành phố Hồ Chí Minh.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Địa điểm: Stockholm, Thụy Điển.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "Địa điểm: Bengaluru, Ấn Độ.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Địa điểm: Denver, Colorado.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "Địa điểm: Singapore.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Địa điểm: Guadalajara, Mexico.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "Địa điểm: Cần Thơ.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "Địa điểm: Kuala Lumpur, Malaysia.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "Địa điểm: Quận 7, Thành phố Hồ Chí Minh.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Địa điểm: Berlin, Đức.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Địa điểm: Lisbon, Bồ Đào Nha.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "Địa điểm: Hà Nội.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "Địa điểm: Nairobi, Kenya.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Địa điểm: Dubai, UAE.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "Địa điểm: Seattle, Washington.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "Địa điểm: Hà Nội.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "Địa điểm: Thành phố Hồ Chí Minh.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "Địa điểm: Ho Chi Minh City.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "Địa điểm: Đà Nẵng.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "Địa điểm: Cần Thơ.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Địa điểm: Huế.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13701,
+      "cached_tokens": 0,
+      "output_tokens": 650,
+      "seconds": 4.88
+    }
+  ]
+}

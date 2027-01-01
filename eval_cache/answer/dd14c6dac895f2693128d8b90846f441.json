@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Omar Haddad có hai chứng chỉ: Project Management Expert và Certified Scrum Lead.",
+    "citations": [
+      {
+        "resume_id": "cv17",
+        "page": 1,
+        "quote": "Project Management Expert, Global PM Board (05/2019)"
+      },
+      {
+        "resume_id": "cv17",
+        "page": 1,
+        "quote": "Certified Scrum Lead, Agile Practice Council (09/2020)"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1286,
+      "cached_tokens": 0,
+      "output_tokens": 88,
+      "seconds": 1.39
+    }
+  ]
+}

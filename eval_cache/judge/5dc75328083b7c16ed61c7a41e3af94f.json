@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng việc dùng Random Forest, đặc trưng thời gian và giảm MAPE từ 31% xuống 18%.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 450,
+      "cached_tokens": 0,
+      "output_tokens": 64,
+      "seconds": 1.82
+    }
+  ]
+}

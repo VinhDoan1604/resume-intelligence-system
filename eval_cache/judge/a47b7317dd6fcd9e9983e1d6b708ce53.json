@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly states that about 1,300 people use the extension each week.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 389,
+      "cached_tokens": 0,
+      "output_tokens": 31,
+      "seconds": 1.86
+    }
+  ]
+}

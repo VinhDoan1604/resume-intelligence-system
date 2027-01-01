@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies Daniel Okoro as having worked longer, and the stated durations are consistent with the expected answer.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 444,
+      "cached_tokens": 0,
+      "output_tokens": 66,
+      "seconds": 2.21
+    }
+  ]
+}

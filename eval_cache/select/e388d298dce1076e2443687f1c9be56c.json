@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Lê Hoàng Phúc: tên công ty thực tập và thời gian thực tập",
+    "candidates": [
+      {
+        "resume_id": "cv04",
+        "finding": "Thực tập sinh Python tại Công ty Hạt Mầm Số, từ 07/2026 đến 10/2026.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14502,
+      "cached_tokens": 0,
+      "output_tokens": 126,
+      "seconds": 1.78
+    }
+  ]
+}

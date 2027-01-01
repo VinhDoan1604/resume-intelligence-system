@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resume",
+  "description": "One extracted resume. A missing value is null or an empty list.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "resume_id", "source_file", "name", "email", "phone", "location", "links", "summary",
+    "education", "experience", "skills", "projects", "certifications",
+    "awards", "publications", "activities", "languages", "processing"
+  ],
+  "properties": {
+    "resume_id": { "type": "string", "minLength": 1 },
+    "source_file": { "type": "string", "minLength": 1 },
+    "name": { "type": ["string", "null"] },
+    "email": { "type": ["string", "null"] },
+    "phone": { "type": ["string", "null"] },
+    "location": { "type": ["string", "null"] },
+    "links": { "description": "LinkedIn, GitHub, portfolio...", "type": "array", "items": { "type": "string" } },
+    "summary": { "description": "Profile or objective text, as written", "type": ["string", "null"] },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["institution", "degree", "field_of_study", "gpa", "start_date", "end_date", "is_current", "page"],
+        "properties": {
+          "institution": { "type": ["string", "null"] },
+          "degree": { "type": ["string", "null"] },
+          "field_of_study": { "type": ["string", "null"] },
+          "gpa": { "type": ["string", "null"] },
+          "start_date": { "$ref": "#/$defs/date" },
+          "end_date": { "$ref": "#/$defs/date" },
+          "is_current": { "$ref": "#/$defs/is_current" },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["company", "title", "location", "start_date", "end_date", "is_current", "description", "page"],
+        "properties": {
+          "company": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "location": { "type": ["string", "null"] },
+          "start_date": { "$ref": "#/$defs/date" },
+          "end_date": { "$ref": "#/$defs/date" },
+          "is_current": { "$ref": "#/$defs/is_current" },
+          "description": { "type": "array", "items": { "type": "string" } },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "skills": { "type": "array", "items": { "type": "string" } },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "description", "url", "technologies", "start_date", "end_date", "is_current", "page"],
+        "properties": {
+          "name": { "type": ["string", "null"] },
+          "description": { "type": "array", "items": { "type": "string" } },
+          "url": { "type": ["string", "null"] },
+          "technologies": { "type": "array", "items": { "type": "string" } },
+          "start_date": { "$ref": "#/$defs/date" },
+          "end_date": { "$ref": "#/$defs/date" },
+          "is_current": { "$ref": "#/$defs/is_current" },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "issuer", "date", "page"],
+        "properties": {
+          "name": { "type": ["string", "null"] },
+          "issuer": { "type": ["string", "null"] },
+          "date": { "$ref": "#/$defs/date" },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "awards": {
+      "description": "Awards, honors, scholarships, competition results",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "issuer", "date", "page"],
+        "properties": {
+          "title": { "type": ["string", "null"] },
+          "issuer": { "type": ["string", "null"] },
+          "date": { "$ref": "#/$defs/date" },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "publications": {
+      "description": "Papers, articles, patents",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "venue", "date", "url", "page"],
+        "properties": {
+          "title": { "type": ["string", "null"] },
+          "venue": { "type": ["string", "null"] },
+          "date": { "$ref": "#/$defs/date" },
+          "url": { "type": ["string", "null"] },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "activities": {
+      "description": "Volunteering, clubs and other unpaid roles",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["organization", "role", "start_date", "end_date", "is_current", "description", "page"],
+        "properties": {
+          "organization": { "type": ["string", "null"] },
+          "role": { "type": ["string", "null"] },
+          "start_date": { "$ref": "#/$defs/date" },
+          "end_date": { "$ref": "#/$defs/date" },
+          "is_current": { "$ref": "#/$defs/is_current" },
+          "description": { "type": ["string", "null"] },
+          "page": { "$ref": "#/$defs/page" }
+        }
+      }
+    },
+    "languages": { "type": "array", "items": { "type": "string" } },
+    "processing": {
+      "description": "How the file was read, so a failed file is never mistaken for an empty resume.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "errors", "page_sources"],
+      "properties": {
+        "status": { "enum": ["ok", "partial", "failed"] },
+        "errors": { "type": "array", "items": { "type": "string" } },
+        "page_sources": { "type": "array", "items": { "enum": ["text", "vision", "failed"] } }
+      }
+    }
+  },
+  "$defs": {
+    "date": {
+      "description": "YYYY or YYYY-MM",
+      "type": ["string", "null"],
+      "pattern": "^[0-9]{4}(-(0[1-9]|1[0-2]))?$"
+    },
+    "is_current": {
+      "description": "True when the resume says Present (end_date is then null) or when end_date is in the future.",
+      "type": "boolean"
+    },
+    "page": { "description": "1-based page number", "type": ["integer", "null"], "minimum": 1 }
+  }
+}

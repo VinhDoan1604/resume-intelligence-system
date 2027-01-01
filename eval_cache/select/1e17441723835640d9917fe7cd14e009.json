@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv05"
+    ],
+    "search_query": "Sofia Lindqvist driving licence"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13593,
+      "cached_tokens": 0,
+      "output_tokens": 71,
+      "seconds": 1.8
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer selects Nguyen Minh Khoa, Aisha Rahman, and Nguyễn Minh Khang, matching all three expected candidates.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 620,
+      "cached_tokens": 0,
+      "output_tokens": 89,
+      "seconds": 2.38
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Top AI/ML internship matches: Python, ML projects, GPA, student status, six-month full-time availability",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "Final-year CS student, GPA 3.62; NLP, PyTorch, RAG, and full-time AI internship from January.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "Data Science student, GPA 8.7/10; speech ML experience and seeks six-month internship.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Staff backend engineer; lacks recent student background and ML internship fit.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "Fourth-year IT student with Python computer-vision projects; GPA and six-month availability unstated.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Product designer; no relevant ML or student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "Experienced data analyst; lacks recent student background and relevant ML internship availability.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Marketing coordinator; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "Experienced ML engineer, but lacks recent student background required for this internship.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Mobile developer; no relevant ML project or student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "Recent IT graduate with backend projects; lacks a relevant ML project and GPA threshold.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "AI student, GPA 3.81; strong CV and RAG projects, but placement starts February in Kuala Lumpur.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "Accounting professional; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Senior computational linguistics researcher; not a recent student internship match.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Frontend developer; no relevant ML project or student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "Senior DevOps engineer; lacks recent student background and relevant ML project.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "Statistics student, GPA 3.3, with ML projects; full-time availability and location are concerns.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Project manager; no relevant ML or student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "QA automation engineer; no recent student background or relevant ML project.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "Third-year CS student with NLP projects and IELTS 6.0; GPA 2.9 misses threshold.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "AI student in Ho Chi Minh City, GPA 8.4; six-month internship, ML projects, Python, APIs, Docker.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "Software engineering student focused on full-stack development; no relevant ML project.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "Recent IT graduate with scikit-learn projects; GPA 3.0 misses threshold and graduation timing is marginal.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "Data Science student with ML projects and TOEIC 785; GPA 3.4/4.0, but full-time availability unclear.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Chef; no relevant AI/ML background.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13698,
+      "cached_tokens": 0,
+      "output_tokens": 1136,
+      "seconds": 8.91
+    }
+  ]
+}

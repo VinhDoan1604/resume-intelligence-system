@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer selects Tran Thu Ha and gives the expected supporting comparison without contradicting the expected answer.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 545,
+      "cached_tokens": 0,
+      "output_tokens": 33,
+      "seconds": 1.63
+    }
+  ]
+}

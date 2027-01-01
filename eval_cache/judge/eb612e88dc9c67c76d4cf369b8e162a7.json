@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer selects all three expected candidates. Its additional details do not change the requested conclusion.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 857,
+      "cached_tokens": 0,
+      "output_tokens": 186,
+      "seconds": 3.2
+    }
+  ]
+}

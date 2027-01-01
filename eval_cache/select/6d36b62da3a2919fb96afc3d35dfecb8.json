@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Ứng viên đã xây dựng chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "LectureSearch hỏi đáp trên ghi chú bài giảng bằng truy xuất và trích dẫn.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "Dự án nhận diện từ khóa giọng nói, không phải chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Kinh nghiệm backend; không nêu chatbot hoặc hệ thống hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "Dự án thị giác máy tính và website; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Kinh nghiệm thiết kế sản phẩm; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "Phân tích dữ liệu và dự báo; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Kinh nghiệm marketing; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "Xây dựng mô hình trích xuất hóa đơn, không nêu chatbot hỏi đáp.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Xây dựng ứng dụng di động; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "Dự án backend và quản lý tồn kho; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "HaloChat là chatbot RAG hỏi đáp dựa trên sổ tay và trang web.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "Kinh nghiệm kế toán; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Nghiên cứu QA và bộ dữ liệu câu hỏi không trả lời được, không xây dựng hệ thống truy xuất.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Phát triển frontend và tiện ích truy cập web; không nêu chatbot hỏi đáp.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "Kinh nghiệm DevOps; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "Dự báo và phân tích dữ liệu; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Quản lý dự án phần mềm xây dựng; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "QA automation; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "Dự án NLP gồm tóm tắt và phân loại cảm xúc, không nêu chatbot hỏi đáp.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "Xây chatbot hỏi đáp quy chế học vụ, truy xuất sổ tay sinh viên.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "Xây nền tảng ghi chú có tìm kiếm toàn văn, không nêu chatbot hỏi đáp.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "Dự án dự đoán và phân tích dữ liệu; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "Dự án dự báo và dashboard dữ liệu; không nêu chatbot hỏi đáp tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Kinh nghiệm bếp và nhà hàng; không nêu chatbot hoặc hỏi đáp tài liệu.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13707,
+      "cached_tokens": 0,
+      "output_tokens": 865,
+      "seconds": 6.62
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Mei-Ling Zhou publications",
+    "candidates": [
+      {
+        "resume_id": "cv08",
+        "finding": "Published “ReceiptBench: Measuring Extraction on Crumpled Receipts” (2023).",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14491,
+      "cached_tokens": 0,
+      "output_tokens": 94,
+      "seconds": 1.63
+    }
+  ]
+}

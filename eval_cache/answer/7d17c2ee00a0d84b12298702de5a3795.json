@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "The resumes do not state which university Nguyen Minh Khoa attended.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2011,
+      "cached_tokens": 0,
+      "output_tokens": 31,
+      "seconds": 1.13
+    }
+  ]
+}

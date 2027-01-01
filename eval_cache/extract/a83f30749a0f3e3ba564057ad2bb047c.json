@@ -1,0 +1,104 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Đỗ Thị Hoài An",
+    "email": "an.do.chef@example.com",
+    "phone": "0900 000 024",
+    "location": "Huế",
+    "links": [
+      "example.com/bepcuaan"
+    ],
+    "summary": "Năm năm đứng bếp, tôi yêu nhất việc biến nguyên liệu theo mùa thành những món ăn mang hương vị miền Trung. Tôi muốn tìm vị trí bếp chính tại một nhà hàng để cao sự chỉn chu và tinh thần làm việc nhóm.",
+    "education": [
+      {
+        "institution": "Trường Trung cấp Du lịch Hương Giang",
+        "degree": "Nghiệp vụ chế biến món ăn",
+        "field_of_study": null,
+        "gpa": null,
+        "start_date": "2019",
+        "end_date": "2021",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Nhà hàng Sen Vàng",
+        "title": "Tổ trưởng bếp nóng",
+        "location": null,
+        "start_date": "2023-03",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Điều phối 4 phụ bếp mỗi ca, phục vụ khoảng 120 suất buổi tối và giảm lượng thực phẩm bỏ đi nhờ kế hoạch sơ chế theo đặt bàn."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Quán Bếp Nhà Mộc",
+        "title": "Phụ bếp",
+        "location": null,
+        "start_date": "2021-07",
+        "end_date": "2023-02",
+        "is_current": false,
+        "description": [
+          "Sơ chế nguyên liệu, nấu nước dùng và giữ khu bếp đạt yêu cầu vệ sinh an toàn thực phẩm."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Ẩm thực Huế",
+      "Nước dùng và sốt",
+      "Trình bày món",
+      "Quản lý kho",
+      "Tính giá vốn",
+      "An toàn thực phẩm"
+    ],
+    "projects": [
+      {
+        "name": "Thực đơn bốn mùa xứ Huế",
+        "description": [
+          "Tôi xây dựng thực đơn 12 món thay đổi theo mùa từ nguyên liệu của các nhà vườn địa phương.",
+          "Mỗi món được thử khẩu vị ba vòng và tính giá vốn trước khi đưa vào phục vụ.",
+          "Sau ba tháng, hai món trong thực đơn lọt vào nhóm được gọi nhiều nhất của nhà hàng."
+        ],
+        "url": null,
+        "technologies": [],
+        "start_date": "2024",
+        "end_date": "2024",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Lớp nấu ăn cuối tuần cho thiếu nhi",
+        "description": [
+          "Tôi tổ chức lớp học nấu ăn đơn giản cho trẻ từ 8 đến 12 tuổi vào sáng chủ nhật.",
+          "Các bé được học cách nhận biết rau củ, giữ vệ sinh và tự làm món cuốn.",
+          "Lớp đã duy trì qua sáu khóa với hơn 70 lượt học viên."
+        ],
+        "url": null,
+        "technologies": [],
+        "start_date": "2025",
+        "end_date": "2025",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": []
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 2981,
+      "cached_tokens": 1460,
+      "output_tokens": 989,
+      "seconds": 6.68
+    }
+  ]
+}

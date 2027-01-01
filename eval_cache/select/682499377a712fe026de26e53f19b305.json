@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv16",
+      "cv19"
+    ],
+    "search_query": "GPA requirement for Grace Mwangi and Đặng Quốc Huy"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13603,
+      "cached_tokens": 0,
+      "output_tokens": 91,
+      "seconds": 1.53
+    }
+  ]
+}

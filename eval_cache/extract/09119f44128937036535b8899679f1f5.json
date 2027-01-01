@@ -1,0 +1,121 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Aisha Rahman",
+    "email": "aisha.rahman@example.net",
+    "phone": "+60 3 0000 0111",
+    "location": "Kuala Lumpur, Malaysia",
+    "links": [
+      "linkedin.example.com/in/aisharahman"
+    ],
+    "summary": "Fourth-year AI student with internship experience in computer vision. Available for a full-time placement from February 2027.",
+    "education": [
+      {
+        "institution": "Klang Valley University",
+        "degree": "Bachelor of Computer Science",
+        "field_of_study": "Artificial Intelligence",
+        "gpa": "3.81/4.00",
+        "start_date": "2023-09",
+        "end_date": "2027-08",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "VisionPalm",
+        "title": "Computer Vision Intern",
+        "location": "Kuala Lumpur",
+        "start_date": "2026-03",
+        "end_date": "2026-08",
+        "is_current": false,
+        "description": [
+          "Trained a YOLO model to count palm fruit bunches from drone images.",
+          "Reduced labeling time by 35% with model-assisted annotation.",
+          "Compared model counts with manual counts on 25 plantation blocks."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "LangChain",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "name": "SignBridge",
+        "description": [
+          "Real-time Malaysian sign language recognition from webcam video.",
+          "Extracted hand and pose landmarks and classified them with an LSTM network.",
+          "Collected 2,400 clips of 40 signs from 16 volunteers.",
+          "Achieved 89% accuracy on signers the model had not seen before."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "MediaPipe"
+        ],
+        "start_date": "2025-10",
+        "end_date": "2026-02",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "HaloChat",
+        "description": [
+          "Campus FAQ chatbot using retrieval-augmented generation.",
+          "Indexed 350 pages of student handbook and faculty web pages.",
+          "Answers include a link to the source page, and the bot declines when nothing relevant is found.",
+          "Tested with 60 student questions, of which 51 were answered correctly."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "LangChain",
+          "PostgreSQL"
+        ],
+        "start_date": "2026-09",
+        "end_date": "2026-11",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Computer Vision Specialization",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-06",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "National AI Challenge Finalist",
+        "issuer": "Malaysian Student Tech Council",
+        "date": "2026-05",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Malay",
+      "English"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4852,
+      "cached_tokens": 1460,
+      "output_tokens": 786,
+      "seconds": 5.41
+    }
+  ]
+}

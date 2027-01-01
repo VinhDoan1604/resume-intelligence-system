@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Pham Gia Bao\ngiabao.pham@example.com | 0900 000 110 | Can Tho, Vietnam | github.example.com/giabao\n\nPROFILE\nRecent IT graduate interested in backend development and databases. I learn best by building tools that people really use.\n\nEXPERIENCE\nBackend Developer Intern, Song Hau Logistics, Can Tho (08/2025 - 12/2025)\n• Wrote Node.js endpoints for delivery status and tested them with Postman.\n• Optimized three slow MySQL reports.\n• Joined daily stand-ups and documented the delivery API.\n\nPROJECTS\nRiceTrack, Node.js, Express, MySQL (01/2025 - 05/2025)\n• Inventory system for a rice mill with role-based access.\n• Modeled stock, suppliers and orders in a normalized MySQL database.\n• Added three user roles so that only managers can edit prices.\n• Replaced paper records at a family mill that handles 20 tons per week.\n\nEDUCATION\nMekong Delta Polytechnic, Engineer, Information Technology (09/2021 - 01/2026)\nGPA: 3.5/4.0\n\nCERTIFICATIONS\nDatabase Fundamentals, OpenCourse Hub (12/2024)\n\nACTIVITIES\nVolunteer, Green Mekong (06/2023 - 08/2023)\nTaught basic computer skills to secondary school students.\n\nSKILLS\nJavaScript, Node.js, Express, MySQL, Linux, Git\n\nLANGUAGES\nVietnamese, English (TOEIC 680)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 323,
+      "seconds": 3.22
+    }
+  ]
+}

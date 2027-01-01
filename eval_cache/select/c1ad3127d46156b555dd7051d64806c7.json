@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv19"
+    ],
+    "search_query": "Đặng Quốc Huy — trường trung học phổ thông"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13597,
+      "cached_tokens": 0,
+      "output_tokens": 78,
+      "seconds": 1.65
+    }
+  ]
+}

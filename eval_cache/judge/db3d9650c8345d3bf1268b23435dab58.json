@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer names all three expected candidates. Its additional details do not contradict the expected answer.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 719,
+      "cached_tokens": 0,
+      "output_tokens": 32,
+      "seconds": 1.63
+    }
+  ]
+}

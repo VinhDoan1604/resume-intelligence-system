@@ -1,0 +1,9 @@
+# docker compose run --rm app python run.py <command> ...
+# The repo is mounted, so .env is read from it, and .state/ and all output stay on
+# the host: `index` and `ask` can run in different containers.
+services:
+  app:
+    build: .
+    image: resume-intelligence
+    volumes:
+      - .:/app

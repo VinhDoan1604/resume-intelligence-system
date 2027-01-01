@@ -1,0 +1,93 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Võ Thị Mai Anh",
+    "email": "maianh.vo@example.com",
+    "phone": "0900 000 112",
+    "location": "Quận 7, TP. Hồ Chí Minh",
+    "links": [],
+    "summary": "Kế toán viên cẩn thận, 6 năm kinh nghiệm trong ngành bán lẻ và sản xuất. Mong muốn phát triển lên vị trí kế toán trưởng.",
+    "education": [
+      {
+        "institution": "Đại học Kinh tế Sông Tiền",
+        "degree": "Cử nhân",
+        "field_of_study": "Kế toán",
+        "gpa": "7.9",
+        "start_date": "2016-09",
+        "end_date": "2020-07",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty Thực phẩm An Lành",
+        "title": "Kế toán tổng hợp",
+        "location": "TP. Hồ Chí Minh",
+        "start_date": "2023-04",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Lập báo cáo tài chính quý cho 3 chi nhánh.",
+          "Rút ngắn thời gian khóa sổ từ 10 ngày xuống 6 ngày.",
+          "Hướng dẫn 2 nhân viên mới về quy trình hóa đơn điện tử."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Siêu thị Minh Phát",
+        "title": "Kế toán kho",
+        "location": "Tiền Giang",
+        "start_date": "2020-08",
+        "end_date": "2023-03",
+        "is_current": false,
+        "description": [
+          "Theo dõi 4.500 mã hàng và đối chiếu tồn kho hàng tháng.",
+          "Lập báo cáo chênh lệch kho và đề xuất cách xử lý.",
+          "Phối hợp với nhà cung cấp để xử lý hàng đổi trả."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "MISA",
+      "Excel",
+      "SAP",
+      "Báo cáo thuế",
+      "Đối chiếu công nợ"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Kế toán trưởng",
+        "issuer": "Viện Đào tạo Tài chính Việt",
+        "date": "2022-10",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Nhân viên xuất sắc",
+        "issuer": "Công ty Thực phẩm An Lành",
+        "date": "2025-01",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (cơ bản)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1858,
+      "cached_tokens": 1460,
+      "output_tokens": 662,
+      "seconds": 4.34
+    }
+  ]
+}

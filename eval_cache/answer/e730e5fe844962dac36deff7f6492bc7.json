@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Hannah Weiss’s expected salary is not stated in the resume.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2059,
+      "cached_tokens": 0,
+      "output_tokens": 31,
+      "seconds": 1.34
+    }
+  ]
+}

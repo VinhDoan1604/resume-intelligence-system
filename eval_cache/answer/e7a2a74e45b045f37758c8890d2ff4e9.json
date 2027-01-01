@@ -1,0 +1,44 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Nguyen Minh Khoa, Lê Hoàng Phúc, Võ Thị Mai Anh, Nguyễn Minh Khang và Trần Quốc Bảo đều ghi địa điểm sinh sống tại Thành phố Hồ Chí Minh.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Ho Chi Minh City"
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Thủ Đức, TP. Hồ Chí Minh"
+      },
+      {
+        "resume_id": "cv12",
+        "page": 1,
+        "quote": "Quận 7, TP. Hồ Chí Minh"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "TP. Hồ Chí Minh"
+      },
+      {
+        "resume_id": "cv21",
+        "page": 1,
+        "quote": "Ho Chi Minh City"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 6854,
+      "cached_tokens": 0,
+      "output_tokens": 162,
+      "seconds": 1.97
+    }
+  ]
+}

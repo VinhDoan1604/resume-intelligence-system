@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Email được cung cấp khớp chính xác với đáp án mong đợi.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 407,
+      "cached_tokens": 0,
+      "output_tokens": 30,
+      "seconds": 1.68
+    }
+  ]
+}

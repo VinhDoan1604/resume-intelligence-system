@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Grace Mwangi\ngrace.mwangi@example.com | +254 20 0000116 | Nairobi, Kenya | github.example.com/gmwangI\n\nPROFILE\nThird-year Statistics student moving into machine learning. I enjoy forecasting problems and explaining results simply.\n\nEXPERIENCE\nMay 2026 - Aug 2026\nData Intern - Savanna Health\nNairobi\n• Cleaned clinic visit records in Python and SQL.\n• Built a logistic regression model to predict missed appointments (AUC 0.78).\n• Presented the results to clinic managers in plain language.\n\nPROJECTS\nJan 2026 - Apr 2026\nMaize Price Forecast - Python, scikit-learn\n• Weekly maize price prediction for four markets.\n• Collected six years of market prices and rainfall data from public reports.\n• Compared random forest and ridge regression with last week's price as the baseline.\n• The best model reduced the average error by 14% against the baseline.\n\nEDUCATION\nSep 2024 - Jun 2028\nRift Valley University - Bachelor of Science, Statistics\nGPA: 3.3/4.0\n\nCERTIFICATIONS\nDec 2025\nIntro to Machine Learning - OpenCourse Hub\n\nACTIVITIES\nJan 2025 - Present\nTreasurer - Rift Valley Debate Society\nManage the yearly budget and sponsor contacts.\n\nSKILLS\nPython, SQL, R, Tableau, Excel, Git\n\nLANGUAGES\nEnglish, Swahili",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3122,
+      "cached_tokens": 0,
+      "output_tokens": 306,
+      "seconds": 3.09
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng cả hai chứng chỉ. Tổ chức cấp và ngày cấp không được yêu cầu.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 410,
+      "cached_tokens": 0,
+      "output_tokens": 59,
+      "seconds": 1.76
+    }
+  ]
+}

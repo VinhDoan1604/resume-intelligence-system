@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Lucas Ferreira’s browser extension is used weekly by about 1,300 people.",
+    "citations": [
+      {
+        "resume_id": "cv14",
+        "page": 1,
+        "quote": "Used weekly by about 1,300 designers and developers."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1776,
+      "cached_tokens": 0,
+      "output_tokens": 60,
+      "seconds": 1.35
+    }
+  ]
+}

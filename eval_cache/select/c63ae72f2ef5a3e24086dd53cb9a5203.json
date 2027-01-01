@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Compare total work experience length: Daniel Okoro and Lucas Ferreira",
+    "candidates": [
+      {
+        "resume_id": "cv03",
+        "finding": "9 years 7 months total experience.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "6 years 4 months total experience.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14495,
+      "cached_tokens": 0,
+      "output_tokens": 127,
+      "seconds": 2.1
+    }
+  ]
+}

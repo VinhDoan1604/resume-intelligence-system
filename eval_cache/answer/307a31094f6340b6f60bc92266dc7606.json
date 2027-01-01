@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Các hồ sơ được cung cấp không có thông tin về Võ Thị Mai Anh, nên không thể xác định GPA hoặc liệu bạn ấy có đạt mức tối thiểu hay không.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1722,
+      "cached_tokens": 0,
+      "output_tokens": 83,
+      "seconds": 1.62
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Đặng Quốc Huy — high school attended",
+    "candidates": [
+      {
+        "resume_id": "cv19",
+        "finding": "Education lists university only; no high school is provided.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13700,
+      "cached_tokens": 0,
+      "output_tokens": 102,
+      "seconds": 1.71
+    }
+  ]
+}

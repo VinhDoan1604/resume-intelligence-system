@@ -1,0 +1,111 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Omar Haddad",
+    "email": "omar.haddad@example.org",
+    "phone": "+971 4 000 0117",
+    "location": "Dubai, UAE",
+    "links": [],
+    "summary": "Project manager delivering software for construction companies. Started on building sites, so I speak both languages.",
+    "education": [
+      {
+        "institution": "Cedar Coast University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Civil Engineering",
+        "gpa": null,
+        "start_date": "2010-09",
+        "end_date": "2014-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Dunes Construction Tech",
+        "title": "Senior Project Manager",
+        "location": "Dubai",
+        "start_date": "2020-02",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Deliver site inspection software to 12 contractors.",
+          "Manage a team of nine and a yearly budget of $1.2 million.",
+          "Report progress and risks to the client board each month."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Levant Builders",
+        "title": "Site Engineer",
+        "location": "Beirut",
+        "start_date": "2014-08",
+        "end_date": "2019-12",
+        "is_current": false,
+        "description": [
+          "Supervised concrete works for two hospital buildings.",
+          "Coordinated daily work with six subcontractors."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Scrum",
+      "Jira",
+      "Risk management",
+      "AutoCAD",
+      "Power BI"
+    ],
+    "projects": [
+      {
+        "name": "SnagList",
+        "description": [
+          "Mobile checklist for reporting building defects.",
+          "Inspectors attach photos and mark the location of each defect on a floor plan.",
+          "Replaced spreadsheets that were sent by email at the end of each day.",
+          "Shortened the average time to close a defect from 12 to 7 days."
+        ],
+        "url": null,
+        "technologies": [
+          "Jira",
+          "Power Apps"
+        ],
+        "start_date": "2021-03",
+        "end_date": "2021-10",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Project Management Expert",
+        "issuer": "Global PM Board",
+        "date": "2019-05",
+        "page": 1
+      },
+      {
+        "name": "Certified Scrum Lead",
+        "issuer": "Agile Practice Council",
+        "date": "2020-09",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Arabic",
+      "English",
+      "French"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 3746,
+      "cached_tokens": 1460,
+      "output_tokens": 684,
+      "seconds": 4.82
+    }
+  ]
+}

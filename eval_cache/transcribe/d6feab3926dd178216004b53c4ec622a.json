@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Đặng Quốc Huy\nhuy.dang@example.com | 0900 000 119 | Hà Nội | github.example.com/quochuy\n\nMục tiêu nghề nghiệp\nSinh viên năm 3 ngành Khoa học máy tính, yêu thích xử lý ngôn ngữ tự nhiên. Mong muốn thực tập toàn thời gian trong lĩnh vực AI.\n\nHọc vấn\nCử nhân, Khoa học máy tính\nĐại học Khoa học Thăng Long Mới\n09/2024 - 06/2028\nGPA: 2.9/4.0\n\nDự án\nTóm tắt tin tức\n03/2026 - 07/2026\nPython, Transformers, FastAPI\n• Hệ thống tóm tắt tin tức tiếng Việt bằng mô hình ngôn ngữ.\n• Tinh chỉnh mô hình trên 12.000 cặp bài báo và tóm tắt.\n• Đánh giá bằng ROUGE và nhờ 5 người đọc chấm điểm 100 bản tóm tắt.\n• Đóng gói thành API để ứng dụng di động của nhóm sử dụng.\n\nNhận diện cảm xúc bình luận\n10/2025 - 12/2025\nPython, scikit-learn\n• Phân loại cảm xúc 10.000 bình luận mua sắm, F1 đạt 0,84.\n• Làm sạch dữ liệu, chuẩn hóa từ viết tắt và biểu tượng cảm xúc.\n• So sánh hồi quy logistic, SVM và Naive Bayes trên cùng tập kiểm tra.\n• Phân tích 50 lỗi sai để tìm nhóm câu mỉa mai mà mô hình hay nhầm.\n\nKỹ năng\nPython, Transformers, scikit-learn, FastAPI, C++, Git\n\nChứng chỉ\nLập trình Python nâng cao\n05/2025\nHọc viện Mở Trực tuyến\n\nGiải thưởng\nGiải Ba Olympic Tin học Sinh viên\n12/2025\nHội Tin học Trẻ\n\nNgôn ngữ\nTiếng Việt, Tiếng Anh (IELTS 6.0)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3070,
+      "cached_tokens": 0,
+      "output_tokens": 439,
+      "seconds": 3.62
+    }
+  ]
+}

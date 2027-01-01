@@ -1,0 +1,116 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Emily Carter",
+    "email": "emily.carter@example.com",
+    "phone": "(206) 555-0118",
+    "location": "Seattle, WA",
+    "links": [
+      "emilycarter.example.com"
+    ],
+    "summary": "QA engineer who automates the boring parts. I help teams release often without fear.",
+    "education": [
+      {
+        "institution": "Rainier College",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Information Systems",
+        "gpa": "3.5/4.0",
+        "start_date": "2016-09",
+        "end_date": "2020-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Evergreen Apps",
+        "title": "QA Automation Engineer",
+        "location": "Seattle, WA",
+        "start_date": "2022-10",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Wrote 600 Playwright tests that run on every pull request.",
+          "Reduced release testing from two days to three hours.",
+          "Teach developers how to write stable tests."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Puget Games",
+        "title": "QA Tester",
+        "location": "Bellevue, WA",
+        "start_date": "2020-07",
+        "end_date": "2022-09",
+        "is_current": false,
+        "description": [
+          "Reported and verified over 900 defects across three titles.",
+          "Wrote test plans for two multiplayer modes."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Playwright",
+      "Selenium",
+      "Python",
+      "JavaScript",
+      "Jenkins",
+      "SQL"
+    ],
+    "projects": [
+      {
+        "name": "Flaky Finder",
+        "description": [
+          "Tool that ranks unstable tests from CI logs.",
+          "Parses three months of test history and scores each test by how often its result changes.",
+          "Shows the ten worst tests in a weekly report to the team.",
+          "Helped remove 40 unstable tests from the main pipeline."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "SQLite"
+        ],
+        "start_date": "2023-08",
+        "end_date": "2023-12",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Certified Software Tester",
+        "issuer": "Testing Standards Board",
+        "date": "2021-04",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Seattle Code Mentors",
+        "role": "Mentor",
+        "start_date": "2023-01",
+        "end_date": "2024-06",
+        "is_current": false,
+        "description": "Mentored five career changers in test automation.",
+        "page": 1
+      }
+    ],
+    "languages": [
+      "English"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 3762,
+      "cached_tokens": 1460,
+      "output_tokens": 721,
+      "seconds": 4.5
+    }
+  ]
+}

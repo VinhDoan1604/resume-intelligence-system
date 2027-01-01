@@ -1,0 +1,27 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv01",
+      "cv04",
+      "cv10",
+      "cv15",
+      "cv20",
+      "cv21",
+      "cv22",
+      "cv23"
+    ],
+    "search_query": "Chứng chỉ tiếng Anh (IELTS hoặc TOEIC) của từng ứng viên"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14404,
+      "cached_tokens": 0,
+      "output_tokens": 176,
+      "seconds": 2.01
+    }
+  ]
+}

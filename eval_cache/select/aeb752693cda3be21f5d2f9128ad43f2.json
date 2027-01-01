@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [],
+    "search_query": "experience with Rust"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13589,
+      "cached_tokens": 0,
+      "output_tokens": 76,
+      "seconds": 1.37
+    }
+  ]
+}

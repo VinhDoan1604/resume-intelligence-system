@@ -1,0 +1,106 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Carlos Mendoza",
+    "email": "c.mendoza@example.com",
+    "phone": "+52 55 0000 0109",
+    "location": "Guadalajara, Mexico",
+    "links": [],
+    "summary": "Mobile developer building Android and Flutter apps for small businesses. Comfortable talking to customers and releasing every month.",
+    "education": [
+      {
+        "institution": "Universidad Tecnica del Lago",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Computer Systems",
+        "gpa": null,
+        "start_date": "2015-08",
+        "end_date": "2019-12",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Nube Verde",
+        "title": "Mobile Developer",
+        "location": "Guadalajara",
+        "start_date": "2021-04",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Released four Flutter apps with a combined 200,000 installs.",
+          "Added offline sync using SQLite.",
+          "Collect feedback from shop owners and plan the monthly releases."
+        ],
+        "page": 1
+      },
+      {
+        "company": "AppTaller",
+        "title": "Junior Android Developer",
+        "location": "Zapopan",
+        "start_date": "2020-01",
+        "end_date": "2021-03",
+        "is_current": false,
+        "description": [
+          "Maintained a Kotlin delivery app and fixed crash reports.",
+          "Translated the app into English and Portuguese."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Flutter",
+      "Dart",
+      "Kotlin",
+      "Firebase",
+      "SQLite",
+      "Git",
+      "REST APIs"
+    ],
+    "projects": [
+      {
+        "name": "RutaBus",
+        "description": [
+          "Bus arrival app for Guadalajara commuters.",
+          "Combined open transit schedules with live positions shared by riders.",
+          "Added an offline map so the app works without mobile data.",
+          "Reached 9,000 monthly users within half a year, mostly through word of mouth."
+        ],
+        "url": null,
+        "technologies": [
+          "Flutter",
+          "Firebase"
+        ],
+        "start_date": "2022-05",
+        "end_date": "2022-11",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Associate Android Developer",
+        "issuer": "Mobile Dev Council",
+        "date": "2020-10",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Spanish",
+      "English (C1)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4748,
+      "cached_tokens": 1460,
+      "output_tokens": 637,
+      "seconds": 4.92
+    }
+  ]
+}

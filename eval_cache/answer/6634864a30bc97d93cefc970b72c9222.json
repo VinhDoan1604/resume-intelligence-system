@@ -1,0 +1,89 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Ba ứng viên phù hợp nhất, theo thứ tự: **1. Nguyễn Minh Khang** — đáp ứng các yêu cầu về sinh viên năm 4, GPA 8.4/10, Python và kinh nghiệm dự án/việc làm với TensorFlow; có kinh nghiệm dữ liệu ảnh, chatbot dùng embedding, API, Docker, SQL và TOEIC. **Chưa xác nhận** có thể làm toàn thời gian đủ 6 tháng. **2. Nguyen Minh Khoa** — sinh viên năm cuối, GPA 3.62/4.0, có Python, kinh nghiệm ML và dự án NLP/tìm kiếm; có Git, SQL, Docker, API và IELTS. Hồ sơ nêu mong muốn thực tập toàn thời gian từ tháng 1/2027 nhưng **không xác nhận thời lượng 6 tháng**. **3. Aisha Rahman** — sinh viên năm 4, GPA 3.81/4.00, có Python, kinh nghiệm thị giác máy tính và dự án RAG; sẵn sàng thực tập toàn thời gian từ tháng 2/2027. Hồ sơ **không xác nhận thời lượng 6 tháng**. Cả ba đều có dự án ML và sử dụng framework phù hợp; thời lượng toàn thời gian 6 tháng là yêu cầu bắt buộc chưa được xác nhận rõ cho ứng viên nào.",
+    "citations": [
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Sinh viên năm 4 ngành Trí tuệ nhân tạo"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tìm vị trí thực tập AI từ 6 tháng"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Đóng gói API dự đoán bằng FastAPI và Docker."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tiếng Anh: TOEIC 820"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Final-year Computer Science student focused on natural language processing."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Looking for a full-time AI internship from January 2027."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Measured Recall@5 on 80 hand-written questions, improving it from 0.68 to 0.86 with hybrid search."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Vietnamese (native), English (IELTS 7.0)"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Fourth-year AI student with internship experience in computer vision."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Available for a full-time placement from February 2027."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Campus FAQ chatbot using retrieval-augmented generation."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 4363,
+      "cached_tokens": 0,
+      "output_tokens": 963,
+      "seconds": 6.99
+    }
+  ]
+}

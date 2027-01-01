@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv03",
+      "cv15"
+    ],
+    "search_query": "candidates with a Kubernetes certification"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14387,
+      "cached_tokens": 0,
+      "output_tokens": 66,
+      "seconds": 1.27
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Các ứng viên có chứng chỉ tiếng Anh được nêu trong hồ sơ:\n- Nguyen Minh Khoa (cv01): IELTS 7.0.\n- Lê Hoàng Phúc: TOEIC 750.\n- Pham Gia Bao: TOEIC 680.\n- Nguyen Minh Khoa (cv15): IELTS 6.5.\n- Đặng Quốc Huy: IELTS 6.0.\n- Nguyễn Minh Khang: TOEIC 820.\n- Trần Quốc Bảo: IELTS 6.5.\n- Le Thao Vy: TOEIC 650.\n- Phạm Gia Huy: TOEIC 785.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Vietnamese (native), English (IELTS 7.0)"
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Tiếng Việt, Tiếng Anh (TOEIC 750)"
+      },
+      {
+        "resume_id": "cv10",
+        "page": 1,
+        "quote": "Vietnamese, English (TOEIC 680)"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "Vietnamese, English (IELTS 6.5)"
+      },
+      {
+        "resume_id": "cv19",
+        "page": 1,
+        "quote": "Tiếng Việt, Tiếng Anh (IELTS 6.0)"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tiếng Anh: TOEIC 820"
+      },
+      {
+        "resume_id": "cv21",
+        "page": 1,
+        "quote": "Vietnamese (native) · English (IELTS 6.5)"
+      },
+      {
+        "resume_id": "cv22",
+        "page": 1,
+        "quote": "English (TOEIC 650)"
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "785\nĐiểm TOEIC"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 10352,
+      "cached_tokens": 0,
+      "output_tokens": 573,
+      "seconds": 4.51
+    }
+  ]
+}

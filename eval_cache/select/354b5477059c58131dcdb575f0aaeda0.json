@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Top AI/ML internship candidates matching student status, GPA, Python/ML projects, six-month full-time availability, and Ho Chi Minh City on-site",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "CS senior, 3.62 GPA, NLP internship and projects; Ho Chi Minh City.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "Data Science student, 8.7/10 GPA, speech ML work, seeks six-month internship.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Experienced backend engineer; no recent student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "IT senior in Ho Chi Minh City, full-time availability, computer vision projects; GPA unstated.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Product designer; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "Experienced data analyst; no recent student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Marketing coordinator; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "Experienced ML engineer; no recent student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Mobile developer; no relevant AI/ML student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "Recent IT graduate, but no qualifying ML project or stated six-month availability.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "AI student, 3.81 GPA, computer vision and RAG projects; available from February.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "Experienced accountant; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Computational linguistics researcher; not a recent student internship profile.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Frontend developer; no relevant AI/ML background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "Experienced DevOps engineer; no recent student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "Statistics student, 3.3 GPA and ML projects; location and availability are concerns.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Experienced project manager; no relevant AI/ML student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "Experienced QA engineer; no recent student background.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "CS student with NLP projects, but 2.9 GPA falls below requirement.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "AI student in Ho Chi Minh City, 8.4/10 GPA, ML internship and projects; seeks six months.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "Software engineering student; no demonstrated ML project or ML framework use.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "Recent IT graduate with ML projects, but 3.0 GPA falls below requirement.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "Data Science student with ML projects; GPA and six-month availability unstated.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Chef; no relevant AI/ML background.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14495,
+      "cached_tokens": 0,
+      "output_tokens": 1139,
+      "seconds": 10.25
+    }
+  ]
+}

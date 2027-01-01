@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "The resume does not give information about whether Sofia Lindqvist has a driving licence.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1461,
+      "cached_tokens": 0,
+      "output_tokens": 60,
+      "seconds": 1.37
+    }
+  ]
+}

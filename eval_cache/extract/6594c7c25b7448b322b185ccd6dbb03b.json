@@ -1,0 +1,85 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Trevor Banks",
+    "email": "trevor.banks@example.com",
+    "phone": "(303) 555-0107",
+    "location": "Denver, CO",
+    "links": [],
+    "summary": "Marketing coordinator with experience in email campaigns and local events. Known for clear writing and calm planning.",
+    "education": [
+      {
+        "institution": "Front Range Community College",
+        "degree": "Associate Degree",
+        "field_of_study": "Business Administration",
+        "gpa": null,
+        "start_date": "2017-08",
+        "end_date": "2019-05",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Pinecrest Outdoor",
+        "title": "Marketing Coordinator",
+        "location": "Denver, CO",
+        "start_date": "2021-02",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Plan monthly newsletters for 25,000 subscribers.",
+          "Manage a yearly event budget of $80,000.",
+          "Work with a local photographer to prepare seasonal campaigns."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Summit Coffee",
+        "title": "Shift Supervisor",
+        "location": "Boulder, CO",
+        "start_date": "2019-06",
+        "end_date": "2021-01",
+        "is_current": false,
+        "description": [
+          "Trained eight new baristas and handled weekly schedules.",
+          "Kept stock records and placed weekly supplier orders."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Mailchimp",
+      "Canva",
+      "Copywriting",
+      "Event planning",
+      "Google Analytics"
+    ],
+    "projects": [],
+    "certifications": [
+      {
+        "name": "Email Marketing Certificate",
+        "issuer": "Marketer's Guild",
+        "date": "2022-05",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "English",
+      "Spanish (conversational)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1714,
+      "cached_tokens": 1460,
+      "output_tokens": 534,
+      "seconds": 3.76
+    }
+  ]
+}

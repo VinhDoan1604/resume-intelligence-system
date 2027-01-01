@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Daniel Okoro API latency reduction at Parcelwise",
+    "candidates": [
+      {
+        "resume_id": "cv03",
+        "finding": "Cut p95 API latency from 480 ms to 120 ms, a 360 ms reduction.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14497,
+      "cached_tokens": 0,
+      "output_tokens": 109,
+      "seconds": 2.26
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "PROJECTS\nReceiptBench, Python, PyTorch, Label Studio (Feb 2023 - Oct 2023)\n• Public benchmark of 1,200 photographed receipts with field labels.\n• Collected receipts in six languages with folds, shadows and faded ink.\n• Wrote the labeling guide and trained four annotators.\n• Compared five extraction models and released the evaluation scripts.\nreceiptbench.example.org\n\nEDUCATION\nStraits Technological University, Master of Science, Artificial Intelligence (Aug 2020 - Jun 2022)\nGPA: 4.6\nStraits Technological University, Bachelor of Engineering, Computer Engineering (Aug 2016 - May 2020)\n\nCERTIFICATIONS\nMachine Learning Engineer, Professional, CloudCert Institute (Jan 2024)\n\nAWARDS\nDean's List, Straits Technological University (Dec 2021)\n\nPUBLICATIONS\nReceiptBench: Measuring Extraction on Crumpled Receipts, Workshop on Document Intelligence (Nov 2023)\n\nSKILLS\nPython, PyTorch, ONNX, Docker, AWS, Airflow, SQL\n\nLANGUAGES\nEnglish, Mandarin",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 313,
+      "seconds": 4.59
+    }
+  ]
+}

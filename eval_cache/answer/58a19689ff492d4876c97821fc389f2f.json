@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Phạm Gia Huy giảm MAPE từ 31% của mô hình cơ sở xuống còn 18% bằng cách xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn. 【cv23, tr. 1】",
+    "citations": [
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "Sai số MAPE giảm từ 31% của mô hình cơ sở xuống còn 18%."
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "Mình xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2109,
+      "cached_tokens": 0,
+      "output_tokens": 141,
+      "seconds": 1.71
+    }
+  ]
+}

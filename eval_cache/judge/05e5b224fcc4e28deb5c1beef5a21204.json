@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies Daniel Okoro, and both stated durations are within the allowed tolerance.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 431,
+      "cached_tokens": 0,
+      "output_tokens": 58,
+      "seconds": 1.79
+    }
+  ]
+}

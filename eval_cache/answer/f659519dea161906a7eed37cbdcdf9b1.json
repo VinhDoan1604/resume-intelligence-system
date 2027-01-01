@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Lê Hoàng Phúc thực tập tại Công ty Hạt Mầm Số từ 07/2026 đến 10/2026.",
+    "citations": [
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "07/2026 - 10/2026"
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Thực tập sinh Python - Công ty Hạt Mầm Số"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2100,
+      "cached_tokens": 0,
+      "output_tokens": 99,
+      "seconds": 1.37
+    }
+  ]
+}

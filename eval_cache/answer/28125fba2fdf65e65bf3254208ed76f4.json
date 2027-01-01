@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Nguyễn Minh Khang increased the model’s accuracy from 86% to 91%, a 5-percentage-point improvement.",
+    "citations": [
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Huấn luyện lại mô hình TensorFlow, tăng độ chính xác từ 86% lên 91%."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1752,
+      "cached_tokens": 0,
+      "output_tokens": 80,
+      "seconds": 1.2
+    }
+  ]
+}

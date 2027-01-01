@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly states that p95 latency fell from 480 ms to 120 ms, a reduction of 360 ms or 75%.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 409,
+      "cached_tokens": 0,
+      "output_tokens": 60,
+      "seconds": 1.6
+    }
+  ]
+}

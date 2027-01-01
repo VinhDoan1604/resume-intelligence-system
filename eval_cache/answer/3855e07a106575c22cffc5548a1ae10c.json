@@ -1,0 +1,89 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "1. **Nguyen Minh Khoa** — strongest fit for the role’s NLP/search work: he has a retrieval-based question-answering project and a machine-learning internship. He meets the student, GPA, Python and ML-framework requirements; full-time availability is stated, but six-month availability and object-oriented Python are not stated. 2. **Nguyễn Minh Khang** — strong applied fit, with an AI internship and a Vietnamese chatbot project using embeddings. He meets the student, GPA, Python and framework requirements, and seeks an internship of at least six months; full-time availability and object-oriented Python are not stated. 3. **Aisha Rahman** — relevant RAG chatbot and computer-vision experience, with Python and PyTorch. She meets the student and GPA requirements and says she is available for a full-time placement; six-month availability and object-oriented Python are not stated. **Conclusion:** Khoa, Khang and Aisha are the three most relevant based on the resumes, though none explicitly confirms every must-have item.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Final-year Computer Science student focused on natural language processing."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Question answering over lecture notes with retrieval and cited answers."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Looking for a full-time AI internship from January 2027."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Python, PyTorch, scikit-learn"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tìm vị trí thực tập AI từ 6 tháng"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Đóng gói API dự đoán bằng FastAPI và Docker."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Fourth-year AI student with internship experience in computer vision."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Campus FAQ chatbot using retrieval-augmented generation."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Available for a full-time placement from February 2027."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Python, PyTorch, OpenCV,"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 6556,
+      "cached_tokens": 0,
+      "output_tokens": 1285,
+      "seconds": 10.08
+    }
+  ]
+}

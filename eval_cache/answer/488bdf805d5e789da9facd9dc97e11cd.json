@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Daniel Okoro and Nguyen Minh Khoa hold a Kubernetes certification.",
+    "citations": [
+      {
+        "resume_id": "cv03",
+        "page": 2,
+        "quote": "Certified Kubernetes Operator, CloudCert Institute (Feb 2021)"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "Certified Kubernetes Operator"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 3271,
+      "cached_tokens": 0,
+      "output_tokens": 151,
+      "seconds": 2.08
+    }
+  ]
+}

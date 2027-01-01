@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đủ cả 9 ứng viên cùng chứng chỉ và điểm tương ứng; hai ứng viên trùng tên được phân biệt bằng điểm IELTS.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 639,
+      "cached_tokens": 0,
+      "output_tokens": 64,
+      "seconds": 1.96
+    }
+  ]
+}

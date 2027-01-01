@@ -1,0 +1,134 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Mei-Ling Zhou",
+    "email": "meiling.zhou@example.org",
+    "phone": "+65 6000 0108",
+    "location": "Singapore",
+    "links": [
+      "github.example.com/mlzhou"
+    ],
+    "summary": "Machine learning engineer working on document understanding and OCR. I care about honest evaluation and models that are easy to maintain.",
+    "education": [
+      {
+        "institution": "Straits Technological University",
+        "degree": "Master of Science",
+        "field_of_study": "Artificial Intelligence",
+        "gpa": "4.6",
+        "start_date": "2020-08",
+        "end_date": "2022-06",
+        "is_current": false,
+        "page": 2
+      },
+      {
+        "institution": "Straits Technological University",
+        "degree": "Bachelor of Engineering",
+        "field_of_study": "Computer Engineering",
+        "gpa": null,
+        "start_date": "2016-08",
+        "end_date": "2020-05",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "experience": [
+      {
+        "company": "Papertrail AI",
+        "title": "Machine Learning Engineer",
+        "location": "Singapore",
+        "start_date": "2022-07",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Deploy invoice extraction models processing 90,000 pages per day.",
+          "Built an evaluation suite covering 14 document types.",
+          "Review model errors with customers every two weeks."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Harbourfront Bank",
+        "title": "Data Science Intern",
+        "location": "Singapore",
+        "start_date": "2021-05",
+        "end_date": "2021-08",
+        "is_current": false,
+        "description": [
+          "Prototyped a gradient boosting model for loan default risk.",
+          "Explained the model's main risk factors to the credit team."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "ONNX",
+      "Docker",
+      "AWS",
+      "Airflow",
+      "SQL"
+    ],
+    "projects": [
+      {
+        "name": "ReceiptBench",
+        "description": [
+          "Public benchmark of 1,200 photographed receipts with field labels.",
+          "Collected receipts in six languages with folds, shadows and faded ink.",
+          "Wrote the labeling guide and trained four annotators.",
+          "Compared five extraction models and released the evaluation scripts."
+        ],
+        "url": "receiptbench.example.org",
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "Label Studio"
+        ],
+        "start_date": "2023-02",
+        "end_date": "2023-10",
+        "is_current": false,
+        "page": 2
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Machine Learning Engineer, Professional",
+        "issuer": "CloudCert Institute",
+        "date": "2024-01",
+        "page": 2
+      }
+    ],
+    "awards": [
+      {
+        "title": "Dean's List",
+        "issuer": "Straits Technological University",
+        "date": "2021-12",
+        "page": 2
+      }
+    ],
+    "publications": [
+      {
+        "title": "ReceiptBench: Measuring Extraction on Crumpled Receipts",
+        "venue": "Workshop on Document Intelligence",
+        "date": "2023-11",
+        "url": null,
+        "page": 2
+      }
+    ],
+    "activities": [],
+    "languages": [
+      "English",
+      "Mandarin"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1868,
+      "cached_tokens": 1460,
+      "output_tokens": 924,
+      "seconds": 6.13
+    }
+  ]
+}

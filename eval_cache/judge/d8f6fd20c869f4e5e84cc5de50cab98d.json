@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đúng 9 ứng viên nhưng thiếu Nguyen Minh Khoa cv15 và Emily Carter.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 694,
+      "cached_tokens": 0,
+      "output_tokens": 68,
+      "seconds": 1.77
+    }
+  ]
+}

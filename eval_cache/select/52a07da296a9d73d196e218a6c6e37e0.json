@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv15"
+    ],
+    "search_query": "Nguyen Minh Khoa (DevOps engineer) award received"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13598,
+      "cached_tokens": 0,
+      "output_tokens": 104,
+      "seconds": 1.48
+    }
+  ]
+}

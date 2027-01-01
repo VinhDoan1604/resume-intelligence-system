@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv11"
+    ],
+    "search_query": "Aisha Rahman programming courses taught"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13593,
+      "cached_tokens": 0,
+      "output_tokens": 70,
+      "seconds": 1.52
+    }
+  ]
+}

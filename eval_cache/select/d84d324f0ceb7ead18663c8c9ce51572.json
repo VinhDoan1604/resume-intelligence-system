@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Phạm Gia Huy bike-rental demand forecast error reduction method",
+    "candidates": [
+      {
+        "resume_id": "cv23",
+        "finding": "Added time-based features and used Random Forest; MAPE fell from 31% to 18%.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13707,
+      "cached_tokens": 0,
+      "output_tokens": 129,
+      "seconds": 2.0
+    }
+  ]
+}

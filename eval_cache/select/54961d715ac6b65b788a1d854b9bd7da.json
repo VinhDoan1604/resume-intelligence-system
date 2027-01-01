@@ -1,0 +1,30 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv01",
+      "cv02",
+      "cv06",
+      "cv08",
+      "cv10",
+      "cv11",
+      "cv15",
+      "cv16",
+      "cv20",
+      "cv21",
+      "cv23"
+    ],
+    "search_query": "candidates with GPA meeting the job description threshold"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13599,
+      "cached_tokens": 0,
+      "output_tokens": 353,
+      "seconds": 3.66
+    }
+  ]
+}

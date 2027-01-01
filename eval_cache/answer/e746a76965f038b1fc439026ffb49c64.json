@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Resume của Đặng Quốc Huy không cho biết trường trung học phổ thông.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1872,
+      "cached_tokens": 0,
+      "output_tokens": 34,
+      "seconds": 1.01
+    }
+  ]
+}

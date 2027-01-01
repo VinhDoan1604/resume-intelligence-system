@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies the Innovation Award; the question does not ask for the awarding organization or date.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 387,
+      "cached_tokens": 0,
+      "output_tokens": 54,
+      "seconds": 1.72
+    }
+  ]
+}

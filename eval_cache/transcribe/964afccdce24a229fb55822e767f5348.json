@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Omar Haddad\n\nProfile\nProject manager delivering software for construction companies. Started on\nbuilding sites, so I speak both languages.\n\nExperience\nSenior Project Manager, Dunes Construction Tech, Dubai (02/2020 - Present)\n• Deliver site inspection software to 12 contractors.\n• Manage a team of nine and a yearly budget of $1.2 million.\n• Report progress and risks to the client board each month.\nSite Engineer, Levant Builders, Beirut (08/2014 - 12/2019)\n• Supervised concrete works for two hospital buildings.\n• Coordinated daily work with six subcontractors.\n\nProjects\nSnagList, Jira, Power Apps (03/2021 - 10/2021)\n• Mobile checklist for reporting building defects.\n• Inspectors attach photos and mark the location of each defect on a floor plan.\n• Replaced spreadsheets that were sent by email at the end of each day.\n• Shortened the average time to close a defect from 12 to 7 days.\n\nEducation\nCedar Coast University, Bachelor of Engineering, Civil Engineering (09/2010 -\n06/2014)\n\nContact\nomar.haddad@example.org\n+971 4 000 0117\nDubai, UAE\n\nSkills\nScrum, Jira, Risk management,\nAutoCAD, Power BI\n\nLanguages\nArabic, English, French\n\nCertifications\nProject Management Expert, Global\nPM Board (05/2019)\nCertified Scrum Lead, Agile Practice\nCouncil (09/2020)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 2139,
+      "cached_tokens": 0,
+      "output_tokens": 312,
+      "seconds": 2.85
+    }
+  ]
+}

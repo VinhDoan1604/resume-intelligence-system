@@ -1,0 +1,22 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv01",
+      "cv11",
+      "cv20"
+    ],
+    "search_query": "Ứng viên đã xây dựng chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13604,
+      "cached_tokens": 0,
+      "output_tokens": 169,
+      "seconds": 2.39
+    }
+  ]
+}

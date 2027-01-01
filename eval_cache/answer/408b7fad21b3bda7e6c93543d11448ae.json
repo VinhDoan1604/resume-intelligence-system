@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "There are two candidates named Nguyen Minh Khoa: cv01 attended Southern City University of Technology; cv15 attended Red River University.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Southern City University of Technology"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "Red River University"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1972,
+      "cached_tokens": 0,
+      "output_tokens": 148,
+      "seconds": 2.18
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "The three most relevant are:\n1. **Nguyen Minh Khoa** — Strong match for NLP/RAG, with a 3.62/4.0 GPA, Python and PyTorch skills, and a stated full-time AI internship start in January 2027. Must-haves: student/major, GPA, Python, ML project and ML framework are met; six-month full-time availability is not fully stated (duration is unspecified). OOP is not stated. [cv01]\n2. **Nguyễn Minh Khang** — Strong AI fit with an 8.4/10 GPA, Python, TensorFlow, and computer-vision and chatbot projects; seeks an AI internship of at least six months. Must-haves: student/major, GPA, Python, ML project and framework are met; full-time availability is not stated. OOP is not stated. [cv20]\n3. **Tran Thu Ha** — Relevant speech-ML experience, with an 8.7/10 GPA, Python and TensorFlow, and she seeks a six-month speech or language technology internship. Must-haves: student/major, GPA, Python, ML project and framework are met; full-time availability is not stated. OOP is not stated. [cv02]\n\nThese three are the strongest overall matches, though none of the resumes explicitly confirms every must-have, particularly OOP and full-time availability for six months.\n\nCitations are included for each candidate and their key facts.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Looking for a full-time AI internship from January 2027."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Question answering over lecture notes with retrieval and cited answers."
+      },
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Python, PyTorch, scikit-learn, SQL, Docker, Git, FastAPI, Hugging Face"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Tìm vị trí thực tập AI từ 6 tháng"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Python, C++, SQL"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "TensorFlow, Keras"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Looking for a six-month internship in speech or language technology."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Train keyword spotting models in TensorFlow and report weekly results."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Python"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 9671,
+      "cached_tokens": 0,
+      "output_tokens": 1083,
+      "seconds": 8.35
+    }
+  ]
+}

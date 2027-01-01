@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "Đỗ Thị Hoài An email liên lạc",
+    "candidates": [
+      {
+        "resume_id": "cv24",
+        "finding": "Email: an.do.chef@example.com.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13703,
+      "cached_tokens": 0,
+      "output_tokens": 105,
+      "seconds": 1.9
+    }
+  ]
+}

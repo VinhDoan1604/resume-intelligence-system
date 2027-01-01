@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv11",
+      "cv04"
+    ],
+    "search_query": "Kỹ năng chung của Aisha Rahman và Lê Hoàng Phúc"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13601,
+      "cached_tokens": 0,
+      "output_tokens": 107,
+      "seconds": 1.77
+    }
+  ]
+}

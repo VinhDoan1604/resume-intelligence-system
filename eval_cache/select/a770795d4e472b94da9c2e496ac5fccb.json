@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "GPA requirement comparison: Grace Mwangi and Đặng Quốc Huy",
+    "candidates": [
+      {
+        "resume_id": "cv16",
+        "finding": "GPA 3.3/4.0, above the 3.2/4.0 minimum.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "GPA 2.9/4.0, below the 3.2/4.0 minimum.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13706,
+      "cached_tokens": 0,
+      "output_tokens": 176,
+      "seconds": 2.09
+    }
+  ]
+}

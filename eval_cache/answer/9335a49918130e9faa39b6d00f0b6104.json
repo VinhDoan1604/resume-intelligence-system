@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Grace Mwangi’s resumes do not give her date of birth.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1338,
+      "cached_tokens": 0,
+      "output_tokens": 51,
+      "seconds": 1.26
+    }
+  ]
+}

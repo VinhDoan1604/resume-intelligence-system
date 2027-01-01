@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "Ứng viên có GPA từ 3.2/4.0 hoặc 8.0/10 trở lên",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "GPA 3.62/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "GPA 8.7/10, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "GPA 8.1/10, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "GPA 4.6, không nêu thang điểm.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "GPA 3.5/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "GPA 3.81/4.00, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "GPA 7.9, dưới ngưỡng 8.0/10.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "GPA 3.2/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "GPA 3.3/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "GPA 3.5/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "GPA 2.9/4.0, dưới ngưỡng.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "GPA 8.4/10, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "GPA 3.6/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "GPA 3.0/4.0, dưới ngưỡng.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "GPA 3.4/4.0, đạt ngưỡng.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Không nêu GPA.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13702,
+      "cached_tokens": 0,
+      "output_tokens": 894,
+      "seconds": 6.47
+    }
+  ]
+}

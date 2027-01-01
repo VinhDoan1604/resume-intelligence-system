@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer identifies both candidates and the correct certification.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 409,
+      "cached_tokens": 0,
+      "output_tokens": 24,
+      "seconds": 1.27
+    }
+  ]
+}

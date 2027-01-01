@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv04"
+    ],
+    "search_query": "Công ty thực tập và thời gian thực tập của Lê Hoàng Phúc"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13602,
+      "cached_tokens": 0,
+      "output_tokens": 63,
+      "seconds": 1.42
+    }
+  ]
+}

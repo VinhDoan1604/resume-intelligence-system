@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Aisha Rahman\n\nProfile\nFourth-year AI student with internship experience in computer vision. Available\nfor a full-time placement from February 2027.\n\nExperience\nComputer Vision Intern\nMar 2026 - Aug 2026\nVisionPalm | Kuala Lumpur\n• Trained a YOLO model to count palm fruit bunches from drone images.\n• Reduced labeling time by 35% with model-assisted annotation.\n• Compared model counts with manual counts on 25 plantation blocks.\n\nProjects\nSignBridge\nOct 2025 - Feb 2026\nPython, PyTorch, MediaPipe\n• Real-time Malaysian sign language recognition from webcam video.\n• Extracted hand and pose landmarks and classified them with an LSTM\nnetwork.\n• Collected 2,400 clips of 40 signs from 16 volunteers.\n• Achieved 89% accuracy on signers the model had not seen before.\n\nHaloChat\nSep 2026 - Nov 2026\nPython, LangChain, PostgreSQL\n• Campus FAQ chatbot using retrieval-augmented generation.\n• Indexed 350 pages of student handbook and faculty web pages.\n• Answers include a link to the source page, and the bot declines when nothing\nrelevant is found.\n• Tested with 60 student questions, of which 51 were answered correctly.\n\nEducation\nKlang Valley University\nSep 2023 - Aug 2027\nBachelor of Computer Science, Artificial Intelligence\nGPA: 3.81/4.00\n\nContact\naisha.rahman@example.net\n+60 3 0000 0111\nKuala Lumpur, Malaysia\nlinkedin.example.com/in/aisharahman\n\nSkills\nPython, PyTorch, OpenCV,\nLangChain, PostgreSQL, Docker\n\nLanguages\nMalay, English\n\nCertifications\nComputer Vision\nJun 2025\nSpecialization\nOpenCourse Hub\n\nAwards\nNational AI Challenge\nMay 2026\nFinalist\nMalaysian Student Tech Council",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 421,
+      "seconds": 4.13
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv09",
+      "cv02"
+    ],
+    "search_query": "Compare Carlos Mendoza and Tran Thu Ha against the AI/ML Intern job requirements"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14395,
+      "cached_tokens": 0,
+      "output_tokens": 94,
+      "seconds": 1.61
+    }
+  ]
+}

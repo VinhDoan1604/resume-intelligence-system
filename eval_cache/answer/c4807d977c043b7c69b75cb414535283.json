@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Daniel Okoro reduced p95 API latency at Parcelwise by 360 ms, from 480 ms to 120 ms. 【cv03, p.1】",
+    "citations": [
+      {
+        "resume_id": "cv03",
+        "page": 1,
+        "quote": "Cut p95 API latency from 480 ms to 120 ms by redesigning the PostgreSQL schema."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1904,
+      "cached_tokens": 0,
+      "output_tokens": 87,
+      "seconds": 1.28
+    }
+  ]
+}

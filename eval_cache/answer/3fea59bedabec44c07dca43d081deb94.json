@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Võ Thị Mai Anh có GPA 7.9/10; không đạt mức tối thiểu của job description là 8.0/10.",
+    "citations": [
+      {
+        "resume_id": "cv12",
+        "page": 1,
+        "quote": "GPA: 7.9"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2001,
+      "cached_tokens": 0,
+      "output_tokens": 195,
+      "seconds": 2.64
+    }
+  ]
+}

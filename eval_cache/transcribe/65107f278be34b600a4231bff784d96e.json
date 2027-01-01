@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Carlos Mendoza\n\nContact\nc.mendoza@example.com\n+52 55 0000 0109\nGuadalajara, Mexico\n\nSkills\n• Flutter\n• Dart\n• Kotlin\n• Firebase\n• SQLite\n• Git\n• REST APIs\n\nLanguages\n• Spanish\n• English (C1)\n\nCertifications\nAssociate Android\nDeveloper\nOct 2020\nMobile Dev Council\n\nProfile\nMobile developer building Android and Flutter apps for small businesses.\nComfortable talking to customers and releasing every month.\n\nExperience\nMobile Developer\nApr 2021 - Present\nNube Verde | Guadalajara\n• Released four Flutter apps with a combined 200,000 installs.\n• Added offline sync using SQLite.\n• Collect feedback from shop owners and plan the monthly releases.\n\nJunior Android Developer\nJan 2020 - Mar 2021\nAppTaller | Zapopan\n• Maintained a Kotlin delivery app and fixed crash reports.\n• Translated the app into English and Portuguese.\n\nProjects\nRutaBus\nMay 2022 - Nov 2022\nFlutter, Firebase\n• Bus arrival app for Guadalajara commuters.\n• Combined open transit schedules with live positions shared by riders.\n• Added an offline map so the app works without mobile data.\n• Reached 9,000 monthly users within half a year, mostly through word of\nmouth.\n\nEducation\nUniversidad Tecnica del Lago\nAug 2015 - Dec 2019\nBachelor of Science, Computer Systems",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 342,
+      "seconds": 3.51
+    }
+  ]
+}

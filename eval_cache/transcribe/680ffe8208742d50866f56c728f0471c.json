@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Projects\nQuiet Pager\nFebruary 2024 - August 2024\nPython, Prometheus\n• Alert grouping service that reduced night alerts by 60%.\n• Groups related alerts by service and time window before paging anyone.\n• Stores alert history so teams can find rules that never lead to action.\n• Rolled out to five teams after a four-week trial.\n\nEducation\nRed River University\nSeptember 2016 - June 2020\nBachelor of Engineering, Computer Networks\nGPA: 3.2/4.0\n\nCertifications\nCertified Kubernetes Operator\nNovember 2022\nCloudCert Institute\nLinux System Engineer\nJune 2021\nOpen Systems Board\n\nAwards\nInnovation Award\nMarch 2025\nSkylark Cloud\n\nSkills\nKubernetes, Terraform, Ansible, Prometheus, Linux, Bash, Python\n\nLanguages\nVietnamese, English (IELTS 6.5)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 188,
+      "seconds": 2.2
+    }
+  ]
+}

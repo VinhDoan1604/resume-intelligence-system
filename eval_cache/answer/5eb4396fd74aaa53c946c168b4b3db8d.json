@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Grace Mwangi meets the GPA requirement with 3.3/4.0. Đặng Quốc Huy does not meet it with 2.9/4.0. Grace meets the requirement.",
+    "citations": [
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "GPA: 3.3/4.0"
+      },
+      {
+        "resume_id": "cv19",
+        "page": 1,
+        "quote": "GPA: 2.9/4.0"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2736,
+      "cached_tokens": 0,
+      "output_tokens": 108,
+      "seconds": 3.27
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng Nguyen Minh Khoa và Nguyễn Minh Khang, nhưng bỏ sót Aisha Rahman.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 470,
+      "cached_tokens": 0,
+      "output_tokens": 59,
+      "seconds": 1.76
+    }
+  ]
+}

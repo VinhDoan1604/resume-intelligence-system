@@ -1,0 +1,12 @@
+.env
+.git
+.venv
+.cache
+.state
+.claude
+.pytest_cache
+**/__pycache__
+out
+*.md
+!job_description.md
+!prompts/*.md

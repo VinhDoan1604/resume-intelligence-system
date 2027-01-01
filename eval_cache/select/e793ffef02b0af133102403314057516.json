@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv01",
+      "cv04",
+      "cv12",
+      "cv20",
+      "cv21"
+    ],
+    "search_query": "Ứng viên có địa điểm cư trú tại Thành phố Hồ Chí Minh"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14395,
+      "cached_tokens": 0,
+      "output_tokens": 152,
+      "seconds": 1.99
+    }
+  ]
+}

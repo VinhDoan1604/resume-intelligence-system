@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv03",
+      "cv14"
+    ],
+    "search_query": "total work experience length for Daniel Okoro and Lucas Ferreira"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14392,
+      "cached_tokens": 0,
+      "output_tokens": 36,
+      "seconds": 1.3
+    }
+  ]
+}

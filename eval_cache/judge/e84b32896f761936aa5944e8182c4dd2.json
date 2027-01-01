@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Danh sách nêu đúng 10 ứng viên nhưng bỏ sót Emily Carter (3.5/4.0).",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 761,
+      "cached_tokens": 0,
+      "output_tokens": 39,
+      "seconds": 1.71
+    }
+  ]
+}

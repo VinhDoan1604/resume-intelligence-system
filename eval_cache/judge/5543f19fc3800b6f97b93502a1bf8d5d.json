@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer identifies all four candidates and notes that Hannah Weiss has two publications.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 455,
+      "cached_tokens": 0,
+      "output_tokens": 29,
+      "seconds": 1.62
+    }
+  ]
+}

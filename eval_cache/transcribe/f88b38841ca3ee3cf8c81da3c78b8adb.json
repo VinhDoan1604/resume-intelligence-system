@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Đỗ Thị Hoài An\nĐầu bếp món Việt · Bếp nóng\nan.do.chef@example.com ~ 0900 000 024 ~ Huế ~ example.com/bepcuaan\n\nĐôi lời về tôi\nNăm năm đứng bếp, tôi yêu nhất việc biến nguyên liệu theo mùa thành những món ăn mang hương vị\nmiền Trung. Tôi muốn tìm vị trí bếp chính tại một nhà hàng để cao sự chỉn chu và tinh thần làm việc\nnhóm.\n\nHành trình trong bếp\nTổ trưởng bếp nóng · Nhà hàng Sen Vàng\nTháng 3, 2023 – nay\nĐiều phối 4 phụ bếp mỗi ca, phục vụ khoảng 120 suất buổi tối và giảm lượng thực phẩm bỏ đi nhờ kế\nhoạch sơ chế theo đặt bàn.\n\nPhụ bếp · Quán Bếp Nhà Mộc\nTháng 7, 2021 – Tháng 2, 2023\nSơ chế nguyên liệu, nấu nước dùng và giữ khu bếp đạt yêu cầu vệ sinh an toàn thực phẩm.\n\nMón tôi tự hào\nThực đơn bốn mùa xứ Huế (2024)\nTôi xây dựng thực đơn 12 món thay đổi theo mùa từ nguyên liệu của các nhà vườn địa phương. Mỗi món\nđược thử khẩu vị ba vòng và tính giá vốn trước khi đưa vào phục vụ. Sau ba tháng, hai món trong thực\nđơn lọt vào nhóm được gọi nhiều nhất của nhà hàng.\n\nLớp nấu ăn cuối tuần cho thiếu nhi (2025)\nTôi tổ chức lớp học nấu ăn đơn giản cho trẻ từ 8 đến 12 tuổi vào sáng chủ nhật. Các bé được học cách\nnhận biết rau củ, giữ vệ sinh và tự làm món cuốn. Lớp đã duy trì qua sáu khóa với hơn 70 lượt học viên.\n\nTay nghề\nẨm thực Huế • Nước dùng và sốt • Trình bày món • Quản lý kho • Tính giá vốn • An toàn thực phẩm\n\nHọc nghề\nTrường Trung cấp Du lịch Hương Giang · Nghiệp vụ chế biến món ăn (2019 – 2021)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 1210,
+      "cached_tokens": 0,
+      "output_tokens": 1168,
+      "seconds": 7.29
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Grace Mwangi",
+    "email": "grace.mwangi@example.com",
+    "phone": "+254 20 0000116",
+    "location": "Nairobi, Kenya",
+    "links": [
+      "github.example.com/gmwangI"
+    ],
+    "summary": "Third-year Statistics student moving into machine learning. I enjoy forecasting problems and explaining results simply.",
+    "education": [
+      {
+        "institution": "Rift Valley University",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Statistics",
+        "gpa": "3.3/4.0",
+        "start_date": "2024-09",
+        "end_date": "2028-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Savanna Health",
+        "title": "Data Intern",
+        "location": "Nairobi",
+        "start_date": "2026-05",
+        "end_date": "2026-08",
+        "is_current": false,
+        "description": [
+          "Cleaned clinic visit records in Python and SQL.",
+          "Built a logistic regression model to predict missed appointments (AUC 0.78).",
+          "Presented the results to clinic managers in plain language."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "R",
+      "Tableau",
+      "Excel",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "Maize Price Forecast",
+        "description": [
+          "Weekly maize price prediction for four markets.",
+          "Collected six years of market prices and rainfall data from public reports.",
+          "Compared random forest and ridge regression with last week's price as the baseline.",
+          "The best model reduced the average error by 14% against the baseline."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "scikit-learn"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-04",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Intro to Machine Learning",
+        "issuer": "OpenCourse Hub",
+        "date": "2025-12",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Rift Valley Debate Society",
+        "role": "Treasurer",
+        "start_date": "2025-01",
+        "end_date": null,
+        "is_current": true,
+        "description": "Manage the yearly budget and sponsor contacts.",
+        "page": 1
+      }
+    ],
+    "languages": [
+      "English",
+      "Swahili"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4724,
+      "cached_tokens": 1460,
+      "output_tokens": 748,
+      "seconds": 5.52
+    }
+  ]
+}

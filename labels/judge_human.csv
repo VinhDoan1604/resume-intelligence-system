@@ -1,0 +1,43 @@
+﻿"id","question","expected","answer","human"
+"q04","Omar Haddad có những chứng chỉ nào?","Hai chứng chỉ: Project Management Expert (Global PM Board, 05/2019) và Certified Scrum Lead (Agile Practice Council, 09/2020).","Omar Haddad có hai chứng chỉ: Project Management Expert và Certified Scrum Lead.","correct"
+"q24","Who are the three most relevant candidates for the job description?","Nguyen Minh Khoa (AI student, cv01), Aisha Rahman and Nguyễn Minh Khang, in any order. All three meet the GPA and framework requirements, have an AI internship and built a retrieval or question answering project.","Ba ứng viên phù hợp nhất là:
+
+1. **Nguyễn Minh Khang** — Đáp ứng GPA (8.4/10), ngành AI và có dự án ML về thị giác máy tính cùng chatbot truy xuất thông tin; có kinh nghiệm TensorFlow, FastAPI, Docker và tìm thực tập AI từ 6 tháng. Tuy nhiên, hồ sơ không nêu rõ khả năng làm toàn thời gian trong 6 tháng.
+2. **Nguyen Minh Khoa** — Đáp ứng GPA (3.62/4.0), ngành Khoa học máy tính và có dự án NLP, tìm kiếm lai cùng triển khai dịch vụ; có kinh nghiệm PyTorch, FastAPI, SQL, Docker và Git. Hồ sơ hướng tới thực tập toàn thời gian từ tháng 1/2027, nhưng không xác nhận đủ 6 tháng.
+3. **Lê Hoàng Phúc** — Sinh viên CNTT năm 4, có dự án thị giác máy tính với PyTorch và hồ sơ ghi rõ có thể làm toàn thời gian. GPA không được nêu, nên không thể xác nhận tiêu chí GPA tối thiểu.
+
+Kết luận: Khang và Khoa có bằng chứng mạnh nhất về GPA và các dự án AI; Phúc đứng thứ ba nhờ nền tảng liên quan và khả năng làm toàn thời gian được nêu rõ. Không hồ sơ nào xác nhận đầy đủ mọi tiêu chí bắt buộc, đặc biệt là thời lượng toàn thời gian 6 tháng.","partial"
+"q18","How many people use Lucas Ferreira's browser extension each week?","About 1,300 designers and developers (Contrast Buddy).","About 1,300 designers and developers use Lucas Ferreira’s browser extension weekly.","correct"
+"q03","Liệt kê các ứng viên có GPA thỏa mô tả công việc.","11 ứng viên đạt mức tối thiểu 3.2/4.0 hoặc 8.0/10: Nguyen Minh Khoa cv01 (3.62/4.0), Tran Thu Ha (8.7/10), Priya Raman (8.1/10), Pham Gia Bao (3.5/4.0), Aisha Rahman (3.81/4.00), Nguyen Minh Khoa cv15 (3.2/4.0), Grace Mwangi (3.3/4.0), Emily Carter (3.5/4.0), Nguyễn Minh Khang (8.4/10), Trần Quốc Bảo (3.6/4.0), Phạm Gia Huy (3.4/4.0). Võ Thị Mai Anh (7.9, thang 10) không đạt. Mei-Ling Zhou (4.6, không ghi thang) không xác nhận được.","Các ứng viên có GPA thỏa yêu cầu (ít nhất 3.2/4.0 hoặc 8.0/10) là:
+- Nguyen Minh Khoa — 3.62/4.0.
+- Tran Thu Ha — 8.7/10.
+- Aisha Rahman — 3.81/4.00.
+- Grace Mwangi — 3.3/4.0.
+- Nguyễn Minh Khang — 8.4/10.
+- Trần Quốc Bảo — 3.6/4.0.
+- Phạm Gia Huy — 3.4/4.0.
+
+Kết luận: 7 ứng viên thỏa ngưỡng GPA.","partial"
+"q13","What accuracy did Aisha Rahman's sign language project reach on people it had not seen before?","89% (SignBridge project).","Aisha Rahman’s sign language project reached 89% accuracy on signers the model had not seen before.","correct"
+"q22","Which candidates hold a Kubernetes certification?","Two: Daniel Okoro (Certified Kubernetes Operator, February 2021) and Nguyen Minh Khoa, the DevOps engineer (Certified Kubernetes Operator, November 2022).","Daniel Okoro and Nguyen Minh Khoa both hold a Certified Kubernetes Operator certification. Daniel’s is dated February 2021; Khoa’s is dated November 2022.","correct"
+"q28","Who has worked longer, Daniel Okoro or Lucas Ferreira?","Daniel Okoro, about 9.5 years (since June 2017). Lucas Ferreira has about 6 years and 4 months (since September 2020).","Daniel Okoro has worked longer: about 9 years 7 months (June 2017–January 2027), compared with Lucas Ferreira’s about 6 years 4 months (September 2020–January 2027).","correct"
+"q02","Những ứng viên nào sinh sống ở Thành phố Hồ Chí Minh?","5 ứng viên: Nguyen Minh Khoa (cv01), Lê Hoàng Phúc, Võ Thị Mai Anh, Nguyễn Minh Khang, Trần Quốc Bảo.","Các ứng viên được ghi nhận sống tại Thành phố Hồ Chí Minh:
+- Nguyen Minh Khoa — Ho Chi Minh City.
+- Lê Hoàng Phúc — Thủ Đức, TP. Hồ Chí Minh.
+- Nguyễn Minh Khang — TP. Hồ Chí Minh.
+- Trần Quốc Bảo — Ho Chi Minh City.","partial"
+"q27","Grace Mwangi or Đặng Quốc Huy: who meets the GPA requirement of the job description?","Grace Mwangi, with 3.3/4.0 against a minimum of 3.2/4.0. Đặng Quốc Huy has 2.9/4.0 and does not meet it.","Grace Mwangi meets the GPA requirement with 3.3/4.0. Đặng Quốc Huy does not, with 2.9/4.0. Conclusion: Grace meets the requirement; Huy does not.","correct"
+"q29","Aisha Rahman và Lê Hoàng Phúc có chung những kỹ năng nào?","Python, PyTorch và OpenCV.","Aisha Rahman và Lê Hoàng Phúc có chung các kỹ năng: Python, PyTorch và OpenCV.","correct"
+"q08","Compare Emily Carter and Le Thao Vy: who has more work experience?","Emily Carter, about 6.5 years (July 2020 to present, January 2027). Le Thao Vy has about 10 months (June to September 2025 and July to December 2026).","Emily Carter has more work experience: about 6 years 6 months (July 2020–January 2027), compared with Le Thao Vy’s about 7 months (June–September 2025 and July–December 2026).","partial"
+"q26","How many candidates list Docker among their skills?","Five: Nguyen Minh Khoa (cv01), Mei-Ling Zhou, Aisha Rahman, Nguyễn Minh Khang and Trần Quốc Bảo.","Four candidates list Docker among their skills: Nguyen Minh Khoa, Mei-Ling Zhou, Aisha Rahman, and Trần Quốc Bảo.","partial"
+"q23","Which candidates have publications?","Four: Tran Thu Ha, Daniel Okoro, Mei-Ling Zhou and Hannah Weiss (two publications).","Tran Thu Ha — “Low-Resource Keyword Spotting for Central Vietnamese Speech.”
+Daniel Okoro — “Designing Idempotent Refund APIs.”
+Mei-Ling Zhou — “ReceiptBench: Measuring Extraction on Crumpled Receipts.”
+Hannah Weiss — “When Models Should Say Nothing: Refusal in Multilingual QA” and “NoAnswerQA: Unanswerable Questions in Five Languages.”","correct"
+"q09","Between Carlos Mendoza and Tran Thu Ha, who fits the job description better?","Tran Thu Ha fits better. Tran Thu Ha is a current Data Science student with a GPA of 8.7/10, Python, TensorFlow and a machine learning project. Carlos Mendoza is a mobile developer who graduated in 2019 and shows no Python or machine learning.","Tran Thu Ha fits the AI/ML internship better. She meets the stated student/major and GPA requirements, has Python and TensorFlow experience, and describes a speech machine-learning project with quantified results. Carlos has a Computer Systems degree and mobile-development experience, but the resume does not state Python, a machine-learning project, or a GPA. Neither resume states whether the candidate can work full-time for six months, and object-oriented Python is not specifically stated for Tran Thu Ha.
+
+- **Tran Thu Ha:** Meets the student/major requirement (“B.Sc., Data Science”; dates show she is a current student), GPA requirement (“GPA: 8.7/10”), Python requirement (“Python”), ML project and framework requirements (“On-device keyword detection for two Vietnamese dialects”; “TensorFlow Lite”). Speech experience is also a plus. Full-time availability and object-oriented Python are not stated.
+- **Carlos Mendoza:** The resume does not establish the student/recent-graduate requirement for this internship: his degree ended in 2019, and no current student status is given. GPA, Python, and a machine-learning project are not stated. His mobile-development skills do not establish the required ML framework experience. Full-time availability is not stated.
+
+Conclusion: Tran Thu Ha is the stronger match, though the resumes do not confirm every must-have for either candidate.","correct"
+"q25","Ứng viên nào đã xây dựng chatbot hoặc hệ thống hỏi đáp dựa trên truy xuất tài liệu?","Ba ứng viên: Nguyen Minh Khoa cv01 (LectureSearch), Aisha Rahman (HaloChat), Nguyễn Minh Khang (Chatbot hỏi đáp quy chế học vụ).","Có hai ứng viên đã xây dựng chatbot hoặc hệ thống hỏi đáp dựa trên truy xuất tài liệu: Nguyen Minh Khoa và Nguyễn Minh Khang. Khoa xây dựng hệ thống hỏi đáp trên ghi chú bài giảng bằng retrieval; Khang phát triển chatbot truy xuất thông tin từ sổ tay sinh viên.","partial"

@@ -1,0 +1,127 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Sofia Lindqvist",
+    "email": "hello@sofialindqvist.example.com",
+    "phone": "+46 70 000 01 05",
+    "location": "Stockholm, Sweden",
+    "links": [
+      "sofialindqvist.example.com"
+    ],
+    "summary": "Product designer who prototypes early and tests with real people. Most of my work is in travel, transport and healthcare.",
+    "education": [
+      {
+        "institution": "Nordhavn School of Design",
+        "degree": "Master of Arts",
+        "field_of_study": "Interaction Design",
+        "gpa": null,
+        "start_date": "2016",
+        "end_date": "2018",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "institution": "Nordhavn School of Design",
+        "degree": "Bachelor of Arts",
+        "field_of_study": "Graphic Design",
+        "gpa": null,
+        "start_date": "2013",
+        "end_date": "2016",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Fjordline Travel",
+        "title": "Senior Product Designer",
+        "location": "Stockholm",
+        "start_date": "2021",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Redesigned the booking flow and raised completed bookings by 18%.",
+          "Maintain a design system used by five teams.",
+          "Run usability tests with eight travellers every month."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Studio Kantarell",
+        "title": "UX Designer",
+        "location": "Gothenburg",
+        "start_date": "2018",
+        "end_date": "2021",
+        "is_current": false,
+        "description": [
+          "Designed mobile apps for healthcare and public transport clients.",
+          "Ran workshops with nurses to simplify a patient check-in app.",
+          "Prepared design handoff files for three development teams."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Figma",
+      "User research",
+      "Prototyping",
+      "Design systems",
+      "HTML",
+      "CSS",
+      "Workshop facilitation"
+    ],
+    "projects": [
+      {
+        "name": "Tactile Transit",
+        "description": [
+          "Accessible ticket machine concept tested with 20 visually impaired travellers.",
+          "Interviewed travellers and mapped the moments where current machines fail them.",
+          "Built three physical prototypes with raised buttons and spoken guidance.",
+          "Average ticket purchase time in the final test fell from 140 to 65 seconds."
+        ],
+        "url": null,
+        "technologies": [
+          "Figma",
+          "Arduino"
+        ],
+        "start_date": "2019",
+        "end_date": "2020",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Accessibility Specialist",
+        "issuer": "Inclusive Web Association",
+        "date": "2022",
+        "page": 1
+      }
+    ],
+    "awards": [
+      {
+        "title": "Young Designer of the Year",
+        "issuer": "Swedish Interaction Guild",
+        "date": "2019",
+        "page": 1
+      }
+    ],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Swedish",
+      "English",
+      "German (basic)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4798,
+      "cached_tokens": 1460,
+      "output_tokens": 891,
+      "seconds": 8.06
+    }
+  ]
+}

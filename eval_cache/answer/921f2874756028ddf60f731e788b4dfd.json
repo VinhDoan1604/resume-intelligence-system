@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": false,
+    "answer": "Hồ sơ không cung cấp thông tin GPA của Lê Hoàng Phúc.",
+    "citations": []
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1747,
+      "cached_tokens": 0,
+      "output_tokens": 66,
+      "seconds": 1.3
+    }
+  ]
+}

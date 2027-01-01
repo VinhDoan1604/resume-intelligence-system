@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv18",
+      "cv22"
+    ],
+    "search_query": "Compare total work experience of Emily Carter and Le Thao Vy"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14395,
+      "cached_tokens": 0,
+      "output_tokens": 75,
+      "seconds": 1.71
+    }
+  ]
+}

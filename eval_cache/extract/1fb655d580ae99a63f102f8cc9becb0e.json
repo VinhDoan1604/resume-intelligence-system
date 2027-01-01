@@ -1,0 +1,125 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Lê Hoàng Phúc",
+    "email": "phuc.le@example.com",
+    "phone": "0900 000 104",
+    "location": "Thủ Đức, TP. Hồ Chí Minh",
+    "links": [
+      "github.example.com/hoangphuc"
+    ],
+    "summary": "Sinh viên năm 4 ngành Công nghệ thông tin, định hướng thị giác máy tính. Có thể làm việc toàn thời gian. Mong muốn được tham gia dự án AI thực tế và học hỏi từ mentor.",
+    "education": [
+      {
+        "institution": "Đại học Công nghệ Phương Nam",
+        "degree": "Cử nhân",
+        "field_of_study": "Công nghệ thông tin",
+        "gpa": null,
+        "start_date": "2023-09",
+        "end_date": "2027-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Công ty Hạt Mầm Số",
+        "title": "Thực tập sinh Python",
+        "location": "TP. Hồ Chí Minh",
+        "start_date": "2026-07",
+        "end_date": "2026-10",
+        "is_current": false,
+        "description": [
+          "Viết API bằng Flask để nhận diện biển số xe từ ảnh.",
+          "Viết 45 unit test, tăng độ phủ từ 30% lên 72%.",
+          "Viết tài liệu API và hỗ trợ nhóm frontend tích hợp."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "OpenCV",
+      "Flask",
+      "Django",
+      "MySQL",
+      "Git",
+      "Linux"
+    ],
+    "projects": [
+      {
+        "name": "Phân loại bệnh lá lúa",
+        "description": [
+          "Mô hình CNN phân loại 5 loại bệnh trên ảnh lá lúa, độ chính xác 91%.",
+          "Thu thập và gán nhãn 3.200 ảnh từ ruộng lúa ở Long An và Tiền Giang.",
+          "Dùng transfer learning với ResNet-18 và tăng cường dữ liệu để giảm overfitting.",
+          "Xây dựng trang web demo để nông dân tải ảnh lên và nhận kết quả."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "PyTorch",
+          "OpenCV"
+        ],
+        "start_date": "2026-01",
+        "end_date": "2026-05",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Quản lý phòng trọ",
+        "description": [
+          "Website quản lý hợp đồng và hóa đơn.",
+          "Thiết kế cơ sở dữ liệu 11 bảng cho phòng, khách thuê và hóa đơn.",
+          "Tự động tính tiền điện nước và gửi email nhắc thanh toán hằng tháng.",
+          "Hai chủ trọ đã dùng thử với tổng cộng 36 phòng."
+        ],
+        "url": null,
+        "technologies": [
+          "Django",
+          "MySQL"
+        ],
+        "start_date": "2025-03",
+        "end_date": "2025-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Nhập môn Học máy",
+        "issuer": "Học viện Mở",
+        "date": "2025-11",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "Câu lạc bộ Tin học",
+        "role": "Phó chủ nhiệm",
+        "start_date": "2024-10",
+        "end_date": "2025-10",
+        "is_current": false,
+        "description": "Tổ chức 6 buổi hướng dẫn lập trình cho sinh viên năm nhất.",
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (TOEIC 750)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 2009,
+      "cached_tokens": 1460,
+      "output_tokens": 927,
+      "seconds": 5.71
+    }
+  ]
+}

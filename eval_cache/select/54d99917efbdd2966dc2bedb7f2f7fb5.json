@@ -1,0 +1,21 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv16",
+      "cv19"
+    ],
+    "search_query": "GPA and job requirement for Grace Mwangi and Đặng Quốc Huy"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14400,
+      "cached_tokens": 0,
+      "output_tokens": 96,
+      "seconds": 1.74
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Aisha Rahman’s sign language project achieved 89% accuracy on signers the model had not seen before.",
+    "citations": [
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Achieved 89% accuracy on signers the model had not seen before."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 1909,
+      "cached_tokens": 0,
+      "output_tokens": 71,
+      "seconds": 1.25
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Tran Thu Ha fits better. She is a Data Science student with a GPA of 8.7/10 and has a speech keyword-spotting project using TensorFlow Lite. However, her resume does not state whether she has object-oriented Python experience or can work full-time for six months. Carlos’s degree ended in 2019, so he does not meet the recent-student requirement; his resume also does not show a machine-learning project or hands-on use of the required ML frameworks.",
+    "citations": [
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "09/2023 - 07/2027"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "On-device keyword detection for two Vietnamese dialects."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "TensorFlow Lite, Librosa"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Python"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Aug 2015 - Dec 2019"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Bachelor of Science, Computer Systems"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2611,
+      "cached_tokens": 0,
+      "output_tokens": 778,
+      "seconds": 6.0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer gives the expected weekly user count of about 1,300.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 388,
+      "cached_tokens": 0,
+      "output_tokens": 29,
+      "seconds": 1.73
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly states the 360 ms reduction, from 480 ms to 120 ms.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 417,
+      "cached_tokens": 0,
+      "output_tokens": 33,
+      "seconds": 1.64
+    }
+  ]
+}

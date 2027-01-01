@@ -1,0 +1,130 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Le Thao Vy",
+    "email": "thaovy.le@example.com",
+    "phone": "0900 000 022",
+    "location": "Da Nang City",
+    "links": [
+      "example.com/thaovy"
+    ],
+    "summary": null,
+    "education": [
+      {
+        "institution": "Central Coast University of Technology",
+        "degree": "B.Sc.",
+        "field_of_study": "Information Technology",
+        "gpa": "3.0/4.0",
+        "start_date": "2022-09",
+        "end_date": "2026-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Self-employed",
+        "title": "Freelance Data Assistant",
+        "location": null,
+        "start_date": "2026-07",
+        "end_date": "2026-12",
+        "is_current": false,
+        "description": [
+          "Cleaned sales spreadsheets and built weekly reports for two local online shops using Python and Excel."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Harbor Point Retail Co.",
+        "title": "Data Analyst Intern",
+        "location": null,
+        "start_date": "2025-06",
+        "end_date": "2025-09",
+        "is_current": false,
+        "description": [
+          "Wrote SQL queries for monthly revenue reports and automated a customer segmentation script with pandas and scikit-learn."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "scikit-learn",
+      "pandas",
+      "NumPy",
+      "SQL (MySQL)",
+      "Matplotlib",
+      "Power BI",
+      "Git",
+      "Flask"
+    ],
+    "projects": [
+      {
+        "name": "Customer Churn Prediction",
+        "description": [
+          "Built a model that predicts which subscribers are likely to leave, using a public dataset of 7,000 records.",
+          "I compared logistic regression, random forest and gradient boosting with cross-validation.",
+          "The final random forest reached an ROC-AUC of 0.83 and highlighted contract length as a key factor."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "scikit-learn",
+          "pandas"
+        ],
+        "start_date": "2025-10",
+        "end_date": "2026-02",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Used Motorbike Price Estimator",
+        "description": [
+          "Created a web form that estimates the resale price of a used motorbike from its age, mileage and brand.",
+          "I collected 2,500 sample listings, handled missing values and engineered new features.",
+          "The regression model achieved a mean absolute error of about 1.4 million VND."
+        ],
+        "url": null,
+        "technologies": [
+          "scikit-learn",
+          "Flask"
+        ],
+        "start_date": "2025-02",
+        "end_date": "2025-05",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Data Analysis with Python",
+        "issuer": null,
+        "date": "2025-01",
+        "page": 1
+      },
+      {
+        "name": "SQL Intermediate",
+        "issuer": null,
+        "date": "2024-08",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Vietnamese (native)",
+      "English (TOEIC 650)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1908,
+      "cached_tokens": 1460,
+      "output_tokens": 937,
+      "seconds": 6.12
+    }
+  ]
+}

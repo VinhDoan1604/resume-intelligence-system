@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "PHẠM GIA HUY\nSinh viên năm 3 · Khoa học dữ liệu\nhuy.pham.ds@example.com • 0900 000 023 • Cần Thơ • example.com/giahuy\n\n3.4\nGPA / 4.0\n\n2\nDự án dữ liệu\n\n785\nĐiểm TOEIC\n\nKỸ NĂNG CHÍNH\nPython\n85%\nSQL\n80%\npandas / NumPy\n75%\nTableau\n70%\nThống kê\n70%\nExcel\n80%\n\nHỌC TẬP\nĐại học Đồng Bằng Số\nCử nhân Khoa học dữ liệu\nT9/2024 – T6/2028 (dự kiến) · GPA 3.4/4.0\nMôn tiêu biểu: Xác suất thống kê, Cơ sở dữ liệu, Trực quan hóa dữ liệu\n\nVỀ MÌNH\nMình thích tìm câu chuyện đằng sau số liệu và kể lại bằng biểu đồ dễ hiểu. Mong được thực tập vị trí Data Analyst để học cách làm việc với dữ liệu thật.\n\nDỰ ÁN\nDự báo nhu cầu thuê xe đạp công cộng\nT3/2026 – T6/2026 · Python, pandas, scikit-learn\nSử dụng dữ liệu thuê xe theo giờ kết hợp thông tin thời tiết để dự báo nhu cầu. Mình xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn. Sai số MAPE giảm từ 31% của mô hình cơ sở xuống còn 18%.\n\nBảng điều khiển doanh thu quán cà phê\nT9/2025 – T12/2025 · SQL, Tableau\nThiết kế cơ sở dữ liệu nhỏ cho đơn hàng của một quán cà phê giả lập với hơn 10.000 giao dịch. Mình viết truy vấn SQL tổng hợp doanh thu theo giờ, món và ngày trong tuần. Bảng điều khiển Tableau giúp nhận ra khung giờ thấp điểm để đề xuất khuyến mãi.\n\nHoạt động: Thành viên CLB Dữ liệu (T10/2024 – nay) • Ngôn ngữ: Tiếng Việt, Tiếng Anh",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 1210,
+      "cached_tokens": 0,
+      "output_tokens": 1080,
+      "seconds": 6.98
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly states that accuracy rose from 86% to 91%, a gain of 5 percentage points.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 416,
+      "cached_tokens": 0,
+      "output_tokens": 37,
+      "seconds": 1.4
+    }
+  ]
+}

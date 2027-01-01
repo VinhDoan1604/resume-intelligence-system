@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng cả ba ứng viên và các hệ thống tương ứng.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 478,
+      "cached_tokens": 0,
+      "output_tokens": 49,
+      "seconds": 1.74
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Nguyễn Minh Khang and Nguyen Minh Khoa are correct, but Lê Hoàng Phúc is listed instead of Aisha Rahman.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 714,
+      "cached_tokens": 0,
+      "output_tokens": 147,
+      "seconds": 3.15
+    }
+  ]
+}

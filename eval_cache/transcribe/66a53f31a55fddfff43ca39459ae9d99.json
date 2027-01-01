@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Võ Thị Mai Anh\nmaianh.vo@example.com | 0900 000 112 | Quận 7, TP. Hồ Chí Minh\n\nMục tiêu nghề nghiệp\nKế toán viên cẩn thận, 6 năm kinh nghiệm trong ngành bán lẻ và sản xuất. Mong muốn phát triển lên vị trí kế toán trưởng.\n\nKinh nghiệm làm việc\nCông ty Thực phẩm An Lành\nKế toán tổng hợp\nTP. Hồ Chí Minh\n04/2023 - Hiện tại\n• Lập báo cáo tài chính quý cho 3 chi nhánh.\n• Rút ngắn thời gian khóa sổ từ 10 ngày xuống 6 ngày.\n• Hướng dẫn 2 nhân viên mới về quy trình hóa đơn điện tử.\n\nSiêu thị Minh Phát\nKế toán kho\nTiền Giang\n08/2020 - 03/2023\n• Theo dõi 4.500 mã hàng và đối chiếu tồn kho hàng tháng.\n• Lập báo cáo chênh lệch kho và đề xuất cách xử lý.\n• Phối hợp với nhà cung cấp để xử lý hàng đổi trả.\n\nHọc vấn\nCử nhân, Kế toán\n09/2016 - 07/2020\nĐại học Kinh tế Sông Tiền\nGPA: 7.9\n\nChứng chỉ\nChứng chỉ Kế toán trưởng\n10/2022\nViện Đào tạo Tài chính Việt\n\nGiải thưởng\nNhân viên xuất sắc\n01/2025\nCông ty Thực phẩm An Lành\n\nKỹ năng\nMISA, Excel, SAP, Báo cáo thuế, Đối chiếu công nợ\n\nNgôn ngữ\nTiếng Việt, Tiếng Anh (cơ bản)",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 382,
+      "seconds": 3.52
+    }
+  ]
+}

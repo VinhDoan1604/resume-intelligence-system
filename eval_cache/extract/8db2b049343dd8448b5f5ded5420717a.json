@@ -1,0 +1,100 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Phạm Gia Huy",
+    "email": "huy.pham.ds@example.com",
+    "phone": "0900 000 023",
+    "location": "Cần Thơ",
+    "links": [
+      "example.com/giahuy"
+    ],
+    "summary": "Mình thích tìm câu chuyện đằng sau số liệu và kể lại bằng biểu đồ dễ hiểu. Mong được thực tập vị trí Data Analyst để học cách làm việc với dữ liệu thật.",
+    "education": [
+      {
+        "institution": "Đại học Đồng Bằng Số",
+        "degree": "Cử nhân",
+        "field_of_study": "Khoa học dữ liệu",
+        "gpa": "3.4/4.0",
+        "start_date": "2024-09",
+        "end_date": "2028-06",
+        "is_current": true,
+        "page": 1
+      }
+    ],
+    "experience": [],
+    "skills": [
+      "Python",
+      "SQL",
+      "pandas",
+      "NumPy",
+      "Tableau",
+      "Thống kê",
+      "Excel"
+    ],
+    "projects": [
+      {
+        "name": "Dự báo nhu cầu thuê xe đạp công cộng",
+        "description": [
+          "Sử dụng dữ liệu thuê xe theo giờ kết hợp thông tin thời tiết để dự báo nhu cầu.",
+          "Mình xây dựng đặc trưng theo thời gian và thử mô hình Random Forest của scikit-learn.",
+          "Sai số MAPE giảm từ 31% của mô hình cơ sở xuống còn 18%."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "pandas",
+          "scikit-learn"
+        ],
+        "start_date": "2026-03",
+        "end_date": "2026-06",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "name": "Bảng điều khiển doanh thu quán cà phê",
+        "description": [
+          "Thiết kế cơ sở dữ liệu nhỏ cho đơn hàng của một quán cà phê giả lập với hơn 10.000 giao dịch.",
+          "Mình viết truy vấn SQL tổng hợp doanh thu theo giờ, món và ngày trong tuần.",
+          "Bảng điều khiển Tableau giúp nhận ra khung giờ thấp điểm để đề xuất khuyến mãi."
+        ],
+        "url": null,
+        "technologies": [
+          "SQL",
+          "Tableau"
+        ],
+        "start_date": "2025-09",
+        "end_date": "2025-12",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [],
+    "activities": [
+      {
+        "organization": "CLB Dữ liệu",
+        "role": "Thành viên",
+        "start_date": "2024-10",
+        "end_date": null,
+        "is_current": true,
+        "description": null,
+        "page": 1
+      }
+    ],
+    "languages": [
+      "Tiếng Việt",
+      "Tiếng Anh (TOEIC 785)"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 2976,
+      "cached_tokens": 1460,
+      "output_tokens": 914,
+      "seconds": 5.89
+    }
+  ]
+}

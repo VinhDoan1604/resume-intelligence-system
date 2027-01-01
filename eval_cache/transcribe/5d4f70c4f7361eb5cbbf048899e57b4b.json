@@ -1,0 +1,14 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": "Lucas Ferreira\nlucas.ferreira@example.com | +351 21 000 0114 | Lisbon, Portugal | lucasferreira.example.com\n| github.example.com/lferreira\n\nProfile\nFrontend developer who cares about speed and accessibility. I work closely with designers and measure results in\nthe browser.\n\nExperience\nFrontend Developer\nJan 2022 - Present\nAzulejo Digital | Lisbon\n• Rebuilt a news site in Next.js and cut load time from 5.1 s to 1.4 s.\n• Set up visual regression tests for 120 components.\n• Review accessibility before each release.\n\nJunior Web Developer\nSep 2020 - Dec 2021\nPorto Pixel | Porto\n• Built Shopify themes for 15 local stores.\n• Trained shop owners to update their own product pages.\n\nProjects\nContrast Buddy\nMar 2023 - Jun 2023\nTypeScript, React\n• Browser extension that suggests accessible color pairs.\n• Checks text and background colors on any page against accessibility guidelines.\n• Suggests the closest color that passes, so the design changes as little as possible.\n• Used weekly by about 1,300 designers and developers.\n\nEducation\nTagus Institute\nSep 2017 - Jul 2020\nBachelor of Science, Web Technologies\n\nCertifications\nWeb Accessibility Professional\nSep 2023\nInclusive Web Association\n\nSkills\nTypeScript\nReact\nNext.js\nCSS\nPlaywright\nFigma\n\nLanguages\nPortuguese\nEnglish\nSpanish",
+  "usage": [
+    {
+      "purpose": "transcribe",
+      "model": "gpt-6-luna",
+      "input_tokens": 3154,
+      "cached_tokens": 0,
+      "output_tokens": 310,
+      "seconds": 2.81
+    }
+  ]
+}

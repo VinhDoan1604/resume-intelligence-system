@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng GPA 7.9 và kết luận không tính là đạt, nhưng áp dụng sai lý do về điểm từ 5 trở xuống thay vì so sánh 7.9 với mức tối thiểu 8.0/10.",
+    "verdict": "partial"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 470,
+      "cached_tokens": 0,
+      "output_tokens": 211,
+      "seconds": 3.81
+    }
+  ]
+}

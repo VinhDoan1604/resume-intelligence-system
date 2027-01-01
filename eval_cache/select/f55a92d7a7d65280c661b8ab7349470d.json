@@ -1,0 +1,20 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "resume_ids": [
+      "cv12"
+    ],
+    "search_query": "GPA của Võ Thị Mai Anh và việc có đạt mức tối thiểu trong job description không"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13606,
+      "cached_tokens": 0,
+      "output_tokens": 72,
+      "seconds": 1.71
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Tran Thu Ha fits better. Ha meets the student-background requirement (current Data Science B.Sc.), GPA minimum (8.7/10), Python and TensorFlow requirements, and has a speech ML project. Carlos has a Computer Systems degree completed in 2019, so his resume does not show the required recent student background; it also does not state a qualifying GPA, Python, or an ML project. Neither resume states whether the candidate can work full-time for six months, and Ha’s object-oriented programming ability is not stated. Ha also has relevant speech-data experience. Overall, Ha is the stronger match, though full-time availability is unconfirmed.",
+    "citations": [
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "B.Sc., Data Science"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Python"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "TensorFlow Lite, Librosa"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "On-device keyword detection for two Vietnamese dialects."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Collect and clean 40 hours of Central Vietnamese speech."
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Aug 2015 - Dec 2019"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Bachelor of Science, Computer Systems"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2611,
+      "cached_tokens": 0,
+      "output_tokens": 452,
+      "seconds": 4.25
+    }
+  ]
+}

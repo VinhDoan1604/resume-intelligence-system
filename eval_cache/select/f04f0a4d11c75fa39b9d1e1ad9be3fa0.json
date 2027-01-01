@@ -1,0 +1,23 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [
+      "cv02",
+      "cv03",
+      "cv08",
+      "cv13"
+    ],
+    "search_query": "candidates with publications"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 13588,
+      "cached_tokens": 0,
+      "output_tokens": 75,
+      "seconds": 1.51
+    }
+  ]
+}

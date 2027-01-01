@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer names all four candidates with publications.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 396,
+      "cached_tokens": 0,
+      "output_tokens": 43,
+      "seconds": 1.55
+    }
+  ]
+}

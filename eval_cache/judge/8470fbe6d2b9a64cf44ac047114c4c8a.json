@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies the publication, venue, and date.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 411,
+      "cached_tokens": 0,
+      "output_tokens": 26,
+      "seconds": 1.73
+    }
+  ]
+}

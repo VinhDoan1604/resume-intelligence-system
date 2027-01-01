@@ -1,0 +1,24 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "single",
+    "search_query": "GPA của Lê Hoàng Phúc",
+    "candidates": [
+      {
+        "resume_id": "cv04",
+        "finding": "Hồ sơ không nêu GPA của Lê Hoàng Phúc.",
+        "needed": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14497,
+      "cached_tokens": 0,
+      "output_tokens": 101,
+      "seconds": 1.63
+    }
+  ]
+}

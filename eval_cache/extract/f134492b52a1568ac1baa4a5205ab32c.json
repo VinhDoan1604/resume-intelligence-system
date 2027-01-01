@@ -1,0 +1,125 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Hannah Weiss",
+    "email": "h.weiss@example.org",
+    "phone": "+49 30 0000113",
+    "location": "Berlin, Germany",
+    "links": [
+      "orcid.example.org/hweiss"
+    ],
+    "summary": "Computational linguist researching multilingual question answering. I build datasets and study when systems should refuse to answer.",
+    "education": [
+      {
+        "institution": "Spreeufer University",
+        "degree": "PhD",
+        "field_of_study": "Computational Linguistics",
+        "gpa": null,
+        "start_date": "2020",
+        "end_date": "2024",
+        "is_current": false,
+        "page": 1
+      },
+      {
+        "institution": "Spreeufer University",
+        "degree": "Master of Science",
+        "field_of_study": "Linguistics",
+        "gpa": null,
+        "start_date": "2018",
+        "end_date": "2020",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Spreeufer University",
+        "title": "Postdoctoral Researcher",
+        "location": "Berlin",
+        "start_date": "2024",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Study how language models answer questions with missing evidence.",
+          "Supervise three master's theses."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Wortwerk GmbH",
+        "title": "NLP Engineer (part-time)",
+        "location": "Berlin",
+        "start_date": "2021",
+        "end_date": "2023",
+        "is_current": false,
+        "description": [
+          "Built a German compound splitter used in search.",
+          "Wrote regression tests for 6,000 difficult German words."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "Python",
+      "spaCy",
+      "PyTorch",
+      "R",
+      "LaTeX",
+      "Statistics"
+    ],
+    "projects": [
+      {
+        "name": "NoAnswerQA",
+        "description": [
+          "Dataset of 8,000 unanswerable questions in five languages.",
+          "Designed question templates with native speakers of each language.",
+          "Measured annotator agreement and removed 9% of the items as unclear.",
+          "The dataset has been used in two shared tasks."
+        ],
+        "url": null,
+        "technologies": [
+          "Python",
+          "spaCy"
+        ],
+        "start_date": "2022",
+        "end_date": "2023",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [],
+    "awards": [],
+    "publications": [
+      {
+        "title": "When Models Should Say Nothing: Refusal in Multilingual QA",
+        "venue": "Journal of Language Technology",
+        "date": "2024",
+        "url": null,
+        "page": 1
+      },
+      {
+        "title": "NoAnswerQA: Unanswerable Questions in Five Languages",
+        "venue": "European Workshop on Question Answering",
+        "date": "2023",
+        "url": null,
+        "page": 1
+      }
+    ],
+    "activities": [],
+    "languages": [
+      "German",
+      "English",
+      "French"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 1811,
+      "cached_tokens": 1460,
+      "output_tokens": 851,
+      "seconds": 5.33
+    }
+  ]
+}

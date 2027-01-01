@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời liệt kê đúng cả 5 ứng viên sống tại Thành phố Hồ Chí Minh.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 447,
+      "cached_tokens": 0,
+      "output_tokens": 36,
+      "seconds": 1.71
+    }
+  ]
+}

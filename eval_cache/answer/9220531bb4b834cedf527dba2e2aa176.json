@@ -1,0 +1,44 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Daniel Okoro has worked longer: 9 years 7 months, compared with Lucas Ferreira’s 6 years 4 months.",
+    "citations": [
+      {
+        "resume_id": "cv03",
+        "page": 1,
+        "quote": "Software Engineer, Tallgrass Software, Denver, CO (Jun 2017 - Jun 2019)"
+      },
+      {
+        "resume_id": "cv03",
+        "page": 1,
+        "quote": "Senior Software Engineer, Mintbridge Payments, Oakland, CA (Jul 2019 - Feb 2022)"
+      },
+      {
+        "resume_id": "cv03",
+        "page": 1,
+        "quote": "Staff Backend Engineer, Parcelwise, San Francisco, CA (Mar 2022 - Present)"
+      },
+      {
+        "resume_id": "cv14",
+        "page": 1,
+        "quote": "Jan 2022 - Present"
+      },
+      {
+        "resume_id": "cv14",
+        "page": 1,
+        "quote": "Sep 2020 - Dec 2021"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 3168,
+      "cached_tokens": 0,
+      "output_tokens": 499,
+      "seconds": 4.17
+    }
+  ]
+}

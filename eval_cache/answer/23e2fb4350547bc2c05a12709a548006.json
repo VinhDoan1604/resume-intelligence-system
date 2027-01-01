@@ -1,0 +1,59 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Tran Thu Ha fits better. Tran is a current Data Science student with an 8.7/10 GPA, Python listed, and speech-ML research and project experience. Must-haves: student status is met, but her exact year is not stated; GPA is met; Python is listed, but object-oriented programming is not stated; an ML project and TensorFlow use are met; six-month full-time availability is not stated. Her speech work also matches a nice-to-have. [1][2][3][4]\n\nCarlos Mendoza: the recent-student requirement is not met (his degree ended in 2019); GPA, Python/OOP, an ML project, and a listed ML framework are not stated; six-month full-time availability is not stated. [5][6][7]\n\nConclusion: Tran Thu Ha is the stronger match, though some must-haves remain unconfirmed.",
+    "citations": [
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Data Science student who enjoys turning messy audio and text into useful"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Python"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Train keyword spotting models in TensorFlow and report weekly results."
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "On-device keyword detection for two Vietnamese dialects."
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Aug 2015 - Dec 2019"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Flutter"
+      },
+      {
+        "resume_id": "cv09",
+        "page": 1,
+        "quote": "Added offline map so the app works without mobile data."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 2698,
+      "cached_tokens": 0,
+      "output_tokens": 826,
+      "seconds": 7.18
+    }
+  ]
+}

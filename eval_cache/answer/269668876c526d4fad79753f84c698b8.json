@@ -1,0 +1,39 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "All four candidates have publications: Tran Thu Ha, Daniel Okoro, Mei-Ling Zhou, and Hannah Weiss.",
+    "citations": [
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "Low-Resource Keyword Spotting for Central Vietnamese Speech"
+      },
+      {
+        "resume_id": "cv03",
+        "page": 2,
+        "quote": "Designing Idempotent Refund APIs, Backend Weekly (Sep 2021)"
+      },
+      {
+        "resume_id": "cv08",
+        "page": 2,
+        "quote": "ReceiptBench: Measuring Extraction on Crumpled Receipts, Workshop on Document Intelligence (Nov 2023)"
+      },
+      {
+        "resume_id": "cv13",
+        "page": 1,
+        "quote": "When Models Should Say Nothing: Refusal in Multilingual QA - Journal of Language Technology"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 4923,
+      "cached_tokens": 0,
+      "output_tokens": 252,
+      "seconds": 2.51
+    }
+  ]
+}

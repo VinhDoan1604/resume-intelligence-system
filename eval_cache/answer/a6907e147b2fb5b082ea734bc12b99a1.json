@@ -1,0 +1,34 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Nguyen Minh Khoa xây dựng hệ thống hỏi đáp trên ghi chú bài giảng bằng truy xuất và có câu trả lời kèm trích dẫn. Aisha Rahman xây dựng chatbot FAQ dùng RAG, lập chỉ mục tài liệu sinh viên và trang web của khoa. Nguyễn Minh Khang phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng embedding tiếng Việt. Cả ba ứng viên đều có dự án thuộc loại này.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "Question answering over lecture notes with retrieval and cited answers."
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Campus FAQ chatbot using retrieval-augmented generation."
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "Phát triển chatbot truy xuất thông tin từ sổ tay sinh viên bằng mô hình embedding tiếng Việt."
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 4372,
+      "cached_tokens": 0,
+      "output_tokens": 191,
+      "seconds": 2.29
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "search_query": "chatbot hoặc hỏi đáp truy xuất tài liệu",
+    "candidates": [
+      {
+        "resume_id": "cv01",
+        "finding": "LectureSearch hỏi đáp ghi chú bài giảng bằng truy xuất, có câu trả lời trích dẫn.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv02",
+        "finding": "Có dự án nhận diện từ khóa tiếng Việt; không nêu chatbot hay hỏi đáp truy xuất.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv03",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv04",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv05",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv06",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv07",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv08",
+        "finding": "Làm ML tài liệu và OCR, nhưng không nêu chatbot hoặc hỏi đáp truy xuất.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv09",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv10",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv11",
+        "finding": "HaloChat là chatbot FAQ dùng RAG, truy xuất tài liệu và dẫn nguồn.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv12",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv13",
+        "finding": "Nghiên cứu QA đa ngôn ngữ và bộ câu hỏi không thể trả lời; không nêu hệ thống truy xuất.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv14",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv15",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv16",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv17",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv18",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv19",
+        "finding": "Có dự án tóm tắt tin tức và phân loại cảm xúc; không nêu chatbot truy xuất.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv20",
+        "finding": "Chatbot quy chế học vụ truy xuất thông tin từ sổ tay sinh viên.",
+        "needed": true
+      },
+      {
+        "resume_id": "cv21",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv22",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv23",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      },
+      {
+        "resume_id": "cv24",
+        "finding": "Không nêu chatbot hoặc hệ thống hỏi đáp truy xuất tài liệu.",
+        "needed": false
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14504,
+      "cached_tokens": 0,
+      "output_tokens": 825,
+      "seconds": 6.12
+    }
+  ]
+}

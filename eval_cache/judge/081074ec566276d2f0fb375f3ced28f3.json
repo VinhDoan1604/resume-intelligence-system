@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer lists all four candidates named in the expected answer. The question does not require publication counts.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 398,
+      "cached_tokens": 0,
+      "output_tokens": 53,
+      "seconds": 1.95
+    }
+  ]
+}

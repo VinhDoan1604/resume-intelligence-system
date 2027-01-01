@@ -1,0 +1,29 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Aisha Rahman và Lê Hoàng Phúc có chung các kỹ năng: Python, PyTorch và OpenCV. 【Aisha Rahman】",
+    "citations": [
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "Python, PyTorch, OpenCV,"
+      },
+      {
+        "resume_id": "cv04",
+        "page": 1,
+        "quote": "Python, PyTorch, OpenCV, Flask,"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 3171,
+      "cached_tokens": 0,
+      "output_tokens": 95,
+      "seconds": 1.36
+    }
+  ]
+}

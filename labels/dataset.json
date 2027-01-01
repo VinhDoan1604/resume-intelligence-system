@@ -1,0 +1,30 @@
+{
+  "as_of": "2027-01",
+  "resumes_dir": "data/resumes",
+  "resumes": [
+    {"resume_id": "cv01", "file": "cv01.pdf", "input_type": "text_pdf", "layout": "single", "language": "en", "split": "test", "origin": "synthetic"},
+    {"resume_id": "cv02", "file": "cv02.pdf", "input_type": "text_pdf", "layout": "multi", "language": "en", "split": "dev", "origin": "synthetic"},
+    {"resume_id": "cv03", "file": "cv03.pdf", "input_type": "text_pdf", "layout": "single", "language": "en", "split": "test", "origin": "synthetic"},
+    {"resume_id": "cv04", "file": "cv04.pdf", "input_type": "text_pdf", "layout": "multi", "language": "vi", "split": "test", "origin": "synthetic"},
+    {"resume_id": "cv05", "file": "cv05.pdf", "input_type": "text_pdf", "layout": "designed", "language": "en", "split": null, "origin": "synthetic"},
+    {"resume_id": "cv06", "file": "cv06.pdf", "input_type": "text_pdf", "layout": "single", "language": "en", "split": null, "origin": "synthetic"},
+    {"resume_id": "cv07", "file": "cv07.pdf", "input_type": "text_pdf", "layout": "single", "language": "en", "split": "dev", "origin": "synthetic"},
+    {"resume_id": "cv08", "file": "cv08.pdf", "input_type": "scan_pdf", "layout": "single", "language": "en", "split": "test", "origin": "synthetic, page 2 is a simulated scan"},
+    {"resume_id": "cv09", "file": "cv09.pdf", "input_type": "scan_pdf", "layout": "multi", "language": "en", "split": "dev", "origin": "synthetic, simulated scan"},
+    {"resume_id": "cv10", "file": "cv10.pdf", "input_type": "scan_pdf", "layout": "single", "language": "en", "split": null, "origin": "synthetic, simulated scan"},
+    {"resume_id": "cv11", "file": "cv11.pdf", "input_type": "scan_pdf", "layout": "multi", "language": "en", "split": "test", "origin": "synthetic, printed and scanned with a phone"},
+    {"resume_id": "cv12", "file": "cv12.pdf", "input_type": "scan_pdf", "layout": "single", "language": "vi", "split": "dev", "origin": "synthetic, simulated scan"},
+    {"resume_id": "cv13", "file": "cv13.pdf", "input_type": "scan_pdf", "layout": "multi", "language": "en", "split": null, "origin": "synthetic, simulated scan"},
+    {"resume_id": "cv14", "file": "cv14.pdf", "input_type": "scan_pdf", "layout": "designed", "language": "en", "split": "test", "origin": "synthetic, printed and scanned with a phone"},
+    {"resume_id": "cv15", "file": "cv15.pdf", "input_type": "scan_pdf", "layout": "single", "language": "en", "split": "test", "origin": "synthetic, printed and scanned with a phone"},
+    {"resume_id": "cv16", "file": "cv16.jpg", "input_type": "image", "layout": "single", "language": "en", "split": "test", "origin": "synthetic, simulated photo"},
+    {"resume_id": "cv17", "file": "cv17.png", "input_type": "image", "layout": "multi", "language": "en", "split": null, "origin": "synthetic, rendered image"},
+    {"resume_id": "cv18", "file": "cv18.png", "input_type": "image", "layout": "multi", "language": "en", "split": "dev", "origin": "synthetic, rendered image"},
+    {"resume_id": "cv19", "file": "cv19.jpg", "input_type": "image", "layout": "multi", "language": "vi", "split": "test", "origin": "synthetic, simulated photo"},
+    {"resume_id": "cv20", "file": "cv20.pdf", "input_type": "text_pdf", "layout": "designed", "language": "vi", "split": "dev", "origin": "designed in Canva with AI help from the author's own specification, fictional person"},
+    {"resume_id": "cv21", "file": "cv21.pdf", "input_type": "text_pdf", "layout": "designed", "language": "en", "split": null, "origin": "designed in Canva with AI help from the author's own specification, fictional person"},
+    {"resume_id": "cv22", "file": "cv22.pdf", "input_type": "text_pdf", "layout": "designed", "language": "en", "split": null, "origin": "designed in Canva with AI help from the author's own specification, fictional person"},
+    {"resume_id": "cv23", "file": "cv23.png", "input_type": "image", "layout": "designed", "language": "vi", "split": "test", "origin": "designed in Canva with AI help from the author's own specification, fictional person"},
+    {"resume_id": "cv24", "file": "cv24.png", "input_type": "image", "layout": "designed", "language": "vi", "split": null, "origin": "designed in Canva with AI help from the author's own specification, fictional person"}
+  ]
+}

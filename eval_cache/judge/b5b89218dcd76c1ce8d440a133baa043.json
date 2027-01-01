@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Câu trả lời nêu đúng công ty và thời gian thực tập từ 07/2026 đến 10/2026.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 431,
+      "cached_tokens": 0,
+      "output_tokens": 41,
+      "seconds": 1.55
+    }
+  ]
+}

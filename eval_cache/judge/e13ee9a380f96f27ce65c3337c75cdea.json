@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "The answer correctly identifies Emily Carter as having more work experience and gives the expected durations for both candidates.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 458,
+      "cached_tokens": 0,
+      "output_tokens": 34,
+      "seconds": 1.43
+    }
+  ]
+}

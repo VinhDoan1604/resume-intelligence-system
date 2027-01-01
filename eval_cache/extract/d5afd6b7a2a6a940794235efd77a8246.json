@@ -1,0 +1,109 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "name": "Lucas Ferreira",
+    "email": "lucas.ferreira@example.com",
+    "phone": "+351 21 000 0114",
+    "location": "Lisbon, Portugal",
+    "links": [
+      "lucasferreira.example.com",
+      "github.example.com/lferreira"
+    ],
+    "summary": "Frontend developer who cares about speed and accessibility. I work closely with designers and measure results in the browser.",
+    "education": [
+      {
+        "institution": "Tagus Institute",
+        "degree": "Bachelor of Science",
+        "field_of_study": "Web Technologies",
+        "gpa": null,
+        "start_date": "2017-09",
+        "end_date": "2020-07",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "experience": [
+      {
+        "company": "Azulejo Digital",
+        "title": "Frontend Developer",
+        "location": "Lisbon",
+        "start_date": "2022-01",
+        "end_date": null,
+        "is_current": true,
+        "description": [
+          "Rebuilt a news site in Next.js and cut load time from 5.1 s to 1.4 s.",
+          "Set up visual regression tests for 120 components.",
+          "Review accessibility before each release."
+        ],
+        "page": 1
+      },
+      {
+        "company": "Porto Pixel",
+        "title": "Junior Web Developer",
+        "location": "Porto",
+        "start_date": "2020-09",
+        "end_date": "2021-12",
+        "is_current": false,
+        "description": [
+          "Built Shopify themes for 15 local stores.",
+          "Trained shop owners to update their own product pages."
+        ],
+        "page": 1
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "CSS",
+      "Playwright",
+      "Figma"
+    ],
+    "projects": [
+      {
+        "name": "Contrast Buddy",
+        "description": [
+          "Browser extension that suggests accessible color pairs.",
+          "Checks text and background colors on any page against accessibility guidelines.",
+          "Suggests the closest color that passes, so the design changes as little as possible.",
+          "Used weekly by about 1,300 designers and developers."
+        ],
+        "url": null,
+        "technologies": [
+          "TypeScript",
+          "React"
+        ],
+        "start_date": "2023-03",
+        "end_date": "2023-06",
+        "is_current": false,
+        "page": 1
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Web Accessibility Professional",
+        "issuer": "Inclusive Web Association",
+        "date": "2023-09",
+        "page": 1
+      }
+    ],
+    "awards": [],
+    "publications": [],
+    "activities": [],
+    "languages": [
+      "Portuguese",
+      "English",
+      "Spanish"
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "extract",
+      "model": "gpt-6-luna",
+      "input_tokens": 4760,
+      "cached_tokens": 1460,
+      "output_tokens": 668,
+      "seconds": 4.7
+    }
+  ]
+}

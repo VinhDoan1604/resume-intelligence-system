@@ -1,0 +1,17 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "reason": "Danh sách bao gồm đầy đủ 11 ứng viên đạt ngưỡng, với GPA tương ứng chính xác.",
+    "verdict": "correct"
+  },
+  "usage": [
+    {
+      "purpose": "judge",
+      "model": "gpt-6.1-terra",
+      "input_tokens": 794,
+      "cached_tokens": 0,
+      "output_tokens": 36,
+      "seconds": 1.67
+    }
+  ]
+}

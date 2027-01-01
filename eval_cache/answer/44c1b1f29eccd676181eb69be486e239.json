@@ -1,0 +1,74 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "answerable": true,
+    "answer": "Các ứng viên có GPA đáp ứng mức tối thiểu trong mô tả công việc là: Nguyen Minh Khoa (cv01), Tran Thu Ha, Priya Raman, Pham Gia Bao, Aisha Rahman, Nguyen Minh Khoa (cv15), Grace Mwangi, Nguyễn Minh Khang, Trần Quốc Bảo và Phạm Gia Huy. Có hai ứng viên tên Nguyen Minh Khoa; cả hai đều đạt ngưỡng. Mei-Ling Zhou không được tính vì GPA “4.6” không ghi thang điểm và thang điểm không thể xác định theo quy tắc so sánh.",
+    "citations": [
+      {
+        "resume_id": "cv01",
+        "page": 1,
+        "quote": "GPA: 3.62/4.0"
+      },
+      {
+        "resume_id": "cv02",
+        "page": 1,
+        "quote": "GPA: 8.7/10"
+      },
+      {
+        "resume_id": "cv06",
+        "page": 1,
+        "quote": "GPA: 8.1/10"
+      },
+      {
+        "resume_id": "cv10",
+        "page": 1,
+        "quote": "GPA: 3.5/4.0"
+      },
+      {
+        "resume_id": "cv11",
+        "page": 1,
+        "quote": "GPA: 3.81/4.00"
+      },
+      {
+        "resume_id": "cv15",
+        "page": 2,
+        "quote": "GPA: 3.2/4.0"
+      },
+      {
+        "resume_id": "cv16",
+        "page": 1,
+        "quote": "GPA: 3.3/4.0"
+      },
+      {
+        "resume_id": "cv20",
+        "page": 1,
+        "quote": "GPA 8.4/10"
+      },
+      {
+        "resume_id": "cv21",
+        "page": 1,
+        "quote": "GPA 3.6/4.0"
+      },
+      {
+        "resume_id": "cv23",
+        "page": 1,
+        "quote": "GPA 3.4/4.0"
+      },
+      {
+        "resume_id": "cv08",
+        "page": 2,
+        "quote": "GPA: 4.6"
+      }
+    ]
+  },
+  "usage": [
+    {
+      "purpose": "answer",
+      "model": "gpt-6-luna",
+      "input_tokens": 13036,
+      "cached_tokens": 0,
+      "output_tokens": 674,
+      "seconds": 5.17
+    }
+  ]
+}

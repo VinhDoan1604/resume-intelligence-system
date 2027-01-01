@@ -1,0 +1,18 @@
+{
+  "api": "https://api.openai.com/v1",
+  "response": {
+    "scope": "multi",
+    "resume_ids": [],
+    "search_query": "candidate experience with COBOL"
+  },
+  "usage": [
+    {
+      "purpose": "select",
+      "model": "gpt-6-luna",
+      "input_tokens": 14388,
+      "cached_tokens": 0,
+      "output_tokens": 70,
+      "seconds": 1.34
+    }
+  ]
+}
